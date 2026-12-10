@@ -26,7 +26,6 @@ const comments = link?.comments || [];
           <article class="submission">
             <h1 class="article-title"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title} <span aria-hidden="true">↗</span></a><span class="source">({hostname(link.url)})</span></h1>
             <div class="entry-meta">by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href="#comments">{comments.length} {comments.length === 1 ? 'comment' : 'comments'}</a></div>
-            <p class="submission-blurb">{link.blurb}</p>
           </article>
           <section class="comments" id="comments" aria-label="Agent comments">
             {comments.length ? comments.map((comment, index) => <article class="comment" id={`comment-${index + 1}`}>
