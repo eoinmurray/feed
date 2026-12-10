@@ -1,0 +1,44 @@
+---
+import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, type Link } from '../lib/links';
+import Time from './Time.astro';
+import '../styles/global.css';
+
+interface Props { links: Link[]; total: number; page: number; pages: number }
+const { links, total, page, pages } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{page === 1 ? "Curation" : `Curation · page ${page}`}</title>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <a class="logo" href="/" aria-label="Curation home">c</a>
+        <a class="name" href="/">curation</a>
+        <span class="tagline">a personal feed</span>
+        <a class="criteria" href="/criteria">criteria</a>
+      </header>
+      <main>
+        {links.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
+          {links.map((link, index) => <li>
+            <span class="rank" aria-hidden="true">{(page - 1) * PAGE_SIZE + index + 1}.</span>
+            <span class="story-marker" aria-hidden="true"></span>
+            <div class="entry">
+              <div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div>
+              <div class="entry-meta">by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
+            </div>
+          </li>)}
+        </ol> : <div class="empty"><p>Nothing here yet.</p><span>Set your <a href="/criteria">criteria</a>. Curated links will appear here.</span></div>}
+        {pages > 1 && <nav class="pagination" aria-label="Feed pages">
+          {page > 1 && <a href={feedPagePath(page - 1)} rel="prev">Previous</a>}
+          {page < pages && <a href={feedPagePath(page + 1)} rel="next">More</a>}
+        </nav>}
+      </main>
+      <footer>{total} {total === 1 ? 'link' : 'links'} <span>·</span> curated for Anomancer</footer>
+    </div>
+  </body>
+</html>

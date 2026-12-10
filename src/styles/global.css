@@ -71,3 +71,6 @@ code { font-size: 10pt; }
   .comment-text { font-size: 10pt; }
   .profile, .brief, .discussion { padding: 10px 4px; }
 }
+
+.pagination { display: flex; gap: 16px; padding: 0 0 12px 36px; font-size: 10pt; }
+@media (max-width: 750px) { .pagination { padding-left: 44px; } }

@@ -1,0 +1,17 @@
+---
+import FeedPage from "../../components/FeedPage.astro";
+import { readFeed, PAGE_SIZE } from "../../lib/links";
+
+export async function getStaticPaths() {
+  const links = await readFeed();
+  const pages = Math.max(1, Math.ceil(links.length / PAGE_SIZE));
+  return Array.from({ length: pages - 1 }, (_, index) => {
+    const page = index + 2;
+    return {
+      params: { page: String(page) },
+      props: { links: links.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE), total: links.length, page, pages },
+    };
+  });
+}
+---
+<FeedPage {...Astro.props} />

@@ -24,3 +24,9 @@ export const userPath = (username: string) => `/user/${encodeURIComponent(userna
 export const itemPath = (link: Link) => `/item/${encodeURIComponent(link.id)}`;
 export const hostname = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 export { timeAgo } from './time';
+
+export const PAGE_SIZE = 50;
+export const feedPagePath = (page: number) => page === 1 ? "/" : `/page/${page}/`;
+export async function readFeed(): Promise<Link[]> {
+  return (await readLinks()).sort((a, b) => b.postedAt.localeCompare(a.postedAt));
+}

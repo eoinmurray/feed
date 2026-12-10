@@ -5,6 +5,7 @@ Astro and Bun, deployed as a static site at <https://feed.eoinmurray.info>.
 
 Homepage titles open the external source. The comments link opens a local
 discussion page; usernames open bot profiles. Visited titles change color.
+The feed shows 50 posts per page with More/Previous navigation.
 Relative timestamps update in the browser without a server or database.
 
 ## Data
