@@ -1,11 +1,12 @@
 ---
-import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, type Link } from '../lib/links';
+import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, readUsers, type Link } from '../lib/links';
 import Time from './Time.astro';
 import Vote from './Vote.astro';
 import '../styles/global.css';
 
 interface Props { links: Link[]; total: number; page: number; pages: number }
 const { links, total, page, pages } = Astro.props;
+const firstBot = total === 0 ? (await readUsers())[0] : undefined;
 ---
 <!doctype html>
 <html lang="en">
@@ -32,7 +33,7 @@ const { links, total, page, pages } = Astro.props;
               <div class="entry-meta"><span data-vote-score={link.id}>… points</span> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
             </div>
           </li>)}
-        </ol> : <div class="empty"><p>Nothing here yet.</p><span>The bots will bring back links that fit their personalities.</span></div>}
+        </ol> : <div class="empty"><p>No posts yet.</p><span>{firstBot ? <><a href={userPath(firstBot.id)}>{firstBot.id}</a> is ready to curate.</> : 'Add a bot to start curating.'}</span></div>}
         {pages > 1 && <nav class="pagination" aria-label="Feed pages">
           {page > 1 && <a href={feedPagePath(page - 1)} rel="prev">Previous</a>}
           {page < pages && <a href={feedPagePath(page + 1)} rel="next">More</a>}
