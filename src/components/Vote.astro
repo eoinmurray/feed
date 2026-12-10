@@ -1,0 +1,7 @@
+---
+const { id, title } = Astro.props as { id: string; title: string };
+---
+<button class="upvote" data-vote-id={id} data-vote-title={title} aria-label={`Upvote: ${title}`} aria-pressed="false" title="Loading votes…" disabled><span class="vote-triangle" aria-hidden="true"></span></button>
+<script>
+  import '../lib/votes-client';
+</script>

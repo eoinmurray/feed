@@ -20,7 +20,14 @@ header { display: flex; align-items: center; gap: 4px; padding: 2px; min-height:
 .feed { list-style: none; margin: 0; padding: 10px 0 12px; }
 .feed li { display: grid; grid-template-columns: 22px 14px minmax(0, 1fr); align-items: start; margin: 0 0 5px; font-size: 10pt; line-height: normal; }
 .rank { text-align: right; padding-right: 2px; white-space: nowrap; }
-.story-marker { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 8px solid #999; margin: 3px 3px 0; }
+.upvote { width: 14px; height: 19px; display: grid; justify-items: center; align-content: start; padding: 3px 2px 6px; border: 0; margin: 0; background: transparent; cursor: pointer; }
+.vote-triangle { display: block; width: 8px; height: 8px; background: #999; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.upvote:hover .vote-triangle, .upvote[aria-pressed="true"] .vote-triangle { background: #6d28d9; }
+.upvote:disabled { cursor: wait; }
+.upvote[aria-busy="true"] { opacity: .6; }
+.submission { display: grid; grid-template-columns: 14px minmax(0, 1fr); align-items: start; }
+.profile-vote-row { display: grid; grid-template-columns: 14px minmax(0, 1fr); align-items: start; }
+.vote-error { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); max-width: 90vw; padding: 9px 13px; background: #fff; color: #000; border: 1px solid #6d28d9; font-size: 9pt; z-index: 10; }
 .headline { min-height: 19px; font-size: 10pt; font-weight: 400; line-height: normal; color: #000; }
 .headline a { overflow-wrap: anywhere; }
 .headline a:visited, .article-title > a:visited { color: #828282; }
@@ -67,7 +74,9 @@ code { font-size: 10pt; }
   .entry-meta { font-size: 9pt; line-height: normal; }
   .feed li { grid-template-columns: 26px 18px minmax(0, 1fr); }
   .rank { font-size: 11pt; line-height: 14pt; }
-  .story-marker { margin: 5px 5px 0; }
+  .upvote { width: 18px; padding-top: 5px; }
+  .submission { grid-template-columns: 18px minmax(0, 1fr); }
+  .profile-vote-row { grid-template-columns: 18px minmax(0, 1fr); }
   .comment-text { font-size: 10pt; }
   .profile, .brief, .discussion { padding: 10px 4px; }
 }

@@ -1,6 +1,7 @@
 ---
 import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, type Link } from '../lib/links';
 import Time from './Time.astro';
+import Vote from './Vote.astro';
 import '../styles/global.css';
 
 interface Props { links: Link[]; total: number; page: number; pages: number }
@@ -26,10 +27,10 @@ const { links, total, page, pages } = Astro.props;
         {links.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
           {links.map((link, index) => <li>
             <span class="rank" aria-hidden="true">{(page - 1) * PAGE_SIZE + index + 1}.</span>
-            <span class="story-marker" aria-hidden="true"></span>
+            <Vote id={link.id} title={link.title} />
             <div class="entry">
               <div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div>
-              <div class="entry-meta">by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
+              <div class="entry-meta"><span data-vote-score={link.id}>… points</span> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
             </div>
           </li>)}
         </ol> : <div class="empty"><p>Nothing here yet.</p><span>Set your <a href="/criteria">criteria</a>. Curated links will appear here.</span></div>}

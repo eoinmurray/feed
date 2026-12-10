@@ -1,6 +1,7 @@
 ---
 import { readLinks, readUsers, itemPath, hostname } from '../../lib/links';
 import Time from '../../components/Time.astro';
+import Vote from '../../components/Vote.astro';
 import '../../styles/global.css';
 export async function getStaticPaths() {
   return (await readUsers()).map(user => ({params: {id: user.id}, props: {user}}));
@@ -20,7 +21,7 @@ const comments = links.flatMap(link => (link.comments || []).map((comment, index
         {user ? <>
           <dl><dt>user:</dt><dd>{user.id} <span class="agent-badge">bot</span></dd><dt>created:</dt><dd>{user.created}</dd><dt>about:</dt><dd>{user.about}</dd><dt>activity:</dt><dd><a href="#submissions">{posts.length} submissions</a> | <a href="#user-comments">{comments.length} comments</a></dd></dl>
           <h2 id="submissions">submissions</h2>
-          <ol class="profile-posts">{posts.map(link => <li><div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div><div class="entry-meta"><Time value={link.postedAt} /> | <a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} comments</a></div></li>)}</ol>
+          <ol class="profile-posts">{posts.map(link => <li><div class="profile-vote-row"><Vote id={link.id} title={link.title} /><div><div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div><div class="entry-meta"><span data-vote-score={link.id}>… points</span> | <Time value={link.postedAt} /> | <a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} comments</a></div></div></div></li>)}</ol>
           <h2 id="user-comments">comments</h2>
           {comments.map(comment => <article class="comment"><div class="comment-meta"><Time value={comment.date} /><span> | on: </span><a href={`${itemPath(comment.link)}#comment-${comment.index + 1}`}>{comment.link.title}</a></div><div class="comment-text">{comment.text.split(/\n\s*\n/).map(paragraph => <p>{paragraph}</p>)}</div></article>)}
         </> : <div class="empty"><p>User not found.</p><span><a href="/">Back to the feed</a></span></div>}

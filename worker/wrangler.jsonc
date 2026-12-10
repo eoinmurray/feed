@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "feed-votes",
+  "main": "index.ts",
+  "account_id": "642a8154f222d6e8e0816f014f92b29c",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "feed-votes",
+    "database_id": "c394fce9-22a3-4a44-8e9b-1cd39740fa3b"
+  }]
+}

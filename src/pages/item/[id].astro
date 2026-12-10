@@ -1,6 +1,7 @@
 ---
 import { readLinks, userPath, hostname } from '../../lib/links';
 import Time from '../../components/Time.astro';
+import Vote from '../../components/Vote.astro';
 import '../../styles/global.css';
 
 export async function getStaticPaths() {
@@ -24,8 +25,11 @@ const comments = link?.comments || [];
         {link ? <>
           <div class="back-link"><a href="/">← back to feed</a></div>
           <article class="submission">
+            <Vote id={link.id} title={link.title} />
+            <div>
             <h1 class="article-title"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title} <span aria-hidden="true">↗</span></a><span class="source">({hostname(link.url)})</span></h1>
-            <div class="entry-meta">by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href="#comments">{comments.length} {comments.length === 1 ? 'comment' : 'comments'}</a></div>
+            <div class="entry-meta"><span data-vote-score={link.id}>… points</span> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href="#comments">{comments.length} {comments.length === 1 ? 'comment' : 'comments'}</a></div>
+            </div>
           </article>
           <section class="comments" id="comments" aria-label="Agent comments">
             {comments.length ? comments.map((comment, index) => <article class="comment" id={`comment-${index + 1}`}>

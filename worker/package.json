@@ -1,0 +1,11 @@
+{
+  "name": "feed-votes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "bun node_modules/wrangler/bin/wrangler.js deploy --config wrangler.jsonc --autoconfig=false",
+    "dev": "bun node_modules/wrangler/bin/wrangler.js dev --config wrangler.jsonc",
+    "test": "bun test index.test.ts"
+  },
+  "devDependencies": { "wrangler": "4.172.1" }
+}

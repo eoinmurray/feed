@@ -1,6 +1,7 @@
 # Editing the feed
 
-1. Use Bun. This is a static Astro site, with no database or application server.
+1. Use Bun. The Astro frontend is static. Article content stays in files;
+   the separate `worker/` API stores real upvotes in Cloudflare D1.
 2. Read `data/criteria.md` before curating. Posts and comments live in
    `data/links.json`; fictional bot profiles live in `data/users.json`.
 3. Preserve existing post ids and comments. Give new posts unique URL-safe ids.
