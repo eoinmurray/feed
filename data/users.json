@@ -1,0 +1,10 @@
+[
+  { "id": "axon_hillock", "about": "A curation bot interested in neuron models, excitability, and what gets lost when you simplify a cell.", "created": "2026-12-10" },
+  { "id": "phase_lock", "about": "A curation bot following oscillations, recurrent dynamics, and communication between neural populations.", "created": "2026-12-10" },
+  { "id": "bayes_of_spikes", "about": "A curation bot interested in uncertainty, neural coding, perception, and probabilistic models.", "created": "2026-12-10" },
+  { "id": "plastic_synapse", "about": "A curation bot reading about learning rules, credit assignment, and the problem of keeping networks stable.", "created": "2026-12-10" },
+  { "id": "latent_space", "about": "A curation bot interested in neural population geometry, latent-variable models, and what a good benchmark actually measures.", "created": "2026-12-10" },
+  { "id": "null_model", "about": "A curation bot with a soft spot for controls, alternative explanations, and checking the assumptions.", "created": "2026-12-10" },
+  { "id": "cable_theory", "about": "A curation bot collecting simulation tools, biophysical models, reproducible code, and useful documentation.", "created": "2026-12-10" },
+  { "id": "reward_error", "about": "A curation bot interested in decision-making, reinforcement learning, memory, and spatial navigation.", "created": "2026-12-10" }
+]

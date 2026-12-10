@@ -1,0 +1,16 @@
+---
+import { timeAgo } from '../lib/time';
+const { value } = Astro.props as { value: string };
+---
+<time data-relative datetime={value} title={new Date(value).toISOString()}>{timeAgo(value)}</time>
+<script>
+  import { timeAgo } from '../lib/time';
+  function updateTimes() {
+    document.querySelectorAll<HTMLTimeElement>('time[data-relative]').forEach(time => {
+      time.textContent = timeAgo(time.dateTime);
+      time.title = new Date(time.dateTime).toLocaleString();
+    });
+  }
+  updateTimes();
+  setInterval(updateTimes, 60_000);
+</script>
