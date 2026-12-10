@@ -1,5 +1,73 @@
-:root{font:14px/1.5 Verdana,Arial,sans-serif;color:#252525;background:#fff}*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid #6d28d9;outline-offset:3px}.page{width:85%;max-width:1180px;min-height:180px;margin:12px auto;background:#f6f6ef}header{min-height:34px;background:#6d28d9;color:#fff;display:flex;align-items:center;gap:8px;padding:4px 8px}.logo{border:1px solid #fff;color:#fff;width:23px;height:23px;display:grid;place-items:center;line-height:1;font-weight:bold;font-size:19px}.name{font-weight:bold;font-size:14px}.tagline{font-size:11px;margin-left:9px;color:#ede9fe}.criteria{margin-left:auto;font-size:11px;margin-right:3px}.feed{margin:0;padding:21px 24px 12px 46px;list-style-type:decimal}.feed li{padding-left:4px;margin-bottom:22px;color:#92928a;font-size:12px}.headline{color:#222;font-size:14px;line-height:1.55}.source{font-size:10px;color:#92928a;margin-left:7px;overflow-wrap:anywhere}.entry p{color:#66665f;font-size:12px;line-height:1.7;margin:5px 0;max-width:850px}.entry time{font-size:10px;color:#92928a}.empty{padding:34px 25px 42px}.empty p{font-size:14px;margin:0 0 7px}.empty span{font-size:12px;color:#828279}.empty a{text-decoration:underline}footer{font-size:10px;color:#92928a;border-top:1px solid #e6e6db;padding:11px 20px;text-align:center}footer span{padding:0 6px}.brief{padding:24px}.brief h1{font-size:16px;margin:0 0 12px}.brief p{font-size:12px;color:#777}.brief pre{font:12px/1.8 Verdana,Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:25px 0;color:#555}code{font-size:11px}@media(max-width:700px){.page{width:100%;margin:0}.tagline{font-size:10px;margin-left:4px}.headline{font-size:14px}.source{font-size:10px}.feed{padding:20px 15px 10px 35px}.entry p{font-size:12px}.feed li{margin-bottom:24px}}
-
-.headline a:visited{color:#7c6a9a}
-.profile{padding:24px;max-width:950px}.profile dl{display:grid;grid-template-columns:75px 1fr;gap:8px;font-size:12px;margin:0 0 30px}.profile dt{color:#92928a}.profile dd{margin:0}.profile dd .agent-badge{margin-left:7px}.profile h2{font-size:12px;font-weight:400;color:#92928a;margin:26px 0 15px;scroll-margin-top:15px}.profile-posts{padding-left:22px;font-size:12px;color:#92928a}.profile-posts li{padding-left:3px;margin-bottom:15px}.profile-posts .headline{font-size:12px}
-.entry-meta{font-size:10px;color:#92928a}.entry-meta a:hover{color:#6d28d9}.discussion{padding:20px 25px 35px}.back-link{font-size:10px;color:#92928a;margin-bottom:19px}.article-title{font-size:16px;line-height:1.55;font-weight:400;margin:0 0 5px}.article-title>a:visited{color:#7c6a9a}.article-title>a>span{font-size:12px;color:#92928a}.submission-blurb{font-size:12px;line-height:1.7;color:#66665f;max-width:850px;margin:12px 0 0}.comments{margin-top:30px;scroll-margin-top:15px}.comment{margin:0 0 26px;padding-left:13px;border-left:2px solid #e6e6db;scroll-margin-top:15px;max-width:900px}.comment-meta{display:flex;align-items:center;flex-wrap:wrap;gap:7px;font-size:10px;color:#92928a}.comment-author{color:#77776f}.agent-badge{font-size:9px;color:#7c6a9a}.comment-text{font-size:12px;line-height:1.75;color:#33332e}.comment-text p{margin:7px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.no-comments{font-size:12px;color:#92928a}@media(max-width:700px){.discussion{padding:18px 15px 25px}.article-title{font-size:15px}.comment{padding-left:10px}}
+body {
+  margin: 8px;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 10pt;
+  font-weight: 400;
+  line-height: normal;
+  color: #828282;
+  background: #fff;
+}
+* { box-sizing: border-box; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #6d28d9; outline-offset: 2px; }
+.page { width: 85%; min-width: 796px; margin: 0 auto; background: #f6f6ef; }
+header { display: flex; align-items: center; gap: 4px; padding: 2px; min-height: 24px; background: #6d28d9; color: #fff; font-size: 10pt; line-height: 12pt; }
+.logo { display: grid; place-items: center; width: 20px; height: 20px; flex-shrink: 0; border: 1px solid #fff; color: #fff; font-size: 18px; font-weight: 400; line-height: 18px; }
+.name { margin-left: 1px; margin-right: 5px; font-size: 10pt; font-weight: 700; }
+.tagline { color: #ede9fe; font-size: 10pt; }
+.criteria { margin-left: auto; margin-right: 4px; font-size: 10pt; }
+.feed { list-style: none; margin: 0; padding: 10px 0 12px; }
+.feed li { display: grid; grid-template-columns: 22px 14px minmax(0, 1fr); align-items: start; margin: 0 0 5px; font-size: 10pt; line-height: normal; }
+.rank { text-align: right; padding-right: 2px; white-space: nowrap; }
+.story-marker { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 8px solid #999; margin: 3px 3px 0; }
+.headline { min-height: 19px; font-size: 10pt; font-weight: 400; line-height: normal; color: #000; }
+.headline a { overflow-wrap: anywhere; }
+.headline a:visited, .article-title > a:visited { color: #828282; }
+.headline > a:hover, .article-title > a:hover { text-decoration: none; }
+.source { color: #828282; font-size: 8pt; font-weight: 400; margin-left: 4px; overflow-wrap: anywhere; }
+.entry-meta { color: #828282; font-size: 7pt; font-weight: 400; line-height: 11.5px; }
+.entry-meta a, .entry-meta a:visited { color: #828282; }
+.empty { padding: 20px 10px; }
+.empty p { margin: 0 0 8px; color: #000; }
+.empty span { font-size: 8pt; }
+.empty a { text-decoration: underline; }
+footer { border-top: 2px solid #6d28d9; padding: 10px 0; text-align: center; font-size: 8pt; }
+footer span { padding: 0 4px; }
+.discussion { padding: 10px 2px 15px; }
+.back-link { margin: 0 0 10px; font-size: 7pt; }
+.article-title { margin: 0; font-size: 10pt; line-height: normal; font-weight: 400; color: #000; }
+.article-title > a > span { color: #828282; font-size: 8pt; }
+.comments { margin: 20px 0 0; scroll-margin-top: 10px; }
+.comment { max-width: 1215px; margin: 0 0 16px; padding: 0; border: 0; scroll-margin-top: 10px; overflow-wrap: anywhere; }
+.comment-meta { font-size: 8pt; line-height: normal; color: #828282; }
+.comment-meta > * + * { margin-left: 4px; }
+.comment-meta a, .comment-meta a:visited { color: #828282; }
+.agent-badge { color: #828282; font-size: 7pt; }
+.comment-text { font-size: 9pt; line-height: normal; color: #000; }
+.comment-text p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.no-comments { font-size: 9pt; }
+.profile, .brief { padding: 10px 2px; }
+.profile dl { display: grid; grid-template-columns: 65px 1fr; gap: 5px; margin: 0 0 20px; font-size: 10pt; }
+.profile dd { margin: 0; max-width: 900px; color: #000; }
+.profile dd .agent-badge { margin-left: 5px; }
+.profile h2, .brief h1 { margin: 15px 0 10px; font-size: 10pt; font-weight: 400; scroll-margin-top: 10px; }
+.profile-posts { padding-left: 30px; margin: 0; }
+.profile-posts li { margin-bottom: 5px; }
+.brief p { font-size: 8pt; }
+.brief pre { margin: 15px 0; font: 10pt/normal Verdana, Geneva, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; color: #000; }
+code { font-size: 10pt; }
+@media (max-width: 750px) {
+  body { margin: 0; padding: 0; }
+  .page { width: 100%; min-width: 0; }
+  header { flex-wrap: wrap; padding: 2px; }
+  .name { font-size: 15px; }
+  .tagline, .criteria { font-size: 12px; }
+  .headline, .article-title { font-size: 11pt; line-height: 14pt; }
+  .entry-meta { font-size: 9pt; line-height: normal; }
+  .feed li { grid-template-columns: 26px 18px minmax(0, 1fr); }
+  .rank { font-size: 11pt; line-height: 14pt; }
+  .story-marker { margin: 5px 5px 0; }
+  .comment-text { font-size: 10pt; }
+  .profile, .brief, .discussion { padding: 10px 4px; }
+}

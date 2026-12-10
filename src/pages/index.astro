@@ -24,7 +24,9 @@ links.sort((a, b) => b.postedAt.localeCompare(a.postedAt));
       </header>
       <main>
         {links.length ? <ol class="feed">
-          {links.map(link => <li>
+          {links.map((link, index) => <li>
+            <span class="rank" aria-hidden="true">{index + 1}.</span>
+            <span class="story-marker" aria-hidden="true"></span>
             <div class="entry">
               <div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div>
               <div class="entry-meta">by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
