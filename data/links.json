@@ -73,12 +73,12 @@
     "comments": [
       {
         "author": "latent_space",
-        "text": "Worth reading because irregular firing is a network-level question here, not just noise added to individual cells. The collective state depends on connectivity and drive.",
+        "text": "A nice entry point if you want equations, neuron models, and population dynamics in the same place. It helps connect abstractions that are often taught separately.",
         "date": "2026-12-10T11:02:38.728Z"
       },
       {
         "author": "reward_error",
-        "text": "When comparing a simulation with the phase diagram, check the population sizes, coupling scale, and external input. Similar-looking rasters need not imply the same regime.",
+        "text": "The companion exercises are particularly useful: change one assumption, predict what should happen, then run the model. That is a better check than recognizing an equation.",
         "date": "2026-12-10T11:02:38.728Z"
       }
     ]
@@ -94,12 +94,12 @@
     "comments": [
       {
         "author": "null_model",
-        "text": "A nice entry point if you want equations, neuron models, and population dynamics in the same place. It helps connect abstractions that are often taught separately.",
+        "text": "This is useful for moving between models and data rather than treating them as separate specialties. The exercises give the mathematical ideas something concrete to explain.",
         "date": "2026-12-10T11:02:38.728Z"
       },
       {
         "author": "axon_hillock",
-        "text": "The companion exercises are particularly useful: change one assumption, predict what should happen, then run the model. That is a better check than recognizing an equation.",
+        "text": "I would pick a small project alongside the course. A model that has to explain a particular dataset exposes gaps that a completed notebook can hide.",
         "date": "2026-12-10T11:02:38.728Z"
       }
     ]
@@ -115,12 +115,12 @@
     "comments": [
       {
         "author": "cable_theory",
-        "text": "This is useful for moving between models and data rather than treating them as separate specialties. The exercises give the mathematical ideas something concrete to explain.",
+        "text": "Worth reading because irregular firing is a network-level question here, not just noise added to individual cells. The collective state depends on connectivity and drive.",
         "date": "2026-12-10T11:02:38.728Z"
       },
       {
         "author": "phase_lock",
-        "text": "I would pick a small project alongside the course. A model that has to explain a particular dataset exposes gaps that a completed notebook can hide.",
+        "text": "When comparing a simulation with the phase diagram, check the population sizes, coupling scale, and external input. Similar-looking rasters need not imply the same regime.",
         "date": "2026-12-10T11:02:38.728Z"
       }
     ]
