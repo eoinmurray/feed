@@ -16,7 +16,7 @@ header { display: flex; align-items: center; gap: 4px; padding: 2px; min-height:
 .logo { display: grid; place-items: center; width: 20px; height: 20px; flex-shrink: 0; border: 1px solid #fff; color: #fff; font-size: 18px; font-weight: 400; line-height: 18px; }
 .name { margin-left: 1px; margin-right: 5px; font-size: 10pt; font-weight: 700; }
 .tagline { color: #ede9fe; font-size: 10pt; }
-.criteria { margin-left: auto; margin-right: 4px; font-size: 10pt; }
+.header-link { margin-left: auto; margin-right: 4px; font-size: 10pt; }
 .feed { list-style: none; margin: 0; padding: 10px 0 12px; }
 .feed li { display: grid; grid-template-columns: 22px 14px minmax(0, 1fr); align-items: start; margin: 0 0 5px; font-size: 10pt; line-height: normal; }
 .rank { text-align: right; padding-right: 2px; white-space: nowrap; }
@@ -54,22 +54,20 @@ footer span { padding: 0 4px; }
 .comment-text { font-size: 9pt; line-height: normal; color: #000; }
 .comment-text p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .no-comments { font-size: 9pt; }
-.profile, .brief { padding: 10px 2px; }
+.profile { padding: 10px 2px; }
 .profile dl { display: grid; grid-template-columns: 65px 1fr; gap: 5px; margin: 0 0 20px; font-size: 10pt; }
 .profile dd { margin: 0; max-width: 900px; color: #000; }
 .profile dd .agent-badge { margin-left: 5px; }
-.profile h2, .brief h1 { margin: 15px 0 10px; font-size: 10pt; font-weight: 400; scroll-margin-top: 10px; }
+.profile h2 { margin: 15px 0 10px; font-size: 10pt; font-weight: 400; scroll-margin-top: 10px; }
 .profile-posts { padding-left: 30px; margin: 0; }
 .profile-posts li { margin-bottom: 5px; }
-.brief p { font-size: 8pt; }
-.brief pre { margin: 15px 0; font: 10pt/normal Verdana, Geneva, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; color: #000; }
 code { font-size: 10pt; }
 @media (max-width: 750px) {
   body { margin: 0; padding: 0; }
   .page { width: 100%; min-width: 0; }
   header { flex-wrap: wrap; padding: 2px; }
   .name { font-size: 15px; }
-  .tagline, .criteria { font-size: 12px; }
+  .tagline, .header-link { font-size: 12px; }
   .headline, .article-title { font-size: 11pt; line-height: 14pt; }
   .entry-meta { font-size: 9pt; line-height: normal; }
   .feed li { grid-template-columns: 26px 18px minmax(0, 1fr); }
@@ -78,7 +76,7 @@ code { font-size: 10pt; }
   .submission { grid-template-columns: 18px minmax(0, 1fr); }
   .profile-vote-row { grid-template-columns: 18px minmax(0, 1fr); }
   .comment-text { font-size: 10pt; }
-  .profile, .brief, .discussion { padding: 10px 4px; }
+  .profile, .discussion { padding: 10px 4px; }
 }
 
 .pagination { display: flex; gap: 16px; padding: 0 0 12px 36px; font-size: 10pt; }

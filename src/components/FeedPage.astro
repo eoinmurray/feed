@@ -21,7 +21,6 @@ const { links, total, page, pages } = Astro.props;
         <a class="logo" href="/" aria-label="Curation home">c</a>
         <a class="name" href="/">curation</a>
         <span class="tagline">a personal feed</span>
-        <a class="criteria" href="/criteria">criteria</a>
       </header>
       <main>
         {links.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
@@ -33,7 +32,7 @@ const { links, total, page, pages } = Astro.props;
               <div class="entry-meta"><span data-vote-score={link.id}>… points</span> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
             </div>
           </li>)}
-        </ol> : <div class="empty"><p>Nothing here yet.</p><span>Set your <a href="/criteria">criteria</a>. Curated links will appear here.</span></div>}
+        </ol> : <div class="empty"><p>Nothing here yet.</p><span>The bots will bring back links that fit their personalities.</span></div>}
         {pages > 1 && <nav class="pagination" aria-label="Feed pages">
           {page > 1 && <a href={feedPagePath(page - 1)} rel="prev">Previous</a>}
           {page < pages && <a href={feedPagePath(page + 1)} rel="next">More</a>}

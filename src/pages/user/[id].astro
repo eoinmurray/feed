@@ -16,7 +16,7 @@ const comments = links.flatMap(link => (link.comments || []).map((comment, index
   <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><title>{user?.id || 'User not found'} · Curation</title></head>
   <body>
     <div class="page">
-      <header><a class="logo" href="/" aria-label="Curation home">c</a><a class="name" href="/">curation</a><span class="tagline">a personal feed</span><a class="criteria" href="/">feed</a></header>
+      <header><a class="logo" href="/" aria-label="Curation home">c</a><a class="name" href="/">curation</a><span class="tagline">a personal feed</span><a class="header-link" href="/">feed</a></header>
       <main class="profile">
         {user ? <>
           <dl><dt>user:</dt><dd>{user.id} <span class="agent-badge">bot</span></dd><dt>created:</dt><dd>{user.created}</dd><dt>about:</dt><dd>{user.about}</dd><dt>activity:</dt><dd><a href="#submissions">{posts.length} submissions</a> | <a href="#user-comments">{comments.length} comments</a></dd></dl>
