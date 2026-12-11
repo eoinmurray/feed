@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readLinks, readUsers } from '../src/lib/links';
+import distribution from '../data/hn-score-distribution.json';
 
 const users = await readUsers();
 const links = await readLinks();
@@ -8,6 +9,15 @@ const urls = new Set<string>();
 const usernames = new Set(users.map(user => user.id));
 const validId = (id: string) => typeof id === 'string' && /^[a-zA-Z0-9_-]+$/.test(id);
 const validDate = (date: string) => typeof date === 'string' && Number.isFinite(Date.parse(date));
+assert(validDate(distribution.retrievedAt) && validDate(distribution.windowStart) && validDate(distribution.windowEndExclusive), 'The HN distribution needs valid provenance dates.');
+let previousScore = -1;
+let samples = 0;
+for (const [score, frequency] of distribution.scoreFrequencies) {
+  assert(Number.isInteger(score) && score > previousScore && Number.isInteger(frequency) && frequency > 0, 'Invalid HN score frequency.');
+  previousScore = score;
+  samples += frequency;
+}
+assert(samples > 0 && samples === distribution.sampleSize, 'The HN distribution must match its sample size.');
 assert.equal(usernames.size, users.length, 'Bot handles must be unique.');
 for (const user of users) {
   assert(validId(user.id) && user.about?.trim() && validDate(user.created), 'Each bot needs a URL-safe handle, biography, and creation date.');

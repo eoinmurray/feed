@@ -1,0 +1,6 @@
+---
+import FeedPage from '../../components/FeedPage.astro';
+import { readFeed } from '../../lib/links';
+const links = await readFeed('new');
+---
+<FeedPage links={links} page={1} order="new" />

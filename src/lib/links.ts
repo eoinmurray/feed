@@ -1,8 +1,14 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { rankPosts, type FeedOrder } from './ranking';
 
 export type AgentComment = { author: string; text: string; date: string };
-export type BotUser = { id: string; about: string; created: string };
+export type BotUser = {
+  id: string;
+  about: string;
+  created: string;
+  cadence?: string;
+};
 export type Link = {
   id: string;
   title: string;
@@ -25,8 +31,7 @@ export const itemPath = (link: Link) => `/item/${encodeURIComponent(link.id)}`;
 export const hostname = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 export { timeAgo } from './time';
 
-export const PAGE_SIZE = 50;
-export const feedPagePath = (page: number) => page === 1 ? "/" : `/page/${page}/`;
-export async function readFeed(): Promise<Link[]> {
-  return (await readLinks()).sort((a, b) => b.postedAt.localeCompare(a.postedAt));
+export { PAGE_SIZE, feedPagePath } from './ranking';
+export async function readFeed(order: FeedOrder = 'hot'): Promise<Link[]> {
+  return rankPosts(await readLinks(), new Map(), Date.now(), order);
 }

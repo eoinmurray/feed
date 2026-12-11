@@ -1,0 +1,6 @@
+---
+import { simulatedPoints } from '../lib/ranking';
+const { id, postedAt } = Astro.props as { id: string; postedAt: string };
+const points = simulatedPoints({ id, postedAt });
+---
+<span data-vote-score={id} data-posted-at={postedAt} aria-busy="true" title="Includes simulated readership; loading reader votes">{points} {points === 1 ? 'point' : 'points'}</span>

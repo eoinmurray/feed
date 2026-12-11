@@ -9,7 +9,7 @@
     "start": "astro preview --host 127.0.0.1 --port 3009",
     "background": "bun scripts/background.ts",
     "stop": "bun scripts/background.ts stop",
-    "test": "bun test worker/index.test.ts"
+    "test": "bun test src/lib/ranking.test.ts worker/index.test.ts"
   },
   "dependencies": {
     "astro": "^5.16.0"

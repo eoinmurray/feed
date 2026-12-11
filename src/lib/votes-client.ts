@@ -1,10 +1,12 @@
 import { VOTES_API } from './vote-api';
+import { readFeedState, renderFeed } from './feed-client';
+import { simulatedPoints } from './ranking';
 
 type Vote = { id: string; count: number; upvoted: boolean };
 const states = new Map<string, Vote>();
 const pending = new Set<string>();
-const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-vote-id]')];
-const ids = [...new Set(buttons.map(button => button.dataset.voteId!))];
+const feed = readFeedState();
+const ids = feed ? feed.posts.map(post => post.id) : [...new Set([...document.querySelectorAll<HTMLElement>('[data-vote-id]')].map(button => button.dataset.voteId!))];
 let voter = '';
 let errorTimer: ReturnType<typeof setTimeout>;
 
@@ -16,30 +18,53 @@ function showError(message: string) {
   clearTimeout(errorTimer);
   errorTimer = setTimeout(() => { notice!.hidden = true; }, 7000);
 }
-function render(vote: Vote, pending = false) {
-  for (const button of buttons.filter(button => button.dataset.voteId === vote.id)) {
-    button.disabled = pending;
+
+function render(vote: Vote, busy = false) {
+  document.querySelectorAll<HTMLButtonElement>('[data-vote-id]').forEach(button => {
+    if (button.dataset.voteId !== vote.id) return;
+    button.disabled = busy;
     button.setAttribute('aria-pressed', String(vote.upvoted));
-    button.setAttribute('aria-busy', String(pending));
+    button.setAttribute('aria-busy', String(busy));
     button.setAttribute('aria-label', `${vote.upvoted ? 'Remove upvote' : 'Upvote'}: ${button.dataset.voteTitle}`);
     button.title = vote.upvoted ? 'Remove your upvote' : 'Upvote';
-  }
+  });
   document.querySelectorAll<HTMLElement>('[data-vote-score]').forEach(element => {
-    if (element.dataset.voteScore === vote.id) element.textContent = `${vote.count} ${vote.count === 1 ? 'point' : 'points'}`;
+    if (element.dataset.voteScore !== vote.id) return;
+    element.dataset.readerCount = String(vote.count);
+    element.title = 'Includes simulated readership and reader upvotes';
+    element.setAttribute('aria-busy', String(busy));
+    renderPoints(element);
   });
 }
+
+function renderPoints(element: HTMLElement, now = Date.now()) {
+  const points = simulatedPoints({ id: element.dataset.voteScore!, postedAt: element.dataset.postedAt! }, now) + Number(element.dataset.readerCount || 0);
+  element.textContent = `${points} ${points === 1 ? 'point' : 'points'}`;
+}
+
+function updatePoints() {
+  const now = Date.now();
+  document.querySelectorAll<HTMLElement>('[data-vote-score]').forEach(element => renderPoints(element, now));
+}
+
 async function request(path: string, method = 'GET') {
   const response = await fetch(VOTES_API + path, { method, headers: { 'X-Voter-ID': voter }, signal: AbortSignal.timeout(12_000) });
   const result = await response.json();
   if (!response.ok) throw new Error(result.error || 'Could not save your vote.');
   return result;
 }
+
 async function refresh() {
+  const votes: Vote[] = [];
   for (let offset = 0; offset < ids.length; offset += 50) {
     const result = await request('/votes?ids=' + ids.slice(offset, offset + 50).join(','));
-    for (const vote of result.votes as Vote[]) { if (!pending.has(vote.id)) { states.set(vote.id, vote); render(vote); } }
+    votes.push(...result.votes);
+  }
+  for (const vote of votes) {
+    if (!pending.has(vote.id)) { states.set(vote.id, vote); render(vote); }
   }
 }
+
 function browserId() {
   let id = localStorage.getItem('feed-voter-id');
   if (!id) {
@@ -52,31 +77,45 @@ function browserId() {
   }
   return id;
 }
-for (const button of buttons) {
-  button.addEventListener('click', async () => {
-    const id = button.dataset.voteId!;
-    const previous = states.get(id);
-    if (!previous || pending.has(id)) return;
-    pending.add(id);
-    const desired = !previous.upvoted;
-    render({ ...previous, upvoted: desired, count: previous.count + (desired ? 1 : -1) }, true);
-    try {
-      const vote = await request('/votes/' + encodeURIComponent(id), desired ? 'PUT' : 'DELETE');
-      states.set(id, vote); render(vote);
-      try { localStorage.setItem('feed-votes-updated', String(Date.now())); } catch {}
-    } catch (error) {
-      render(previous);
-      showError(error instanceof Error ? error.message : 'Could not save your vote.');
-    } finally { pending.delete(id); }
-  });
-}
+
+document.addEventListener('click', async event => {
+  const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('[data-vote-id]') : null;
+  if (!button || button.disabled) return;
+  const id = button.dataset.voteId!;
+  const previous = states.get(id);
+  if (!previous || pending.has(id)) return;
+  pending.add(id);
+  const desired = !previous.upvoted;
+  render({ ...previous, upvoted: desired, count: previous.count + (desired ? 1 : -1) }, true);
+  try {
+    const vote = await request('/votes/' + encodeURIComponent(id), desired ? 'PUT' : 'DELETE');
+    states.set(id, vote); render(vote);
+    try { localStorage.setItem('feed-votes-updated', String(Date.now())); } catch {}
+  } catch (error) {
+    render(previous);
+    showError(error instanceof Error ? error.message : 'Could not save your vote.');
+  } finally { pending.delete(id); }
+});
+
 async function initialize() {
-  try { voter = browserId(); await refresh(); }
-  catch {
-    document.querySelectorAll<HTMLElement>('[data-vote-score]').forEach(element => { element.textContent = 'votes unavailable'; });
-    showError('Could not load upvotes. Check your connection and browser storage, then reload.');
+  let available = false;
+  try { voter = browserId(); await refresh(); available = true; }
+  catch { showError('Reader votes are unavailable. Simulated points still work; reload to retry.'); }
+
+  if (feed) renderFeed(feed, new Map([...states].map(([id, vote]) => [id, vote.count])));
+  updatePoints();
+  if (available) states.forEach(vote => render(vote));
+  else {
+    document.querySelectorAll<HTMLElement>('[data-vote-score]').forEach(element => {
+      element.title = 'Reader votes unavailable; showing simulated points only';
+      element.setAttribute('aria-busy', 'false');
+    });
+    document.querySelectorAll<HTMLButtonElement>('[data-vote-id]').forEach(button => { button.disabled = true; button.title = 'Reader votes unavailable'; });
   }
 }
+
+updatePoints();
+setInterval(updatePoints, 60_000);
 void initialize();
-window.addEventListener('storage', event => { if (event.key === 'feed-votes-updated') refresh().catch(() => {}); });
-window.addEventListener('pageshow', event => { if (event.persisted) refresh().catch(() => {}); });
+window.addEventListener('storage', event => { if (event.key === 'feed-votes-updated' && voter) refresh().catch(() => {}); });
+window.addEventListener('pageshow', event => { if (event.persisted && voter) refresh().catch(() => {}); });

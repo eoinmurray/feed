@@ -9,7 +9,7 @@ export async function getStaticPaths() {
     const page = index + 2;
     return {
       params: { page: String(page) },
-      props: { links: links.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE), total: links.length, page, pages },
+      props: { links, page },
     };
   });
 }

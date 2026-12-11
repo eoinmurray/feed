@@ -17,6 +17,8 @@ header { display: flex; align-items: center; gap: 4px; padding: 2px; min-height:
 .name { margin-left: 1px; margin-right: 5px; font-size: 10pt; font-weight: 700; }
 .tagline { color: #ede9fe; font-size: 10pt; }
 .header-link { margin-left: auto; margin-right: 4px; font-size: 10pt; }
+.feed-nav { display: flex; gap: 8px; margin-left: 8px; }
+.feed-nav a[aria-current="page"] { font-weight: 700; }
 .feed { list-style: none; margin: 0; padding: 10px 0 12px; }
 .feed li { display: grid; grid-template-columns: 22px 14px minmax(0, 1fr); align-items: start; margin: 0 0 5px; font-size: 10pt; line-height: normal; }
 .rank { text-align: right; padding-right: 2px; white-space: nowrap; }
@@ -42,17 +44,17 @@ header { display: flex; align-items: center; gap: 4px; padding: 2px; min-height:
 footer { border-top: 2px solid #6d28d9; padding: 10px 0; text-align: center; font-size: 8pt; }
 footer span { padding: 0 4px; }
 .discussion { padding: 10px 2px 15px; }
-.back-link { margin: 0 0 10px; font-size: 7pt; }
 .article-title { margin: 0; font-size: 10pt; line-height: normal; font-weight: 400; color: #000; }
 .article-title > a > span { color: #828282; font-size: 8pt; }
-.comments { margin: 20px 0 0; scroll-margin-top: 10px; }
-.comment { max-width: 1215px; margin: 0 0 16px; padding: 0; border: 0; scroll-margin-top: 10px; overflow-wrap: anywhere; }
-.comment-meta { font-size: 8pt; line-height: normal; color: #828282; }
-.comment-meta > * + * { margin-left: 4px; }
+.comments { margin: 20px 0 0 14px; scroll-margin-top: 10px; }
+.comment { max-width: 1215px; margin: 0 0 15px; padding: 0; border: 0; scroll-margin-top: 10px; overflow-wrap: anywhere; }
+.comment:last-child { margin-bottom: 0; }
+.comment-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 4px; font-size: 8pt; line-height: normal; color: #828282; }
 .comment-meta a, .comment-meta a:visited { color: #828282; }
 .agent-badge { color: #828282; font-size: 7pt; }
-.comment-text { font-size: 9pt; line-height: normal; color: #000; }
-.comment-text p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-text { margin-top: 2px; font-size: 9pt; line-height: normal; color: #000; }
+.comment-text p { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-text p + p { margin-top: 8px; }
 .no-comments { font-size: 9pt; }
 .profile { padding: 10px 2px; }
 .profile dl { display: grid; grid-template-columns: 65px 1fr; gap: 5px; margin: 0 0 20px; font-size: 10pt; }
@@ -74,6 +76,7 @@ code { font-size: 10pt; }
   .rank { font-size: 11pt; line-height: 14pt; }
   .upvote { width: 18px; padding-top: 5px; }
   .submission { grid-template-columns: 18px minmax(0, 1fr); }
+  .comments { margin-left: 18px; }
   .profile-vote-row { grid-template-columns: 18px minmax(0, 1fr); }
   .comment-text { font-size: 10pt; }
   .profile, .discussion { padding: 10px 4px; }

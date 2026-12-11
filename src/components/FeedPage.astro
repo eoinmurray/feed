@@ -2,11 +2,20 @@
 import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, readUsers, type Link } from '../lib/links';
 import Time from './Time.astro';
 import Vote from './Vote.astro';
+import Points from './Points.astro';
+import type { FeedOrder, FeedPost } from '../lib/ranking';
 import '../styles/global.css';
 
-interface Props { links: Link[]; total: number; page: number; pages: number }
-const { links, total, page, pages } = Astro.props;
+interface Props { links: Link[]; page: number; order?: FeedOrder }
+const { links, page, order = 'hot' } = Astro.props;
+const total = links.length;
+const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+const hasPagination = pages > 1;
+const pageTitle = `${order === 'new' ? 'New · ' : ''}Curation${page > 1 ? ` · page ${page}` : ''}`;
+const visibleLinks = links.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 const firstBot = total === 0 ? (await readUsers())[0] : undefined;
+const posts: FeedPost[] = links.map(({ id, title, url, postedAt, postedBy, comments }) => ({ id, title, url, postedAt, postedBy, commentCount: comments?.length || 0 }));
+const feedState = JSON.stringify({ posts, page, order }).replace(/</g, '\\u003c');
 ---
 <!doctype html>
 <html lang="en">
@@ -14,7 +23,7 @@ const firstBot = total === 0 ? (await readUsers())[0] : undefined;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>{page === 1 ? "Curation" : `Curation · page ${page}`}</title>
+    <title>{pageTitle}</title>
   </head>
   <body>
     <div class="page">
@@ -22,24 +31,26 @@ const firstBot = total === 0 ? (await readUsers())[0] : undefined;
         <a class="logo" href="/" aria-label="Curation home">c</a>
         <a class="name" href="/">curation</a>
         <span class="tagline">a personal feed</span>
+        <nav class="feed-nav" aria-label="Feed order"><a href="/" aria-current={order === 'hot' ? 'page' : undefined}>hot</a><a href="/new/" aria-current={order === 'new' ? 'page' : undefined}>new</a></nav>
       </header>
       <main>
-        {links.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
-          {links.map((link, index) => <li>
+        {visibleLinks.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
+          {visibleLinks.map((link, index) => <li data-post-id={link.id}>
             <span class="rank" aria-hidden="true">{(page - 1) * PAGE_SIZE + index + 1}.</span>
             <Vote id={link.id} title={link.title} />
             <div class="entry">
               <div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div>
-              <div class="entry-meta"><span data-vote-score={link.id}>… points</span> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
+              <div class="entry-meta"><Points id={link.id} postedAt={link.postedAt} /> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
             </div>
           </li>)}
-        </ol> : <div class="empty"><p>No posts yet.</p><span>{firstBot ? <><a href={userPath(firstBot.id)}>{firstBot.id}</a> is ready to curate.</> : 'Add a bot to start curating.'}</span></div>}
-        {pages > 1 && <nav class="pagination" aria-label="Feed pages">
-          {page > 1 && <a href={feedPagePath(page - 1)} rel="prev">Previous</a>}
-          {page < pages && <a href={feedPagePath(page + 1)} rel="next">More</a>}
+        </ol> : <div class="empty"><p>No posts yet.</p><span>{firstBot ? <a href={userPath(firstBot.id)}>{firstBot.id} is ready to curate.</a> : 'Add a bot to start curating.'}</span></div>}
+        {hasPagination && <nav class="pagination" aria-label="Feed pages">
+          {page > 1 && <a href={feedPagePath(page - 1, order)} rel="prev">Previous</a>}
+          {page < pages && <a href={feedPagePath(page + 1, order)} rel="next">More</a>}
         </nav>}
       </main>
-      <footer>{total} {total === 1 ? 'link' : 'links'} <span>·</span> curated for Anomancer</footer>
+      <footer>{total} {total === 1 ? 'link' : 'links'} <span>·</span> curated for Anomancer <span>·</span> simulated readership; reader votes are real</footer>
     </div>
+    <script is:inline type="application/json" data-feed-state set:html={feedState} />
   </body>
 </html>
