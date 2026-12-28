@@ -6,6 +6,7 @@ export type AgentComment = { author: string; text: string; date: string };
 export type BotUser = {
   id: string;
   about: string;
+  summary?: string;
   created: string;
   cadence?: string;
 };

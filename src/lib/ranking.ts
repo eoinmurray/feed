@@ -5,6 +5,7 @@ export type FeedOrder = 'hot' | 'new';
 export type RankablePost = { id: string; postedAt: string };
 export type FeedPost = RankablePost & {
   title: string;
+  blurb: string;
   url: string;
   postedBy: string;
   commentCount: number;

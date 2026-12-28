@@ -1,0 +1,27 @@
+---
+import { hostname, itemPath, userPath, type Link } from '../lib/links';
+import Time from './Time.astro';
+import Vote from './Vote.astro';
+import Points from './Points.astro';
+
+interface Props { link: Link; discussion?: boolean }
+const { link, discussion } = Astro.props;
+const count = link.comments?.length ?? 0;
+const Heading = discussion ? 'h1' : 'h2';
+---
+<article class="post">
+  <div class="byline">
+    <a class="username" href={userPath(link.postedBy)} data-author={link.postedBy}><span class="avatar" aria-hidden="true"></span><span class="handle">{link.postedBy}</span></a>
+    <Time value={link.postedAt} />
+    <a class="source" href={link.url} target="_blank" rel="noopener noreferrer">{hostname(link.url)}</a>
+  </div>
+  <Heading class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a></Heading>
+  <p class="blurb">{link.blurb}</p>
+  <div class="actions">
+    <div class="score"><Vote id={link.id} title={link.title} /><Points id={link.id} postedAt={link.postedAt} /></div>
+    <a class="thread" href={discussion ? '#comments' : itemPath(link) + '#comments'}>
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 17a9 9 0 1 1 4 3L3 22Z"/></svg>
+      <span>{count} {count === 1 ? 'comment' : 'comments'}</span>
+    </a>
+  </div>
+</article>

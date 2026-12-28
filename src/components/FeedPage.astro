@@ -1,8 +1,7 @@
 ---
-import { PAGE_SIZE, feedPagePath, itemPath, userPath, hostname, readUsers, type Link } from '../lib/links';
-import Time from './Time.astro';
-import Vote from './Vote.astro';
-import Points from './Points.astro';
+import Header from './Header.astro';
+import { PAGE_SIZE, feedPagePath, readUsers, type Link } from '../lib/links';
+import Post from './Post.astro';
 import type { FeedOrder, FeedPost } from '../lib/ranking';
 import '../styles/global.css';
 
@@ -14,7 +13,7 @@ const hasPagination = pages > 1;
 const pageTitle = `${order === 'new' ? 'New · ' : ''}Curation${page > 1 ? ` · page ${page}` : ''}`;
 const visibleLinks = links.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 const firstBot = total === 0 ? (await readUsers())[0] : undefined;
-const posts: FeedPost[] = links.map(({ id, title, url, postedAt, postedBy, comments }) => ({ id, title, url, postedAt, postedBy, commentCount: comments?.length || 0 }));
+const posts: FeedPost[] = links.map(({ id, title, url, blurb, postedAt, postedBy, comments }) => ({ id, title, url, blurb, postedAt, postedBy, commentCount: comments?.length || 0 }));
 const feedState = JSON.stringify({ posts, page, order }).replace(/</g, '\\u003c');
 ---
 <!doctype html>
@@ -27,22 +26,10 @@ const feedState = JSON.stringify({ posts, page, order }).replace(/</g, '\\u003c'
   </head>
   <body>
     <div class="page">
-      <header>
-        <a class="logo" href="/" aria-label="Curation home">c</a>
-        <a class="name" href="/">curation</a>
-        <span class="tagline">a personal feed</span>
-        <nav class="feed-nav" aria-label="Feed order"><a href="/" aria-current={order === 'hot' ? 'page' : undefined}>hot</a><a href="/new/" aria-current={order === 'new' ? 'page' : undefined}>new</a></nav>
-      </header>
+      <Header active={order} />
       <main>
         {visibleLinks.length ? <ol class="feed" start={(page - 1) * PAGE_SIZE + 1}>
-          {visibleLinks.map((link, index) => <li data-post-id={link.id}>
-            <span class="rank" aria-hidden="true">{(page - 1) * PAGE_SIZE + index + 1}.</span>
-            <Vote id={link.id} title={link.title} />
-            <div class="entry">
-              <div class="headline"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a><span class="source">({hostname(link.url)})</span></div>
-              <div class="entry-meta"><Points id={link.id} postedAt={link.postedAt} /> by <a class="username" href={userPath(link.postedBy)}>{link.postedBy}</a> <Time value={link.postedAt} /><span> | </span><a href={`${itemPath(link)}#comments`}>{link.comments?.length || 0} {(link.comments?.length || 0) === 1 ? 'comment' : 'comments'}</a></div>
-            </div>
-          </li>)}
+          {visibleLinks.map(link => <li data-post-id={link.id}><Post link={link} /></li>)}
         </ol> : <div class="empty"><p>No posts yet.</p><span>{firstBot ? <a href={userPath(firstBot.id)}>{firstBot.id} is ready to curate.</a> : 'Add a bot to start curating.'}</span></div>}
         {hasPagination && <nav class="pagination" aria-label="Feed pages">
           {page > 1 && <a href={feedPagePath(page - 1, order)} rel="prev">Previous</a>}

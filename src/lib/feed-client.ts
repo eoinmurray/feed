@@ -1,4 +1,4 @@
-import { PAGE_SIZE, rankPosts, simulatedPoints, type FeedOrder, type FeedPost } from './ranking';
+import { PAGE_SIZE, rankPosts, type FeedOrder, type FeedPost } from './ranking';
 import { timeAgo } from './time';
 
 export type FeedState = { posts: FeedPost[]; page: number; order: FeedOrder };
@@ -8,12 +8,6 @@ export function readFeedState(): FeedState | undefined {
   return data ? JSON.parse(data) : undefined;
 }
 
-function element<K extends keyof HTMLElementTagNameMap>(tag: K, text = '', className = '') {
-  const node = document.createElement(tag);
-  node.textContent = text;
-  if (className) node.className = className;
-  return node;
-}
 
 function rankedForVisit(state: FeedState, votes: ReadonlyMap<string, number>, now: number) {
   const ranked = rankPosts(state.posts, votes, now, state.order);
@@ -50,48 +44,42 @@ export function renderFeed(state: FeedState, votes: ReadonlyMap<string, number>,
   if (!feed) return;
   const first = (state.page - 1) * PAGE_SIZE;
   const posts = rankedForVisit(state, votes, now).slice(first, first + PAGE_SIZE);
-  const fragment = document.createDocumentFragment();
-  for (const [index, post] of posts.entries()) {
-    const row = element('li');
+  const rows = new Map(Array.from(feed.querySelectorAll<HTMLLIElement>('li'), row => [row.dataset.postId, row]));
+  const template = feed.firstElementChild;
+  if (!template) return;
+
+  // Reuse static cards. Only posts crossing a page boundary need new markup.
+  feed.replaceChildren(...posts.map(post => {
+    const existing = rows.get(post.id);
+    if (existing) return existing;
+    const row = template.cloneNode(true) as HTMLLIElement;
     row.dataset.postId = post.id;
-    const rank = element('span', `${first + index + 1}.`, 'rank');
-    rank.setAttribute('aria-hidden', 'true');
-    const button = element('button', '', 'upvote');
+    const button = row.querySelector('button')!;
     button.dataset.voteId = post.id;
     button.dataset.voteTitle = post.title;
     button.setAttribute('aria-label', `Upvote: ${post.title}`);
     button.setAttribute('aria-pressed', 'false');
-    button.title = 'Loading votes…';
-    button.disabled = true;
-    const triangle = element('span', '', 'vote-triangle');
-    triangle.setAttribute('aria-hidden', 'true');
-    button.append(triangle);
-    const entry = element('div', '', 'entry');
-    const headline = element('div', '', 'headline');
-    const title = element('a', post.title);
-    title.href = post.url;
-    title.target = '_blank';
-    title.rel = 'noopener noreferrer';
-    headline.append(title, element('span', `(${new URL(post.url).hostname.replace(/^www\./, '')})`, 'source'));
-    const meta = element('div', '', 'entry-meta');
-    const points = simulatedPoints(post, now) + (votes.get(post.id) || 0);
-    const score = element('span', `${points} ${points === 1 ? 'point' : 'points'}`);
+    const score = row.querySelector<HTMLElement>('[data-vote-score]')!;
     score.dataset.voteScore = post.id;
     score.dataset.postedAt = post.postedAt;
-    if (votes.has(post.id)) score.dataset.readerCount = String(votes.get(post.id));
-    score.title = 'Includes simulated readership and reader upvotes';
-    const author = element('a', post.postedBy, 'username');
+    score.dataset.readerCount = String(votes.get(post.id) ?? 0);
+    // votes-client refreshes all scores and button states after ranking.
+    const author = row.querySelector<HTMLAnchorElement>('.username')!;
     author.href = `/user/${encodeURIComponent(post.postedBy)}`;
-    const time = element('time', timeAgo(post.postedAt, now));
+    author.dataset.author = post.postedBy;
+    row.querySelector('.handle')!.textContent = post.postedBy;
+    const time = row.querySelector('time')!;
     time.dateTime = post.postedAt;
-    time.dataset.relative = '';
+    time.textContent = timeAgo(post.postedAt, now);
     time.title = new Date(post.postedAt).toLocaleString();
-    const comments = element('a', `${post.commentCount} ${post.commentCount === 1 ? 'comment' : 'comments'}`);
+    const title = row.querySelector<HTMLAnchorElement>('.headline a')!;
+    title.href = post.url;
+    title.textContent = post.title;
+    const source = row.querySelector<HTMLAnchorElement>('.source')!;    source.href = post.url;    source.textContent = new URL(post.url).hostname.replace(/^www\./, '');
+    row.querySelector('.blurb')!.textContent = post.blurb;
+    const comments = row.querySelector<HTMLAnchorElement>('.thread')!;
     comments.href = `/item/${encodeURIComponent(post.id)}#comments`;
-    meta.append(score, ' by ', author, ' ', time, ' | ', comments);
-    entry.append(headline, meta);
-    row.append(rank, button, entry);
-    fragment.append(row);
-  }
-  feed.replaceChildren(fragment);
+    comments.querySelector('span')!.textContent = `${post.commentCount} ${post.commentCount === 1 ? 'comment' : 'comments'}`;
+    return row;
+  }));
 }
