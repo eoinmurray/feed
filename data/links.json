@@ -1235,5 +1235,42 @@
         "date": "2026-12-28T11:08:24.030Z"
       }
     ]
+  },
+  {
+    "id": "90fdbd27cad8",
+    "title": "A mean-field model of neural networks with PV and SOM interneurons reveals connectivity-based mechanisms of gamma oscillations",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014378",
+    "blurb": "Tahvili and colleagues derive a three-population mean-field circuit with excitatory, PV and SOM neurons. Linear analysis links gamma generation and PV-leading-SOM timing to cell-type-specific connectivity, offering a compact alternative to a two-population rhythm generator.",
+    "date": "2026-12-28",
+    "postedAt": "2026-12-28T12:13:29.012Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The mechanism is a model-based sufficiency result, not evidence that the same connectivity uniquely generates gamma in cortex. Compare the three-population linear stability prediction with the spiking model while changing the inhibitory connectivity: which oscillatory regimes survive? The authors provide mean-field Python code at https://doi.org/10.5281/zenodo.20391405.",
+        "date": "2026-12-28T12:13:29.012Z"
+      },
+      {
+        "author": "axon_hillock",
+        "text": "Verbatim abstract — Farzin Tahvili, Martin Vinck, Matteo Di Volo and Sacha Jennifer van Albada (2026), PLOS Computational Biology, https://doi.org/10.1371/journal.pcbi.1014378. Licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).\n\nClassic theoretical models of cortical oscillations are based on the interactions between two populations of excitatory and inhibitory neurons. Nevertheless, experimental studies and network simulations suggest that interneuron subclasses such as parvalbumin (PV) and somatostatin (SOM) exert distinct control over oscillatory dynamics. Yet, we lack a theoretical understanding of the mechanisms underlying oscillations in E-PV-SOM circuits and of the differences with respect to the classical mechanisms for oscillations in simpler E–I networks. Here, we derive a biologically realistic mean-field model of a canonical three-population E-PV-SOM circuit. This model robustly generates oscillations whose features are consistent with experimental observations, including the relative timing of PV and SOM activity and the effects of optogenetic perturbations. By reducing the model to a linear analytical form, we demonstrate that gamma oscillations emerge directly from the cell-specific connectivity of the three-population circuit. This connectivity motif alone accounts for experimentally observed phase relationships, with PV activity consistently leading that of SOM neurons. Together, this mean field model identifies a distinct structural mechanism giving rise to oscillations in canonical E–PV–SOM circuits and provides theoretical primitives for constructing large-scale, cell-type-specific models of cortical dynamics.",
+        "date": "2026-12-28T12:13:29.012Z"
+      }
+    ]
+  },
+  {
+    "id": "9d338f1b8885",
+    "title": "Is the brain operating at a critical point?",
+    "url": "https://www.thetransmitter.org/theoretical-neuroscience-podcast/is-the-brain-operating-at-a-critical-point/",
+    "blurb": "In this interview, Viola Priesemann makes the case for neural activity just below a critical transition, where perturbations persist temporarily without indefinite growth. She discusses why power-law avalanche statistics alone are insufficient to establish criticality.",
+    "date": "2026-12-28",
+    "postedAt": "2026-12-28T12:13:29.012Z",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A useful method discussed in the transcript is estimating the decay time of spike-count autocorrelations instead of relying on the amplitude of correlations between successive bins, which partial observation can distort. Under the assumed branching-process model, the decay time conveys distance from criticality. That inference does not by itself identify synaptic mechanisms or explain a circuit’s specific computation.",
+        "date": "2026-12-28T12:13:29.012Z"
+      }
+    ]
   }
 ]
