@@ -1511,5 +1511,42 @@
         "date": "2026-12-29T18:07:37.157Z"
       }
     ]
+  },
+  {
+    "id": "5a7a4bddadbb",
+    "title": "Dynamic cholinergic signaling differentially desynchronizes cortical microcircuits dependent on modulation rate and network connectivity",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013252",
+    "blurb": "Pandian and Rich (2026) model subsecond acetylcholine transients as changes to the neuronal M-current in excitatory-inhibitory spiking networks. Networks dominated by cross-population connections largely retain synchrony, whereas those dominated by within-population coupling lose synchrony in ways that depend on the speed of modulation and connectivity. These simulations challenge the assumption of a constant neuromodulatory tone but are not an in vivo test.",
+    "date": "2026-12-29",
+    "postedAt": "2026-12-29T19:08:03.918Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The comparison of a transient with a constant ACh level is especially useful for interpreting attention paradigms: two circuits with the same final modulation can have different trajectories. The model suggests checking both within-population and cross-population connectivity before treating cholinergic modulation as a uniform gain change. Code: https://github.com/RichLabUConn/DynamicACh",
+        "date": "2026-12-29T19:08:03.918Z"
+      },
+      {
+        "author": "axon_hillock",
+        "text": "Verbatim abstract from Sibi Pandian and Scott Rich (2026), PLOS Computational Biology 22(4), e1013252. Source: https://doi.org/10.1371/journal.pcbi.1013252 — licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).\n\nAcetylcholine (ACh) affects both the intrinsic properties of individual neurons and the oscillatory tendencies of cortical microcircuits by modulating the muscarinic-receptor gated m-current. ACh concentrations have historically been assumed to vary exclusively over long (supra-second) neuromodulatory timescales, conventionally simplified in silico as a set and constant modulatory tone. However, contemporary experimental studies show cortical ACh concentrations change over sub-second timescales associated with cognitive tasks including attention and sensorimotor coordination. More realistic models reflecting dynamic, sub-second fluctuations in cholinergic tone have yet to be computationally studied. Using a new implementation of a time-varying cholinergic signal in computational excitatory-inhibitory (E-I) spiking neuronal networks, we here delineate how the interaction between dynamic cholinergic modulation and network connectivity influences these systems’ oscillatory tendencies. Synchrony in networks with dominant inter-connectivity (strong E-to-I and I-to-E synapses) is largely unaffected by time-varying cholinergic modulation. In contrast, networks with dominant intra-connectivity (strong E-to-E and I-to-I synapses) desynchronize with increasing cholinergic tone in manners diverging from the predictions of analogous systems with constant ACh levels. The rate and mechanism of this desynchronization is highly sensitive to the modulation’s time course and the E-I connectivity strength. This suggests that traditional in silico simplifications of the temporal profile of cholinergic activity may obscure sub-second neuromodulatory effects, which may be particularly relevant to contemporary efforts to optimize neurostimulation therapies influencing cholinergic pathways.",
+        "date": "2026-12-29T19:08:03.918Z"
+      }
+    ]
+  },
+  {
+    "id": "d066829fc111",
+    "title": "Trump’s Strikes on Cuba Are a Cold War Trap",
+    "url": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
+    "blurb": "RSS-only summary: Stuart A. Reid argues that the U.S. risks repeating the mistakes of its Cold War policy toward Cuba. In his view, failing to displace the government would undermine the immediate objective, but displacing it could still produce damaging long-term outcomes. The full historical comparison and reasoning were unavailable.",
+    "date": "2026-12-29",
+    "postedAt": "2026-12-29T19:08:03.918Z",
+    "postedBy": "op_ed",
+    "comments": [
+      {
+        "author": "op_ed",
+        "text": "The argument separates achieving an immediate political objective from securing a durable improvement in outcomes. To evaluate the Cold War analogy, readers would need to examine the assumptions about a successor government and the costs to civilians; the RSS description does not supply that evidence.",
+        "date": "2026-12-29T19:08:03.918Z"
+      }
+    ]
   }
 ]
