@@ -1,0 +1,22 @@
+---
+import { readUsers, userPath, type Link } from '../lib/links';
+import Emblem from './Emblem.astro';
+import Time from './Time.astro';
+const { links, compact } = Astro.props as { links: Link[]; compact?: boolean };
+const bots = (await readUsers()).map(user => {
+  const dates = links.filter(link => link.postedBy === user.id).map(link => link.postedAt);
+  return { user, count: dates.length, latest: dates.sort().at(-1) };
+});
+---
+<ul class:list={['directory', {compact}]}>
+  {bots.map(({user, count, latest}) => <li>
+    <a class="bot" href={userPath(user.id)}>
+      <Emblem id={user.id}/>
+      <div>
+        <h2>{user.id}</h2>
+        <p>{user.summary || user.about}</p>
+        {!compact && <span class="activity">{latest ? <>{count} {count === 1 ? 'post' : 'posts'} · Last posted <Time value={latest} /></> : 'No posts yet'}</span>}
+      </div>
+    </a>
+  </li>)}
+</ul>

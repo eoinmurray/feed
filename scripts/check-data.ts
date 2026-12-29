@@ -1,3 +1,4 @@
+import { checkMix, policyFor, windowSize } from "../src/lib/curation";
 import assert from 'node:assert/strict';
 import { readLinks, readUsers } from '../src/lib/links';
 import distribution from '../data/hn-score-distribution.json';
@@ -39,3 +40,10 @@ for (const link of links) {
   }
 }
 console.log(`Validated ${links.length} posts, ${links.flatMap(link => link.comments || []).length} comments, and ${users.length} bots.`);
+for (const { id } of users) {
+  const { recent, total, unknown, next } = checkMix(id, links);
+  const policy = policyFor(id);
+  const limit = policy.days === 2 ? '48 hours' : policy.days + ' days';
+  console.log(`${id}: ${recent}/${total} recent (target ${policy.recent}/${windowSize} within ${limit}). Next: ${next}.`);
+  if (unknown) console.warn(`${id}: skipped ${unknown} legacy posts with unknown publication dates.`);
+}

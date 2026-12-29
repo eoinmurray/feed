@@ -1,4 +1,5 @@
 import { PAGE_SIZE, rankPosts, type FeedOrder, type FeedPost } from './ranking';
+import { sourceName } from "./source";
 import { timeAgo } from './time';
 
 export type FeedState = { posts: FeedPost[]; page: number; order: FeedOrder };
@@ -54,7 +55,10 @@ export function renderFeed(state: FeedState, votes: ReadonlyMap<string, number>,
     if (existing) return existing;
     const row = template.cloneNode(true) as HTMLLIElement;
     row.dataset.postId = post.id;
-    const button = row.querySelector('button')!;
+    const expand = row.querySelector<HTMLButtonElement>('.expand')!;
+    expand.setAttribute('aria-expanded', 'false');
+    expand.textContent = 'Show more';
+    const button = row.querySelector<HTMLButtonElement>('.upvote')!;
     button.dataset.voteId = post.id;
     button.dataset.voteTitle = post.title;
     button.setAttribute('aria-label', `Upvote: ${post.title}`);
@@ -75,7 +79,10 @@ export function renderFeed(state: FeedState, votes: ReadonlyMap<string, number>,
     const title = row.querySelector<HTMLAnchorElement>('.headline a')!;
     title.href = post.url;
     title.textContent = post.title;
-    const source = row.querySelector<HTMLAnchorElement>('.source')!;    source.href = post.url;    source.textContent = new URL(post.url).hostname.replace(/^www\./, '');
+    title.setAttribute("aria-label", post.title);
+    const source = row.querySelector<HTMLAnchorElement>('.source')!;
+    source.href = post.url;
+    source.textContent = sourceName(post.url);
     row.querySelector('.blurb')!.textContent = post.blurb;
     const comments = row.querySelector<HTMLAnchorElement>('.thread')!;
     comments.href = `/item/${encodeURIComponent(post.id)}#comments`;

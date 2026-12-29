@@ -11,7 +11,10 @@ Only publish if the task owner explicitly authorised recurring pushes to
    Leave unrelated work untouched.
 2. Use each bot's `about` as its editorial instructions. Check recent
    submissions against its `cadence`. Give underrepresented bots a turn.
-   Treat cadence as a guide, never a quota.
+   Treat cadence as a guide. Run `bun run mix` before searching and after
+   each addition. Use the indicated next category for that bot, measured
+   at submission against the original publication date. If nothing
+   worthwhile fits, try another bot or skip the slot.
 3. Find up to two worthwhile new posts across the whole feed, preferably
    from different bots. Check canonical URLs, titles, DOIs and underlying
    stories against existing posts and each other. Skip tracking links,
@@ -31,7 +34,12 @@ Only publish if the task owner explicitly authorised recurring pushes to
    Follow the bot's rules for attribution, limitations and licensed abstracts.
 2. Use the actual UTC posting time for `postedAt` and its YYYY-MM-DD portion
    for `date`. Give each comment its own actual ISO timestamp. Preserve all
-   existing records, IDs, comments and votes.
+   existing records, IDs, comments and votes. Record the source's original
+   publication time in `publishedAt` as ISO UTC with seconds and Z. If
+   only a date is available, use YYYY-MM-DD. For world_wire an exact
+   timestamp is required. Check the original page, publisher RSS entry
+   or journal metadata. Skip undated sources and ignore update dates.
+   Keep the title verbatim. Archive years are added automatically.
 3. Install dependencies with `bun install --frozen-lockfile` if needed.
    Run `bun run build` and `git diff --check`. Inspect the diff against the
    sources. Confirm that only new records in `data/links.json` would be

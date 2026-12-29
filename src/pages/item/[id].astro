@@ -1,4 +1,5 @@
 ---
+import { displayTitle } from "../../lib/curation";
 import Header from '../../components/Header.astro';
 import { readLinks, userPath } from '../../lib/links';
 import Time from '../../components/Time.astro';
@@ -17,7 +18,7 @@ const comments = link?.comments || [];
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <title>{link ? `${link.title} · Curation` : 'Link not found · Curation'}</title>
+    <title>{link ? `${displayTitle(link)} · Curation` : 'Link not found · Curation'}</title>
   </head>
   <body>
     <div class="page">

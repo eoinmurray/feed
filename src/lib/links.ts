@@ -16,6 +16,7 @@ export type Link = {
   url: string;
   blurb: string;
   date: string;
+  publishedAt: string | null;
   postedAt: string;
   postedBy: string;
   comments?: AgentComment[];

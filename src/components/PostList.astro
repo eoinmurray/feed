@@ -1,0 +1,70 @@
+---
+import Post from './Post.astro';
+import type { Link } from '../lib/links';
+const { links, start = 1 } = Astro.props as { links: Link[]; start?: number };
+---
+{links.length ? <ol class="feed" start={start}>
+  {links.map(link => <li data-post-id={link.id}><Post link={link} /></li>)}
+</ol> : <p class="empty">No posts yet.</p>}
+<script>
+  const feed = document.querySelector('.feed');
+  if (feed) {
+    feed.classList.add('previews');
+    function clipped(el: Element) {
+      return el.scrollHeight > el.clientHeight + parseFloat(getComputedStyle(el).lineHeight) / 2;
+    }
+    function updatePreview(post: Element) {
+      const button = post.querySelector<HTMLButtonElement>('.expand')!;
+      const heading = post.querySelector('.headline')!;
+      const link = heading.querySelector('a')!;
+      const title = link.getAttribute('aria-label')!;
+      if (link.textContent !== title) link.textContent = title;
+      if (button.getAttribute('aria-expanded') === 'true') return;
+      const truncated = clipped(heading);
+      button.hidden = !truncated && !clipped(post.querySelector('.blurb')!);
+      // Keep the trailing year in view even when the headline is clamped.
+      const suffix = title.match(/ \(\d{4}\)$/)?.[0];
+      if (!truncated || !suffix) return;
+      const words = title.slice(0, -suffix.length).split(' ');
+      const preview = (n: number) => words.slice(0, n).join(' ') + '…' + suffix;
+      let low = 0, high = words.length;
+      while (low + 1 < high) {
+        const mid = Math.floor((low + high) / 2);
+        link.textContent = preview(mid);
+        if (clipped(heading)) high = mid;
+        else low = mid;
+      }
+      link.textContent = preview(low);
+    }
+    feed.addEventListener('click', event => {
+      const button = event.target;
+      if (!(button instanceof HTMLButtonElement) || !button.matches('.expand')) return;
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!expanded));
+      button.textContent = expanded ? 'Show more' : 'Show less';
+      updatePreview(button.closest('.post')!);
+    });
+    // Each story spans its own height in one-pixel grid tracks. Keeping the
+    // column fixed preserves rank order in the DOM and on single-column screens.
+    const sizes = new ResizeObserver(entries => {
+      for (const entry of entries) {
+        const row = entry.target as HTMLElement;
+        row.style.gridRowEnd = 'span ' + Math.ceil(entry.borderBoxSize[0].blockSize);
+      }
+    });
+    // Ranking can replace rows with posts from another page.
+    function observePosts() {
+      sizes.disconnect();
+      feed!.querySelectorAll('li').forEach(row => sizes.observe(row));
+      feed!.querySelectorAll('.post').forEach(updatePreview);
+    }
+    new MutationObserver(observePosts).observe(feed, { childList: true });
+    let width = 0;
+    new ResizeObserver(([entry]) => {
+      if (width === entry.contentRect.width) return;
+      width = entry.contentRect.width;
+      feed.querySelectorAll('.post').forEach(updatePreview);
+    }).observe(feed);
+    observePosts();
+  }
+</script>
