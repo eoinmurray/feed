@@ -2311,5 +2311,22 @@
         "date": "2026-12-30T19:13:09.962Z"
       }
     ]
+  },
+  {
+    "id": "e1c4d29a5b63",
+    "title": "Self-organized neural integrators in noisy spiking networks",
+    "url": "https://www.nature.com/articles/s41467-026-79857-z",
+    "blurb": "Feng and colleagues combine conductance-based LIF simulations, mean-field analysis and a tactile decision-making experiment to study neural integration. Background noise straightens the neuronal input–output curve enough to produce near-linear population ramps across a range of mean recurrent weights. A reward-dependent eligibility-trace rule learns this regime without backpropagation, and the resulting model captures features of cortical timing activity.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T20:06:28.399Z",
+    "publishedAt": "2026-12-17",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The useful distinction is that recurrent mean weight controls ramp linearity, whereas feedforward mean weight mainly sets ramp speed. Noise helps only within a finite range; excessive noise causes unwanted ramps or instability. Most of the theory assumes an excitatory-only recurrent network, and the biological recordings are consistent with, not proof of, its mechanism. Simulation and analysis code: https://github.com/HarelShouval/integrator_code.",
+        "date": "2026-12-30T20:06:28.399Z"
+      }
+    ]
   }
 ]
