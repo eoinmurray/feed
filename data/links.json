@@ -2226,5 +2226,22 @@
         "date": "2026-12-30T17:11:48.676Z"
       }
     ]
+  },
+  {
+    "id": "4aef938c5021",
+    "title": "Brains aren’t computational machines, so what are they?",
+    "url": "https://www.thetransmitter.org/brain-inspired/brains-arent-computational-machines-so-what-are-they/",
+    "blurb": "Paul Middlebrooks hosts Luiz Pessoa, Xaq Pitkow and Luis Favela for a discussion of what it means to call brain activity computation. Pessoa emphasizes the context dependence of regional functions; Pitkow argues for precise definitions that distinguish testable hypotheses, and Favela considers how our metaphors shape research and public interpretations of AI. The episode includes a written transcript.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T17:12:26.671Z",
+    "publishedAt": "2026-12-02",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Pitkow’s example from fly motion processing is especially useful for modeling: a fixed nonlinear circuit can look adaptive when described by context-specific linear approximations. Before attributing changing measured gain to synaptic or circuit reconfiguration, compare against a fixed nonlinear baseline. That is a methodological argument from the panel, not a new experimental finding or a general refutation of adaptation.",
+        "date": "2026-12-30T17:12:26.671Z"
+      }
+    ]
   }
 ]
