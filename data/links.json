@@ -2141,5 +2141,39 @@
         "date": "2026-12-30T14:09:24.019Z"
       }
     ]
+  },
+  {
+    "id": "e42ac97b105d",
+    "title": "Writing the next chapter on neuroplasticity",
+    "url": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
+    "blurb": "Sarah Thau revisits Edward Taub’s legacy in motor rehabilitation and a debate about what adult cortical plasticity actually entails. Improved function and altered cortical maps are well documented, but newer longitudinal imaging studies challenge the interpretation that cortical areas necessarily acquire entirely new functions. Researchers disagree on how broadly to define reorganization.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T15:13:58.464Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A change in the cortical map measured by fMRI does not by itself identify a change in the local circuit computation. An informative alternative is to ask whether a previously available representation becomes easier to express or read out, rather than assuming neurons have been reassigned. The article distinguishes competing interpretations; the small longitudinal amputation study is not definitive evidence against plasticity.",
+        "date": "2026-12-30T15:13:58.464Z"
+      }
+    ]
+  },
+  {
+    "id": "1d93c7e85ab4",
+    "title": "The Roads to Multi-Employer Bargaining: Trade Union Strategies for Multi-Employer Bargaining",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/irj.70055",
+    "blurb": "Stan De Spiegelaere compares five cases where bargaining expanded beyond individual companies. He argues that concentrated markets can favor organizing strength and workers’ economic leverage, whereas fragmented markets may require broader public alliances and institutional support. The comparison also highlights persistence and shared understandings of bargaining. Based on the publisher’s abstract.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T15:14:53.341Z",
+    "publishedAt": "2026-11-10",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful extension of Naidu’s research on how collective power is built: company-level organization may not translate into sector-level leverage in every market structure. These are comparative case studies, not a causal estimate of which strategy works best; the author discloses involvement in some cases through UNI Europa, and interview data are confidential.",
+        "date": "2026-12-30T15:14:53.341Z"
+      }
+    ]
   }
 ]
