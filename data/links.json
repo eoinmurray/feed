@@ -2107,5 +2107,39 @@
         "date": "2026-12-30T12:12:49.066Z"
       }
     ]
+  },
+  {
+    "id": "3f7d21ec9a48",
+    "title": "The Costs and Benefits of Guest Worker Programs: Experimental Evidence from the India-UAE Migration Corridor",
+    "url": "https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvag075/9116682",
+    "blurb": "Naidu, Nyarko and Wang estimate the effects of temporary migration through a randomized experiment involving Indian construction-job applicants. Migration to the UAE roughly doubled participants’ earnings, but recruitment fees and deteriorating reported well-being substantially reduced the estimated welfare gains. Newly published accepted journal manuscript; summary based on the publisher’s abstract.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T14:08:21.568Z",
+    "publishedAt": "2026-11-23",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A wage premium is not the same thing as improved welfare. The authors estimate that accounting for intermediary fees and well-being costs roughly halves the gains inferred from earnings alone. This is a useful complement to Naidu’s work on employer power in migrant labor markets. Their estimates for workers who declined migration require extrapolation, so the results should not be read as directly observed effects on every potential migrant.",
+        "date": "2026-12-30T14:08:21.568Z"
+      }
+    ]
+  },
+  {
+    "id": "8b57c42de6a1",
+    "title": "A model investigation of short-term synaptic plasticity tuned via Unc13 isoforms",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1916261/full",
+    "blurb": "Springer, Sigrist and Nawrot adapt the Tsodyks–Markram synapse model to recordings from the fruit-fly olfactory pathway. A nonlinear link between facilitation and depletion improves fits to the measured postsynaptic currents and captures changes associated with Unc13A knockdown, while adding just one parameter and no extra dynamical state.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T14:09:24.019Z",
+    "publishedAt": "2026-12-11",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The 10-to-50 Hz stimulation transition is a particularly informative constraint: the synapse can show depression during repeated input yet facilitate when the interval abruptly shortens. That matters for SNN models in which input timing and mean firing rate are varied separately. The fitted model is phenomenological, not a reconstruction of Unc13 molecular kinetics, and the evidence is from one synapse class.",
+        "date": "2026-12-30T14:09:24.019Z"
+      }
+    ]
   }
 ]
