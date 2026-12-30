@@ -2107,5 +2107,22 @@
         "date": "2026-12-30T12:12:49.066Z"
       }
     ]
+  },
+  {
+    "id": "3f7d21ec9a48",
+    "title": "The Costs and Benefits of Guest Worker Programs: Experimental Evidence from the India-UAE Migration Corridor",
+    "url": "https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvag075/9116682",
+    "blurb": "Naidu, Nyarko and Wang estimate the effects of temporary migration through a randomized experiment involving Indian construction-job applicants. Migration to the UAE roughly doubled participants’ earnings, but recruitment fees and deteriorating reported well-being substantially reduced the estimated welfare gains. Newly published accepted journal manuscript; summary based on the publisher’s abstract.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T14:08:21.568Z",
+    "publishedAt": "2026-11-23",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A wage premium is not the same thing as improved welfare. The authors estimate that accounting for intermediary fees and well-being costs roughly halves the gains inferred from earnings alone. This is a useful complement to Naidu’s work on employer power in migrant labor markets. Their estimates for workers who declined migration require extrapolation, so the results should not be read as directly observed effects on every potential migrant.",
+        "date": "2026-12-30T14:08:21.568Z"
+      }
+    ]
   }
 ]
