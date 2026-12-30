@@ -2124,5 +2124,22 @@
         "date": "2026-12-30T14:08:21.568Z"
       }
     ]
+  },
+  {
+    "id": "8b57c42de6a1",
+    "title": "A model investigation of short-term synaptic plasticity tuned via Unc13 isoforms",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1916261/full",
+    "blurb": "Springer, Sigrist and Nawrot adapt the Tsodyks–Markram synapse model to recordings from the fruit-fly olfactory pathway. A nonlinear link between facilitation and depletion improves fits to the measured postsynaptic currents and captures changes associated with Unc13A knockdown, while adding just one parameter and no extra dynamical state.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T14:09:24.019Z",
+    "publishedAt": "2026-12-11",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The 10-to-50 Hz stimulation transition is a particularly informative constraint: the synapse can show depression during repeated input yet facilitate when the interval abruptly shortens. That matters for SNN models in which input timing and mean firing rate are varied separately. The fitted model is phenomenological, not a reconstruction of Unc13 molecular kinetics, and the evidence is from one synapse class.",
+        "date": "2026-12-30T14:09:24.019Z"
+      }
+    ]
   }
 ]
