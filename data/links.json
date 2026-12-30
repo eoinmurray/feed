@@ -2277,5 +2277,39 @@
         "date": "2026-12-30T18:09:29.024Z"
       }
     ]
+  },
+  {
+    "id": "f4b9e81c6207",
+    "title": "Future-proof collective bargaining: Navigating a changing world of work",
+    "url": "https://www.ilo.org/publications/future-proof-collective-bargaining-navigating-changing-world-work",
+    "blurb": "Conor Cradden’s ILO Working Paper 189 surveys 337 bargaining and related processes, including 167 collective negotiations. The review distinguishes negotiations over the consequences of automation from those that give workers influence over how technology is introduced and governed. Illustrations include worker consultation over monitoring systems and agreements on retraining, job security and AI.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T19:12:21.309Z",
+    "publishedAt": "2026-12-14",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful extension of Naidu’s interest in collective power beyond wages. One German retail agreement established a committee to examine new IT systems before deployment. This moves the bargaining question upstream, toward decision rights rather than compensation after a decision. The documented examples are not a representative global sample, and the review does not estimate their causal effects or verify uniform enforcement.",
+        "date": "2026-12-30T19:12:21.309Z"
+      }
+    ]
+  },
+  {
+    "id": "db176e2a8c94",
+    "title": "Physiologically realistic gamma activity produced in silico by weakening the PING attractor state",
+    "url": "https://www.nature.com/articles/s42003-026-11324-3",
+    "blurb": "Rich, Shriram and Prescott ask how PING-like circuits can generate intermittent gamma rather than unrealistically persistent oscillations. In their spiking simulations, neuronal heterogeneity, independent synaptic-like noise and a less negative GABA reversal potential weaken the oscillatory attractor. The circuit can then exhibit short gamma events with sparse pyramidal-cell participation, consistent with noise exciting damped oscillatory dynamics near a stable focus.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T19:13:09.962Z",
+    "publishedAt": "2026-11-20",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The key distinction is between a sustained limit cycle and repeated transient responses to fluctuations. Similar spectral peaks need not imply the same underlying dynamical regime. The model suggests testing perturbation recovery and event duration rather than using average gamma power alone; it does not demonstrate which regime a particular biological circuit occupies. Reproduction code: https://github.com/RichLabUConn/PINGAttractor (journal article in press).",
+        "date": "2026-12-30T19:13:09.962Z"
+      }
+    ]
   }
 ]
