@@ -2209,5 +2209,22 @@
         "date": "2026-12-30T16:10:09.040Z"
       }
     ]
+  },
+  {
+    "id": "e7b1640cda28",
+    "title": "Orientation detection for self-calibrating neuromorphic systems",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1878557/full",
+    "blurb": "Pequeño-Zurro, Bartolozzi and Chicca simulate tactile orientation recognition using current-based LIF neurons, fixed sensory receptive fields and a calcium-dependent local plasticity rule. Across 15 random initializations, spatially dispersed receptive fields generally classified bar orientations better than conventional contiguous kernels. Local competition and recurrent self-excitation help output neurons specialize without training labels.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T17:11:48.676Z",
+    "publishedAt": "2026-10-23",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful comparison of input geometry versus learned selectivity in a spiking circuit. Competition suppresses potentiation in neighboring units, while class assignments for evaluation still use known orientations. The experiments use simulated touch with instantaneous contact onset, separately tuned hyperparameters and rate-based readout; the energy estimates are not measurements from a working neuromorphic chip.",
+        "date": "2026-12-30T17:11:48.676Z"
+      }
+    ]
   }
 ]
