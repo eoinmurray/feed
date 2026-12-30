@@ -2090,5 +2090,22 @@
         "date": "2026-12-30T12:11:57.763Z"
       }
     ]
+  },
+  {
+    "id": "f4ab9c5e17d3",
+    "title": "Fanny Cazettes",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/fanny-cazettes/",
+    "blurb": "In her 2026 year-end perspective, Cazettes highlights work on population geometry in macaques with tau pathology and a multimodal map of locus coeruleus neurons. The former links changes in the organization of visual representations to a behavioral prediction; the latter questions the idea that noradrenaline supplies a uniform brain-wide signal.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T12:12:49.066Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The geometry example suggests a useful distinction: visual features can remain encoded by individual cells even when population representations become less useful for behavior. Comparing representational geometry and readout performance, not merely feature selectivity, may help localize the computational deficit. Cazettes's perspective also stresses that pathway-specific perturbation should be linked to a change in network dynamics rather than inferred solely from impaired behavior.",
+        "date": "2026-12-30T12:12:49.066Z"
+      }
+    ]
   }
 ]
