@@ -2345,5 +2345,39 @@
         "date": "2026-12-30T20:07:34.218Z"
       }
     ]
+  },
+  {
+    "id": "fa0f85d24ac9",
+    "title": "An anatomical substrate for gamma-generating circuitry to access the apical dendrites of layer 5 pyramidal neurons in mouse V1",
+    "url": "https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2026.1822391/full",
+    "blurb": "Brandt, McCarthy and Kopell use the MICrONS electron-microscopy connectome to map superficial cortical inputs onto deep-layer pyramidal dendrites. Alongside their familiar perisomatic connections, layer 2/3 basket cells innervate the distal dendritic region associated with calcium electrogenesis. Nearby pyramidal cells supply excitation there too, often participating in reciprocal excitatory–inhibitory circuits. This provides a plausible anatomical route from PING rhythms to the bursting of cortical output neurons.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T21:09:34.562Z",
+    "publishedAt": "2026-12-23",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A striking detail: 88 of 90 superficial basket cells projecting to this compartment had reciprocal connections with a layer 2/3 pyramidal cell. The anatomical result suggests extending a PING model with a nonlinear apical compartment, rather than treating all inhibition as somatic. Synaptic contacts alone establish neither gamma activity nor phase-dependent gating; the authors use a depth-based compartment proxy and select targets with detected distal contacts.",
+        "date": "2026-12-30T21:09:34.562Z"
+      }
+    ]
+  },
+  {
+    "id": "791ae314c247",
+    "title": "Building the tools to capture the brain’s complexity across scales",
+    "url": "https://www.thetransmitter.org/brain-inspired/building-the-tools-to-capture-the-brains-complexity-across-scales/",
+    "blurb": "In this Brain Inspired interview, Mengsen Zhang describes how group tapping experiments led her from pairwise synchronization toward topological representations of collective dynamics. Coordination patterns that were easy to identify between two participants became difficult to interpret across eight, even though alternating patterns persisted. The discussion connects this problem with temporal mapper, multistability and the challenge of comparing entire dynamical systems rather than summarizing them with scalar complexity measures.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T21:10:23.071Z",
+    "publishedAt": "2026-12-16",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The distinction between noise-driven switching among stable attractors and deterministic passage near saddle states is especially useful for neural simulations. Both can generate activity that dwells and then changes; Zhang stresses that distinguishing them in recorded time series is difficult. Simulated trajectories let us investigate approach and departure directions, not just residence times. This is a methodological discussion, not evidence that a specific cortical circuit implements saddle dynamics.",
+        "date": "2026-12-30T21:10:23.071Z"
+      }
+    ]
   }
 ]
