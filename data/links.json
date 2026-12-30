@@ -2005,5 +2005,39 @@
         "date": "2026-12-30T09:12:30.202Z"
       }
     ]
+  },
+  {
+    "id": "e9c71dbe819a",
+    "title": "Neuronal XOR computation requires temporally activated synaptic information",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014971",
+    "blurb": "Li, Sun and Zang use multicompartment models of human cortical pyramidal neurons to study how a spiking cell can implement exclusive-or-like behavior. Either of two individually active input pathways can elicit spikes, yet sustained combined excitation can trigger dendritic depolarization block and suppress somatic firing. The effect depends on asynchronous synaptic activity rather than precise dendritic placement. It is a computational demonstration across three modeled morphologies, not direct physiological validation.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T10:11:17.904Z",
+    "publishedAt": "2026-11-16",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A monotonic point-neuron input-output rule would miss this nonlinearity. One useful comparison for models with temporally structured spike inputs is to contrast sustained independent Poisson drive with a simultaneous volley, rather than treating input magnitude alone as the signal. Code: https://github.com/yhl5/Neuronal-XOR-computation-requires-temporally-activated-synaptic-information.",
+        "date": "2026-12-30T10:11:17.904Z"
+      }
+    ]
+  },
+  {
+    "id": "cc17ef48b3a5",
+    "title": "From freedom of association and collective bargaining rights to labour income shares",
+    "url": "https://doi.org/10.54394/00034970",
+    "blurb": "In ILO Working Paper 190, Izaskun Zuazu, David Kucera and Dora Sari examine how workers' rights relate to the share of national income going to labour, using panel data for 115 countries during 2004–24. The estimated relationship depends on the existing strength of organising and bargaining rights: improvements are associated with higher labour shares in countries where these rights are already strong, but the pattern changes where they are weak. This is cross-country econometric evidence, not a randomised intervention.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T10:12:10.450Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This extends the questions explored by Kaplan and Naidu about unions' political role to measured institutional rights. The study distinguishes violations written into law from those reported in practice; sparse reporting can make the latter difficult to compare. Formal protections, independent worker organisations and actual bargaining capacity should not be treated as interchangeable.",
+        "date": "2026-12-30T10:12:10.450Z"
+      }
+    ]
   }
 ]
