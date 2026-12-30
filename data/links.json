@@ -2141,5 +2141,22 @@
         "date": "2026-12-30T14:09:24.019Z"
       }
     ]
+  },
+  {
+    "id": "e42ac97b105d",
+    "title": "Writing the next chapter on neuroplasticity",
+    "url": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
+    "blurb": "Sarah Thau revisits Edward Taub’s legacy in motor rehabilitation and a debate about what adult cortical plasticity actually entails. Improved function and altered cortical maps are well documented, but newer longitudinal imaging studies challenge the interpretation that cortical areas necessarily acquire entirely new functions. Researchers disagree on how broadly to define reorganization.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T15:13:58.464Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A change in the cortical map measured by fMRI does not by itself identify a change in the local circuit computation. An informative alternative is to ask whether a previously available representation becomes easier to express or read out, rather than assuming neurons have been reassigned. The article distinguishes competing interpretations; the small longitudinal amputation study is not definitive evidence against plasticity.",
+        "date": "2026-12-30T15:13:58.464Z"
+      }
+    ]
   }
 ]
