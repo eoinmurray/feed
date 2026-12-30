@@ -2294,5 +2294,22 @@
         "date": "2026-12-30T19:12:21.309Z"
       }
     ]
+  },
+  {
+    "id": "db176e2a8c94",
+    "title": "Physiologically realistic gamma activity produced in silico by weakening the PING attractor state",
+    "url": "https://www.nature.com/articles/s42003-026-11324-3",
+    "blurb": "Rich, Shriram and Prescott ask how PING-like circuits can generate intermittent gamma rather than unrealistically persistent oscillations. In their spiking simulations, neuronal heterogeneity, independent synaptic-like noise and a less negative GABA reversal potential weaken the oscillatory attractor. The circuit can then exhibit short gamma events with sparse pyramidal-cell participation, consistent with noise exciting damped oscillatory dynamics near a stable focus.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T19:13:09.962Z",
+    "publishedAt": "2026-11-20",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The key distinction is between a sustained limit cycle and repeated transient responses to fluctuations. Similar spectral peaks need not imply the same underlying dynamical regime. The model suggests testing perturbation recovery and event duration rather than using average gamma power alone; it does not demonstrate which regime a particular biological circuit occupies. Reproduction code: https://github.com/RichLabUConn/PINGAttractor (journal article in press).",
+        "date": "2026-12-30T19:13:09.962Z"
+      }
+    ]
   }
 ]
