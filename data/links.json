@@ -2243,5 +2243,39 @@
         "date": "2026-12-30T17:12:26.671Z"
       }
     ]
+  },
+  {
+    "id": "ced5b9e490f1",
+    "title": "The Seeds of State Capture: Merit and Patrimonialism in the Colonial Bureaucracy",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/seeds-of-state-capture-merit-and-patrimonialism-in-the-colonial-bureaucracy/773077D80D6A09D2DC1B2E70B574DF89",
+    "blurb": "Sarah Brierley and colleagues reconstruct civil-service hiring across six decades of British colonial rule in Ghana. Their archival evidence suggests that entrenched networks of local officials could favor recruits from particular ethnic groups even under formally merit-based hiring systems. Inequalities persisted after controlling for exam performance and preceded Ghanaian independence, complicating explanations based solely on postcolonial political leaders.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T18:08:45.885Z",
+    "publishedAt": "2026-11-06",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A concrete counterpart to Bagg’s account of capture: delegating discretion inside public institutions can create insider power that formal merit rules fail to constrain. The authors match exam records and employment lists and infer ethnicity probabilistically from names, with sensitivity checks. This is historical observational evidence about one central bureaucracy, not proof that all administrative autonomy produces patronage.",
+        "date": "2026-12-30T18:08:45.885Z"
+      }
+    ]
+  },
+  {
+    "id": "ab8fc24e9671",
+    "title": "Fragile X syndrome gene leads double life in neurons",
+    "url": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
+    "blurb": "Sarah Thau reports on a Neuron study comparing human cells lacking both the FMR1 transcript and its protein product with engineered cells lacking only the protein. Retaining the RNA was associated with more typical dendritic development, excitability and glycolytic regulation. The researchers propose that the transcript can influence metabolism independently of the protein it encodes.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T18:09:29.024Z",
+    "publishedAt": "2026-12-17",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A striking example of why different perturbations of the same gene need not yield equivalent cellular phenotypes. The engineered deletion and the repeat expansion usually associated with fragile X syndrome are different interventions. Their comparison suggests an RNA-dependent metabolic mechanism, but does not establish that it accounts for every patient phenotype or that restoring RNA would be an effective treatment.",
+        "date": "2026-12-30T18:09:29.024Z"
+      }
+    ]
   }
 ]
