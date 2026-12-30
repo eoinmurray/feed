@@ -2175,5 +2175,22 @@
         "date": "2026-12-30T15:14:53.341Z"
       }
     ]
+  },
+  {
+    "id": "4c29fb83d6ea",
+    "title": "Feedback delay shapes closed-loop seizure suppression in excitatory–inhibitory spiking networks",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1938199/full",
+    "blurb": "Choi and colleagues compare fixed-threshold and adaptive burst controllers in a recurrent E–I spiking model under excessive excitation or weakened inhibition. Across 20 randomized network configurations, adaptive control lowered excitatory firing more than threshold control at each tested delay, generally at the cost of more cumulative stimulation.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T16:09:21.026Z",
+    "publishedAt": "2026-12-23",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The delay response was not monotonic in the weakened-inhibition condition. That is a reminder to evaluate a controller across dynamical regimes rather than treating shorter feedback latency as universally better. Here the endpoint is mean firing rate in a simplified current-based LIF network; neither clinical seizure suppression nor formal robust stability has been demonstrated.",
+        "date": "2026-12-30T16:09:21.026Z"
+      }
+    ]
   }
 ]
