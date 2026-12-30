@@ -2430,5 +2430,22 @@
         "date": "2026-12-30T23:06:48.968Z"
       }
     ]
+  },
+  {
+    "id": "fa0fba7e5231",
+    "title": "Coherent functional organisation and near-critical dynamics in human forebrain organoids",
+    "url": "https://www.nature.com/articles/s42003-026-11439-7",
+    "blurb": "Itatani and Zavaglia analyze spontaneous multi-electrode recordings from 45 human forebrain organoids. They find structured functional connectivity and population activity consistent with slightly subcritical propagation, despite the tissue receiving no structured sensory input. The evidence combines estimates of cascade propagation, avalanche scaling and measures of interchannel dependence rather than relying on a single power-law fit.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T23:07:41.483Z",
+    "publishedAt": "2026-12-07",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful result for assessing criticality in spiking models: a branching estimator designed for subsampled recordings gave estimates below unity, while the power-law and lognormal descriptions of avalanche distributions were statistically indistinguishable in 81% of evaluable organoids. Eight electrode channels cannot resolve the cellular circuit, and the study measures neither task performance nor a causal route to self-organized criticality. Spike recordings and MATLAB analysis scripts are available at https://doi.org/10.5281/zenodo.22755004.",
+        "date": "2026-12-30T23:07:41.483Z"
+      }
+    ]
   }
 ]
