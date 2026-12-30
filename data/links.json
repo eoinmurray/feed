@@ -2396,5 +2396,22 @@
         "date": "2026-12-30T22:13:57.588Z"
       }
     ]
+  },
+  {
+    "id": "fa0f9f8c13b2",
+    "title": "Simulated 5-HT2A receptor activation accounts for the high complexity of brain activity during psychedelic states",
+    "url": "https://www.nature.com/articles/s41598-026-67805-2",
+    "blurb": "Martin, Cofre and Destexhe connect a cellular mechanism of serotonergic modulation to large-scale brain dynamics. They model reduced potassium leak in adaptive exponential integrate-and-fire neurons, derive local population mean-fields and couple them using anatomical connectivity. In simulations, the perturbation increases spontaneous Lempel–Ziv complexity and suppresses slow spectral components, broadly matching published electrophysiological observations. Complexity after a focal perturbation changes much less.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T22:14:38.739Z",
+    "publishedAt": "2026-12-08",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful modelling distinction is between spontaneous signal diversity and the complexity of the response to a perturbation. Neither alone identifies the underlying dynamics. The simulations assume that local leak-conductance changes scale linearly with measured receptor density; other receptor pathways and higher-order interactions are omitted. Matching global complexity measures is consequently evidence of plausibility rather than identification of a unique biological mechanism or an explanation of subjective experience.",
+        "date": "2026-12-30T22:14:38.739Z"
+      }
+    ]
   }
 ]
