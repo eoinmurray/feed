@@ -2039,5 +2039,39 @@
         "date": "2026-12-30T10:12:10.450Z"
       }
     ]
+  },
+  {
+    "id": "e07e215ab942",
+    "title": "Eighteen teams analyzed the same neurophysiology dataset—and got wildly different answers",
+    "url": "https://www.thetransmitter.org/reproducibility/eighteen-teams-analyzed-the-same-neurophysiology-dataset-and-got-wildly-different-answers/",
+    "blurb": "Gaëlle Chapuis and Mattia Chini report a hackathon in which researchers applied their own analysis methods to identical Neuropixels recordings. Most teams that answered the ripple-density question found no regional difference, but their absolute ripple counts varied dramatically. Directed functional connectivity and spike interactions also produced divergent answers, whereas decoding accuracy agreed more closely. The authors use these preliminary observations to motivate the CON²PHYS reproducibility project.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T11:13:23.795Z",
+    "publishedAt": "2026-06-01",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A binary conclusion can conceal substantial disagreement about the measurement itself. For oscillation analysis, comparing event rates and the sensitivity of results to bandwidth, thresholds and event definitions is at least as informative as comparing significance decisions. The hackathon deliberately left questions underspecified, so it tests analytical flexibility rather than the accuracy of one detector.",
+        "date": "2026-12-30T11:13:23.795Z"
+      }
+    ]
+  },
+  {
+    "id": "e1154e06b9c3",
+    "title": "“Production, Consumption, Distribution and Exchange” in Marx’s Grundrisse",
+    "url": "https://branko2f7.substack.com/p/production-consumption-distribution",
+    "blurb": "In a note for students, Branko Milanović contrasts Marx’s account of economic organisation with the idea that production can be treated separately from distribution. The initial allocation of land, capital and other resources shapes production itself, he argues, so changing only the allocation of income need not change the underlying ownership structure. He reads this as a challenge to social democracy while acknowledging that whether it can transform capitalism remains an open question.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T11:14:20.325Z",
+    "publishedAt": "2026-12-27",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A distinction worth retaining is between policies that reduce income inequality today and institutions that change who controls productive assets tomorrow. Assessing the latter requires following ownership and bargaining power over successive production cycles; a cross-sectional measure of disposable income cannot settle that question by itself.",
+        "date": "2026-12-30T11:14:20.325Z"
+      }
+    ]
   }
 ]
