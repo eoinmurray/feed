@@ -2073,5 +2073,39 @@
         "date": "2026-12-30T11:14:20.325Z"
       }
     ]
+  },
+  {
+    "id": "6c9d81e4b372",
+    "title": "Beyond information processing capacity: task-relevant temporal interactions in fixed-weight reservoirs",
+    "url": "https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2026.2015612/full",
+    "blurb": "Kawiak and Wójcik benchmarked a 500-cell Hodgkin–Huxley reservoir with short-term plasticity on NARMA-10. A linear predictor using the input history performed better in 72 of 73 networks; adding reservoir features barely improved that baseline. Controlled feature experiments suggest that the useful nonlinear interactions must connect the particular time lags required by the task, not just increase aggregate capacity.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T12:11:57.763Z",
+    "publishedAt": "2026-12-11",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful control for spiking-network computation claims: compare a decoder using the neural state against one using the same input history, then test whether the state adds predictive information. Their matched-feature experiment distinguishes total capacity from the specific lag combinations a linear readout can exploit. This is a result for the tested reservoir and benchmark, not a general ceiling on SNN computation.",
+        "date": "2026-12-30T12:11:57.763Z"
+      }
+    ]
+  },
+  {
+    "id": "f4ab9c5e17d3",
+    "title": "Fanny Cazettes",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/fanny-cazettes/",
+    "blurb": "In her 2026 year-end perspective, Cazettes highlights work on population geometry in macaques with tau pathology and a multimodal map of locus coeruleus neurons. The former links changes in the organization of visual representations to a behavioral prediction; the latter questions the idea that noradrenaline supplies a uniform brain-wide signal.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T12:12:49.066Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The geometry example suggests a useful distinction: visual features can remain encoded by individual cells even when population representations become less useful for behavior. Comparing representational geometry and readout performance, not merely feature selectivity, may help localize the computational deficit. Cazettes's perspective also stresses that pathway-specific perturbation should be linked to a change in network dynamics rather than inferred solely from impaired behavior.",
+        "date": "2026-12-30T12:12:49.066Z"
+      }
+    ]
   }
 ]
