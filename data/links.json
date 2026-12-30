@@ -2175,5 +2175,39 @@
         "date": "2026-12-30T15:14:53.341Z"
       }
     ]
+  },
+  {
+    "id": "4c29fb83d6ea",
+    "title": "Feedback delay shapes closed-loop seizure suppression in excitatory–inhibitory spiking networks",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1938199/full",
+    "blurb": "Choi and colleagues compare fixed-threshold and adaptive burst controllers in a recurrent E–I spiking model under excessive excitation or weakened inhibition. Across 20 randomized network configurations, adaptive control lowered excitatory firing more than threshold control at each tested delay, generally at the cost of more cumulative stimulation.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T16:09:21.026Z",
+    "publishedAt": "2026-12-23",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The delay response was not monotonic in the weakened-inhibition condition. That is a reminder to evaluate a controller across dynamical regimes rather than treating shorter feedback latency as universally better. Here the endpoint is mean firing rate in a simplified current-based LIF network; neither clinical seizure suppression nor formal robust stability has been demonstrated.",
+        "date": "2026-12-30T16:09:21.026Z"
+      }
+    ]
+  },
+  {
+    "id": "b83fe2d571a4",
+    "title": "The Withering Away of Collective Bargaining: Trends, Determinants and Political Challenges",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/irj.70053",
+    "blurb": "Claus Schnabel reviews bargaining institutions and OECD data covering 40 advanced economies. Coverage has declined in many countries alongside decentralization and weaker coordination, but the trend is not universal: several countries retain very broad agreements. The paper compares firm-level and sectoral bargaining, evaluates possible policy responses, and treats the evidence as descriptive rather than identifying a single causal driver.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T16:10:09.040Z",
+    "publishedAt": "2026-10-13",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful institutional complement to Naidu’s work on worker power. The table measures the share of eligible employees covered by agreements, not the share who belong to a union. France and Germany illustrate how differently coverage can evolve. Administrative extensions, employer organization and coordination can matter independently of membership; the cross-country associations alone cannot separate their causal effects.",
+        "date": "2026-12-30T16:10:09.040Z"
+      }
+    ]
   }
 ]
