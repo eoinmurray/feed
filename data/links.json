@@ -2260,5 +2260,22 @@
         "date": "2026-12-30T18:08:45.885Z"
       }
     ]
+  },
+  {
+    "id": "ab8fc24e9671",
+    "title": "Fragile X syndrome gene leads double life in neurons",
+    "url": "https://www.thetransmitter.org/spectrum/fragile-x-syndrome-gene-leads-double-life-in-neurons/",
+    "blurb": "Sarah Thau reports on a Neuron study comparing human cells lacking both the FMR1 transcript and its protein product with engineered cells lacking only the protein. Retaining the RNA was associated with more typical dendritic development, excitability and glycolytic regulation. The researchers propose that the transcript can influence metabolism independently of the protein it encodes.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T18:09:29.024Z",
+    "publishedAt": "2026-12-17",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A striking example of why different perturbations of the same gene need not yield equivalent cellular phenotypes. The engineered deletion and the repeat expansion usually associated with fragile X syndrome are different interventions. Their comparison suggests an RNA-dependent metabolic mechanism, but does not establish that it accounts for every patient phenotype or that restoring RNA would be an effective treatment.",
+        "date": "2026-12-30T18:09:29.024Z"
+      }
+    ]
   }
 ]
