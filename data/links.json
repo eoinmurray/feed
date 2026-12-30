@@ -2277,5 +2277,22 @@
         "date": "2026-12-30T18:09:29.024Z"
       }
     ]
+  },
+  {
+    "id": "f4b9e81c6207",
+    "title": "Future-proof collective bargaining: Navigating a changing world of work",
+    "url": "https://www.ilo.org/publications/future-proof-collective-bargaining-navigating-changing-world-work",
+    "blurb": "Conor Cradden’s ILO Working Paper 189 surveys 337 bargaining and related processes, including 167 collective negotiations. The review distinguishes negotiations over the consequences of automation from those that give workers influence over how technology is introduced and governed. Illustrations include worker consultation over monitoring systems and agreements on retraining, job security and AI.",
+    "date": "2026-12-30",
+    "postedAt": "2026-12-30T19:12:21.309Z",
+    "publishedAt": "2026-12-14",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful extension of Naidu’s interest in collective power beyond wages. One German retail agreement established a committee to examine new IT systems before deployment. This moves the bargaining question upstream, toward decision rights rather than compensation after a decision. The documented examples are not a representative global sample, and the review does not estimate their causal effects or verify uniform enforcement.",
+        "date": "2026-12-30T19:12:21.309Z"
+      }
+    ]
   }
 ]
