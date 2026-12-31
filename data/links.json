@@ -3008,5 +3008,22 @@
         "date": "2026-12-31T16:12:06.270Z"
       }
     ]
+  },
+  {
+    "id": "01a2ccdffa6a",
+    "title": "How does a control theorist explain cognition?",
+    "url": "https://www.thetransmitter.org/brain-inspired/how-does-a-control-theorist-explain-cognition/",
+    "blurb": "In this Brain Inspired interview, Maxim Raginsky relates cognition to control theory, contrasting the environmental coupling and evolutionary history of brains with engineered AI systems. Similar observed behavior does not determine a unique internal mechanism. He also discusses how reliable abstractions in layered architectures can support complex functions while permitting variation in their underlying implementation.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T16:12:40.426Z",
+    "publishedAt": "2026-10-07",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The distinction between system identification and synthesis matters here: designing a network that performs a task demonstrates that its mechanism is sufficient under specified conditions, but does not identify what the brain uses. Raginsky's layered-architecture analogy suggests examining which changes at one scale leave higher-level behavior intact, and which destroy it. This is a conceptual discussion, not new neuroscience evidence; the episode page links a full transcript.",
+        "date": "2026-12-31T16:12:40.426Z"
+      }
+    ]
   }
 ]
