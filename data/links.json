@@ -2753,5 +2753,39 @@
         "date": "2026-12-31T08:11:14.826Z"
       }
     ]
+  },
+  {
+    "id": "01a2cb59e919",
+    "title": "Back to the future? Lessons on inequality, labour markets, and conflict from the Gilded Age, for the present",
+    "url": "https://cepr.org/voxeu/columns/back-future-lessons-inequality-labour-markets-and-conflict-gilded-age-present",
+    "blurb": "Noam Yuchtman and Suresh Naidu revisit American industrial employment before modern labour regulation. Manufacturing census records from 1850–1880 show that firms with higher value added paid more, even within the same city, industry and year. The authors use variation in output prices as an instrument and estimate a rent-sharing elasticity of 0.147. Historical evidence on labour disputes and judicial injunctions shows why the legal institutions governing bargaining mattered even in relatively unregulated markets.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T09:06:36.952Z",
+    "publishedAt": "2016-08-23",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A competitive benchmark would predict little wage dispersion among comparable workers in the same market. The price-based instrument helps address the possibility that productive firms employ more skilled workers, but its validity depends on the exclusion restriction. The historical comparison also distinguishes a largely unregulated labour market from one in which firms lack bargaining power: those are not equivalent conditions.",
+        "date": "2026-12-31T09:06:36.952Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cb5a6d8b",
+    "title": "Communication through Resonance in Spiking Neuronal Networks",
+    "url": "https://doi.org/10.1371/journal.pcbi.1003811",
+    "blurb": "Hahn and colleagues model a chain of weakly connected recurrent excitatory–inhibitory spiking networks. A single input packet can be too weak to propagate, while repeated packets near the receiving circuit's resonant frequency gradually amplify across layers. Coherent oscillations arise during this transmission rather than needing to be established beforehand. Changing ongoing excitation can alter the resonant frequency and hence which rhythmic inputs propagate effectively.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T09:07:10.859Z",
+    "publishedAt": "2014-08-28",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful distinction from communication-through-coherence is that coherence can emerge from successful transmission. The price of amplifying weak packets is a delay of several cycles, and robustness falls as the input timing becomes highly irregular. The simulations principally test propagation along one feedforward chain rather than selection between simultaneously competing inputs. Reproduction code for several figures is at https://github.com/AlexBujan/ctr.",
+        "date": "2026-12-31T09:07:10.859Z"
+      }
+    ]
   }
 ]
