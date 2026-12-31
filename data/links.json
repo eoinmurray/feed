@@ -2889,5 +2889,22 @@
         "date": "2026-12-31T12:13:47.996Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc38b76c",
+    "title": "Neuroscience needs engineers—for more reasons than you think",
+    "url": "https://www.thetransmitter.org/systems-neuroscience/neuroscience-needs-engineers-for-more-reasons-than-you-think/",
+    "blurb": "Timothy O’Leary argues that neuroscience can learn from engineering's insistence on defining what a system must accomplish under real constraints. Rather than accumulating measurements or constructing increasingly detailed models without a clear endpoint, he proposes asking what prediction accuracy or recording resolution is sufficient for a specific decoding or closed-loop control objective. This is a perspective on research priorities, not a demonstration that engineering approaches always outperform discovery science.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T13:09:58.764Z",
+    "publishedAt": "2025-11-03",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The interesting distinction is between reproducing recorded trajectories and predicting the consequences of a previously unseen intervention. A model can fit neural activity well while failing when a feedback controller changes its input distribution. Defining that out-of-distribution test in advance gives a practical criterion for comparing rival mechanisms, independent of how much biological detail each includes.",
+        "date": "2026-12-31T13:09:58.764Z"
+      }
+    ]
   }
 ]
