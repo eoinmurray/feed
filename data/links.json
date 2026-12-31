@@ -2532,5 +2532,22 @@
         "date": "2026-12-31T02:09:27.548Z"
       }
     ]
+  },
+  {
+    "id": "fa0feba8caaa",
+    "title": "Electrophysiologically defined neural excitability subtypes in males with idiopathic autism",
+    "url": "https://www.nature.com/articles/s41593-026-02531-6",
+    "blurb": "A recurrent network of 4,000 excitatory and 1,000 inhibitory leaky integrate-and-fire neurons separates external drive from the relative strength of excitatory and inhibitory synapses. In the model, the Hurst exponent of simulated field-potential activity is particularly sensitive to external drive, while gamma power tracks recurrent conductance balance more closely. Mouse chemogenetic experiments support aspects of this distinction. EEG analysis in two male autism cohorts then identifies contrasting profiles of these signals.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T02:09:58.243Z",
+    "publishedAt": "2026-12-24",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The modeling result is a warning against interpreting a single spectral statistic as an E/I ratio: the relationship between the aperiodic component and synaptic conductance balance changes with background drive. Combining features improves prediction of population firing rate within the tested regime. The mouse interventions lacked a full factorial control, and EEG clustering is not a direct measurement of human synaptic conductances or a validated diagnostic tool. Model and experimental analysis code: https://doi.org/10.12751/g-node.9tskl7.",
+        "date": "2026-12-31T02:09:58.243Z"
+      }
+    ]
   }
 ]
