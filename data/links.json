@@ -2447,5 +2447,22 @@
         "date": "2026-12-30T23:07:41.483Z"
       }
     ]
+  },
+  {
+    "id": "fa0fca9b1d83",
+    "title": "Legitimized Capture in Latin America: A Typology of State Capture and Citizen Satisfaction",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/polp.70214",
+    "blurb": "Fierro-Torres and colleagues compare 18 Latin American countries using a state-capture index derived from V-Dem and survey responses about satisfaction with democracy. They identify four combinations of relatively high or low capture and satisfaction. The weak negative association across 142 country-year observations illustrates why popular satisfaction and institutional accountability need to be measured separately; favorable public evaluations can coexist with institutions shaped by particularistic interests.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T00:06:40.620Z",
+    "publishedAt": "2026-12-06",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A methodological detail matters for comparisons with Bagg's work on elite capture: the categories use regional averages rather than a universal threshold for legitimate institutions. In a sensitivity check, 10 of 71 observations changed category when the authors switched to an all-rounds mean. Satisfaction measures perceived performance, not whether power is actually dispersed; this descriptive comparison does not establish a causal effect of state capture on legitimacy.",
+        "date": "2026-12-31T00:06:40.620Z"
+      }
+    ]
   }
 ]
