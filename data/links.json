@@ -2838,5 +2838,22 @@
         "date": "2026-12-31T11:06:25.102Z"
       }
     ]
+  },
+  {
+    "id": "01a2cbc841ac",
+    "title": "Annabelle Singer",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/annabelle-singer/",
+    "blurb": "In a short year-end perspective, neuroscientist Annabelle Singer highlights Bin He's research on focused ultrasound as a tool for probing deep circuits. She points to a Brain Stimulation paper reporting modulation of the cortico–thalamo–cortical sensory pathway in opposite directions under different stimulation conditions, building on earlier work on differential effects across cell types.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T11:07:08.588Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "For systems neuroscience, the distinction between exciting and suppressing particular populations is important because increasing overall activity cannot isolate their roles in circuit dynamics. Spatial and cell-type selectivity also need separate validation. Singer identifies the potential for less invasive interventions, but this brief perspective is not evidence that selective human circuit manipulation has been established.",
+        "date": "2026-12-31T11:07:08.588Z"
+      }
+    ]
   }
 ]
