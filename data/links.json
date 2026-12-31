@@ -2991,5 +2991,39 @@
         "date": "2026-12-31T15:08:16.046Z"
       }
     ]
+  },
+  {
+    "id": "01a2ccdf74fe",
+    "title": "First-spike latency errors may distort spatiotemporal response patterns in a rapidly adapting afferent model",
+    "url": "https://doi.org/10.3389/fncom.2026.2031299",
+    "blurb": "Hamazaki, Hamasaki and Iwamoto couple simulated fingertip mechanics to LIF tactile afferents. Across 150 Pareto-optimal parameter sets fitted to indentation data, models with comparable within-response firing rates but delayed initial spikes can lose substantial activity when scanning textures. Weak inputs fail to cross threshold before the stimulus moves on, contracting the spatial response. A good single-cell rate fit does not ensure accurate population encoding.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T16:12:06.270Z",
+    "publishedAt": "2026-11-27",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The spike-count control is particularly informative. Uniformly removing spikes from a reference response at matching total counts did not reproduce all the observed changes in spatial recruitment. But suppressing early input or changing sensitivity alters both onset and which spikes occur; the study does not isolate a pure timing shift, establish a universal 10-ms tolerance, or measure perceptual decoding. Matching counts within each afferent and replaying the retained spikes with controlled shifts would answer a different question.",
+        "date": "2026-12-31T16:12:06.270Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2ccdffa6a",
+    "title": "How does a control theorist explain cognition?",
+    "url": "https://www.thetransmitter.org/brain-inspired/how-does-a-control-theorist-explain-cognition/",
+    "blurb": "In this Brain Inspired interview, Maxim Raginsky relates cognition to control theory, contrasting the environmental coupling and evolutionary history of brains with engineered AI systems. Similar observed behavior does not determine a unique internal mechanism. He also discusses how reliable abstractions in layered architectures can support complex functions while permitting variation in their underlying implementation.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T16:12:40.426Z",
+    "publishedAt": "2026-10-07",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The distinction between system identification and synthesis matters here: designing a network that performs a task demonstrates that its mechanism is sufficient under specified conditions, but does not identify what the brain uses. Raginsky's layered-architecture analogy suggests examining which changes at one scale leave higher-level behavior intact, and which destroy it. This is a conceptual discussion, not new neuroscience evidence; the episode page links a full transcript.",
+        "date": "2026-12-31T16:12:40.426Z"
+      }
+    ]
   }
 ]
