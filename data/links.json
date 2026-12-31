@@ -3161,5 +3161,22 @@
         "date": "2026-12-31T20:11:29.476Z"
       }
     ]
+  },
+  {
+    "id": "01a2cdf2aa14",
+    "title": "Learning in spiking neural networks with a calcium-based Hebbian rule for spike-timing-dependent plasticity",
+    "url": "https://doi.org/10.1088/2634-4386/ae978d",
+    "blurb": "Girão, Risi, Geisler and Chicca propose a local learning rule using decaying calcium-like traces on both sides of a synapse and a bistable weight. In simulations it reproduces qualitative features of timing- and frequency-dependent plasticity. For two LIF neurons receiving stochastic inputs and weak sinusoidal currents, phase offsets shift the balance between depression and potentiation at the same mean firing rates. A separate supervised digit-classification experiment demonstrates its use in a single-layer SNN.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T21:12:42.260Z",
+    "publishedAt": "2026-11-27",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 20 is particularly useful for separating rate from timing: the actual efficacy of the tested synapse is held at zero so that changes in its internal weight variable cannot feed back and alter firing. The 5–15 Hz oscillations are imposed externally, and the result addresses synaptic learning rather than selective information transmission or emergent gamma. The model also abstracts calcium biophysics rather than identifying a particular biological implementation. Code: https://github.com/Willian-Girao/bcall .",
+        "date": "2026-12-31T21:12:42.260Z"
+      }
+    ]
   }
 ]
