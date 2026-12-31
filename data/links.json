@@ -2719,5 +2719,22 @@
         "date": "2026-12-31T07:06:12.482Z"
       }
     ]
+  },
+  {
+    "id": "01a2cb26b296",
+    "title": "Effects of spatial constraints of inhibitory connectivity on the dynamical development of criticality in spiking networks",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014798",
+    "blurb": "Kern, Date and Chao simulate spatially embedded recurrent spiking networks with excitatory and inhibitory plasticity. Holding inhibitory connection counts approximately constant, increasing their typical length biases activity toward larger avalanches. Axonal delays reduce the chance that pre- and postsynaptic spikes arrive within the window that strengthens inhibition. Consequently, structural connectivity and effective inhibition can diverge during development.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T08:10:40.661Z",
+    "publishedAt": "2026-10-01",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The hard-bounded learning rule produces nearly binary inhibitory weights, so distant synapses are effectively less likely to become strong, rather than uniformly weakened. With only 100 neurons and many networks failing the avalanche exponent consistency test, the relative shift in activity is more persuasive than a claim of true criticality. The code is available at https://github.com/kernfel/inhibitory-constraints-criticality.",
+        "date": "2026-12-31T08:10:40.661Z"
+      }
+    ]
   }
 ]
