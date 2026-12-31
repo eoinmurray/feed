@@ -2566,5 +2566,22 @@
         "date": "2026-12-31T03:08:37.338Z"
       }
     ]
+  },
+  {
+    "id": "01a2ca12d57a",
+    "title": "Mac Shine",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/mac-shine/",
+    "blurb": "Computational neurobiologist Mac Shine selects three contributions in his year-end perspective: Romain Brette's critique of engineering metaphors for living brains, recordings showing cerebellar granule-cell population trajectories rotating apart as mice acquire distinct tasks, and a review by Alberto Pereda and Adam Miller of plasticity and asymmetry at electrical synapses. He connects the latter to the adjustable coupling of circuits that organize coordinated neural activity.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T03:09:21.658Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The electrical-synapse review highlights a modeling assumption worth revisiting. A fixed gap-junction conductance can conceal changes in coordination produced by modulation of electrical coupling itself. Separating that effect from changes in chemical synaptic strength or input drive would clarify which mechanisms control network timing. Shine's synthesis is a perspective, not a demonstration that electrical coupling explains every oscillation.",
+        "date": "2026-12-31T03:09:21.658Z"
+      }
+    ]
   }
 ]
