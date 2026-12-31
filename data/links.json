@@ -2583,5 +2583,39 @@
         "date": "2026-12-31T03:09:21.658Z"
       }
     ]
+  },
+  {
+    "id": "01a2ca48bc7e",
+    "title": "Everyone Wants Competition. Few Ask What Kind",
+    "url": "https://www.promarket.org/2026/03/18/everyone-wants-competition-few-ask-what-kind/",
+    "blurb": "Shai Agmon and Samuel Bagg distinguish contests in which participants improve their own performance independently from contests where participants challenge each other directly. Markets combine both forms. The authors argue that regulators cannot preserve productive rivalry merely by preventing interference: concentrated market power can let firms obstruct competitors, so antitrust and collective bargaining can serve a common power-dispersing purpose. This essay adapts their chapter in Democracy and Competition.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T04:08:14.206Z",
+    "publishedAt": "2026-03-18",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The distinction connects competition policy to institutional design. Coordination among workers or smaller businesses may limit the advantages of a dominant firm even when it restricts some forms of independent market activity. The authors propose evaluating competition by the kind of rivalry and distribution of power it produces, rather than only by consumer prices. This is a normative argument, not an empirical estimate of the effects of any particular antitrust remedy.",
+        "date": "2026-12-31T04:08:14.206Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2ca496907",
+    "title": "Mixed-timestep spiking neural networks: a temporal alignment framework for high-efficiency neuromorphic computing",
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1783326/full",
+    "blurb": "Guo and colleagues use different numbers of integration steps at different layers of a spiking classifier, based on the activation precision needed by the corresponding nonspiking network. They optimize quantization and spike thresholds before conversion, then integrate incoming spikes with appropriately rescaled currents to connect layers with different temporal resolutions. Their converted ResNet-34 achieves 73.63% top-1 ImageNet accuracy using a mean of 4.88 steps per layer.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T04:08:58.375Z",
+    "publishedAt": "2026-11-02",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "This exploits differences in layer sensitivity to the precision of rate representation, rather than a biological mechanism for temporal coding. The average number of steps is not a measured wall-clock latency. Energy comparisons count arithmetic operations and exclude memory traffic, synchronization, and static power; the extra offline quantization training also needs to be amortized over inference requests.",
+        "date": "2026-12-31T04:08:58.375Z"
+      }
+    ]
   }
 ]
