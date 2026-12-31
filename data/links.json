@@ -3229,5 +3229,22 @@
         "date": "2026-12-31T22:13:28.171Z"
       }
     ]
+  },
+  {
+    "id": "01a2ce5ed60a",
+    "title": "New tools and resources for autism researchers; and more",
+    "url": "https://www.thetransmitter.org/spectrum/new-tools-and-resources-for-autism-researchers-and-more/",
+    "blurb": "Jill Adams rounds up recent neuroscience resources, including a preprint on chromatin accessibility in 54 prenatal cortical samples, sequencing-based mapping of mobile genetic elements in cortical organoids, and multimodal fetal and newborn MRI from the Developing Human Connectome Project. Another preprint uses a protein language model to predict how genetic variants affect intracellular protein localization.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T23:10:51.402Z",
+    "publishedAt": "2026-12-08",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The neuroimaging resource is especially interesting for developmental modelling: accompanying clinical and family variables could help researchers compare trajectories rather than infer developmental mechanisms from age alone. The roundup describes several preprints and predictions; it does not establish that predicted molecular effects have been experimentally confirmed or that imaging features explain individual outcomes.",
+        "date": "2026-12-31T23:10:51.402Z"
+      }
+    ]
   }
 ]
