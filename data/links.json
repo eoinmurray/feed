@@ -2974,5 +2974,22 @@
         "date": "2026-12-31T15:07:30.854Z"
       }
     ]
+  },
+  {
+    "id": "01a2cca5032e",
+    "title": "Who owns growth: Household portfolios and political support for AI",
+    "url": "https://cepr.org/voxeu/columns/who-owns-growth-household-portfolios-and-political-support-ai",
+    "blurb": "Briglia, Luetticke and Rachel combine household balance-sheet data with a heterogeneous-agent macroeconomic model to ask who gains from automation. In their stylized experiment, raising the automatable share of tasks by ten percentage points increases output by around 10% after a decade, yet only 39% of US and 32% of euro-area households experience higher lifetime welfare. Slow wage recovery and gains in existing asset values explain the divergence between aggregate output and household outcomes.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T15:08:16.046Z",
+    "publishedAt": "2026-12-22",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This gives Milanović's emphasis on capital ownership a quantitative counterpart. In the model, buying productive assets after an automation announcement misses the initial appreciation enjoyed by existing owners. Ownership at the outset and subsequent income redistribution therefore have different distributional effects. The results depend on the assumed automation shock, capital adjustment and household portfolios; the welfare shares are modeled outcomes, not survey-measured support or forecasts of actual votes.",
+        "date": "2026-12-31T15:08:16.046Z"
+      }
+    ]
   }
 ]
