@@ -2991,5 +2991,22 @@
         "date": "2026-12-31T15:08:16.046Z"
       }
     ]
+  },
+  {
+    "id": "01a2ccdf74fe",
+    "title": "First-spike latency errors may distort spatiotemporal response patterns in a rapidly adapting afferent model",
+    "url": "https://doi.org/10.3389/fncom.2026.2031299",
+    "blurb": "Hamazaki, Hamasaki and Iwamoto couple simulated fingertip mechanics to LIF tactile afferents. Across 150 Pareto-optimal parameter sets fitted to indentation data, models with comparable within-response firing rates but delayed initial spikes can lose substantial activity when scanning textures. Weak inputs fail to cross threshold before the stimulus moves on, contracting the spatial response. A good single-cell rate fit does not ensure accurate population encoding.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T16:12:06.270Z",
+    "publishedAt": "2026-11-27",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The spike-count control is particularly informative. Uniformly removing spikes from a reference response at matching total counts did not reproduce all the observed changes in spatial recruitment. But suppressing early input or changing sensitivity alters both onset and which spikes occur; the study does not isolate a pure timing shift, establish a universal 10-ms tolerance, or measure perceptual decoding. Matching counts within each afferent and replaying the retained spikes with controlled shifts would answer a different question.",
+        "date": "2026-12-31T16:12:06.270Z"
+      }
+    ]
   }
 ]
