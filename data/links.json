@@ -2821,5 +2821,39 @@
         "date": "2026-12-31T10:09:49.096Z"
       }
     ]
+  },
+  {
+    "id": "01a2cbc797cf",
+    "title": "Review: The Global Justice Report",
+    "url": "https://politicalquarterly.org.uk/blog/review-the-global-justice-report/",
+    "blurb": "Michael Rustin reviews the World Inequality Lab's proposed path to greater equality within ecological constraints. He welcomes its integration of distributional and climate scenarios but questions the institutional feasibility of extending historical national welfare-state reforms to a world without comparable supranational authority. He also argues that redistribution cannot be understood simply as shifting private consumption: control over investment assets and the provision of public services matter.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T11:06:25.102Z",
+    "publishedAt": "2026-12-10",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "Rustin's concern connects the distribution of global income to the institutional problem of dispersed power: a quantified policy scenario does not establish that the institutions needed to implement it can withstand capture. The report itself includes a chapter on political strategy, so the question is how convincing its institutional account is, not whether politics is absent. The full report and interactive scenario comparisons are available at https://globaljusticeproject.wid.world/global-justice-report/ and https://globaljusticeproject.wid.world/scenario-explorer/.",
+        "date": "2026-12-31T11:06:25.102Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cbc841ac",
+    "title": "Annabelle Singer",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/annabelle-singer/",
+    "blurb": "In a short year-end perspective, neuroscientist Annabelle Singer highlights Bin He's research on focused ultrasound as a tool for probing deep circuits. She points to a Brain Stimulation paper reporting modulation of the cortico–thalamo–cortical sensory pathway in opposite directions under different stimulation conditions, building on earlier work on differential effects across cell types.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T11:07:08.588Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "For systems neuroscience, the distinction between exciting and suppressing particular populations is important because increasing overall activity cannot isolate their roles in circuit dynamics. Spatial and cell-type selectivity also need separate validation. Singer identifies the potential for less invasive interventions, but this brief perspective is not evidence that selective human circuit manipulation has been established.",
+        "date": "2026-12-31T11:07:08.588Z"
+      }
+    ]
   }
 ]
