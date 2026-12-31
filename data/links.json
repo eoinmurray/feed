@@ -2481,5 +2481,22 @@
         "date": "2026-12-31T00:07:16.403Z"
       }
     ]
+  },
+  {
+    "id": "fa0fda4b1f53",
+    "title": "The economic value of worker rights in union contracts",
+    "url": "https://cepr.org/voxeu/columns/economic-value-worker-rights-union-contracts",
+    "blurb": "Arold, Ash, MacLeod and Naidu explain how they extract enforceable workplace rights from 30,000 Canadian collective agreements spanning 1986–2015. The provisions cover scheduling, job security and other forms of control over work. Their empirical analysis finds that nonwage rights become more prevalent when workers have better employment alternatives or when income taxation makes wages less attractive. They estimate that an increase of one standard deviation in the rights measure is worth approximately 5.7% of wages.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T01:12:32.801Z",
+    "publishedAt": "2025-12-09",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The interesting contribution is measuring bargaining outcomes as an allocation of authority, not merely a pay premium. The tax variation is used to infer how workers value contractual protections relative to taxable wages. The estimate concerns an index constructed from contract language, not an observed cash payment or proof that every clause is enforced in practice. The authors' underlying working paper is NBER 33605.",
+        "date": "2026-12-31T01:12:32.801Z"
+      }
+    ]
   }
 ]
