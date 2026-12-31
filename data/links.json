@@ -2447,5 +2447,39 @@
         "date": "2026-12-30T23:07:41.483Z"
       }
     ]
+  },
+  {
+    "id": "fa0fca9b1d83",
+    "title": "Legitimized Capture in Latin America: A Typology of State Capture and Citizen Satisfaction",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/polp.70214",
+    "blurb": "Fierro-Torres and colleagues compare 18 Latin American countries using a state-capture index derived from V-Dem and survey responses about satisfaction with democracy. They identify four combinations of relatively high or low capture and satisfaction. The weak negative association across 142 country-year observations illustrates why popular satisfaction and institutional accountability need to be measured separately; favorable public evaluations can coexist with institutions shaped by particularistic interests.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T00:06:40.620Z",
+    "publishedAt": "2026-12-06",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A methodological detail matters for comparisons with Bagg's work on elite capture: the categories use regional averages rather than a universal threshold for legitimate institutions. In a sensitivity check, 10 of 71 observations changed category when the authors switched to an all-rounds mean. Satisfaction measures perceived performance, not whether power is actually dispersed; this descriptive comparison does not establish a causal effect of state capture on legitimacy.",
+        "date": "2026-12-31T00:06:40.620Z"
+      }
+    ]
+  },
+  {
+    "id": "fa0fca9b9e27",
+    "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks",
+    "url": "https://www.nature.com/articles/s41592-026-03292-7",
+    "blurb": "Zeng and colleagues introduce DELSSOME, a learned surrogate for fitting stochastic biophysical mean-field models, including one derived from an excitatory–inhibitory spiking network. Rather than recreating each simulated trajectory, it predicts how a proposed parameter set will score on empirical connectivity measures. Across three models, surrogate-assisted evolutionary searches accelerated parameter estimation by roughly 50–100 times, enabling individual-level fitting across 12,005 participants.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T00:07:16.403Z",
+    "publishedAt": "2026-12-07",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The transferable idea for costly spiking-network parameter searches is to learn the evaluation metric instead of the full simulation. Training the surrogate has an upfront simulation cost, so the advantage depends on reuse. Agreement on resting-state fMRI connectivity statistics does not imply identification of microscopic synaptic dynamics or spike timing. Code and pretrained models are released under MIT: https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/fMRI_dynamics/Zeng2026_DELSSOME.",
+        "date": "2026-12-31T00:07:16.403Z"
+      }
+    ]
   }
 ]
