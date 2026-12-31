@@ -2872,5 +2872,22 @@
         "date": "2026-12-31T12:13:12.568Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc05485c",
+    "title": "Ciaran Murphy-Royal",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/ciaran-murphy-royal/",
+    "blurb": "In this year-end perspective, Ciaran Murphy-Royal highlights a foraging study in which animals changed social roles as group composition changed, and a study implicating astrocyte primary cilia in stress responses. He also discusses Ravi Rungta's work showing that painful and tactile stimuli can recruit different vascular networks in mouse sensory cortex even when aggregate neuronal activity is comparable.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T12:13:47.996Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The neurovascular example cautions against interpreting hemodynamic signals as a simple scalar readout of firing. Two stimuli with comparable population activity may differ in how they distribute activity among cell types or vascular territories. Murphy-Royal also distinguishes restoration of astrocyte cilium length from evidence that the structural change itself caused behavioral recovery.",
+        "date": "2026-12-31T12:13:47.996Z"
+      }
+    ]
   }
 ]
