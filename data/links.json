@@ -2668,5 +2668,22 @@
         "date": "2026-12-31T06:09:48.507Z"
       }
     ]
+  },
+  {
+    "id": "01a2cab8c3bd",
+    "title": "Automating analysis of monkey behavior; and more",
+    "url": "https://www.thetransmitter.org/spectrum/automating-analysis-of-monkey-behavior-and-more/",
+    "blurb": "Jill Adams's research roundup describes automated behavioral analysis in marmoset family groups. Researchers extract movement and vocalization features from home-cage recordings, including spontaneous behavior and reactions to novel objects, food and unfamiliar animals. Despite considerable variability from moment to moment, the resulting multivariate profiles distinguish persistent individual behavioral tendencies over months.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T06:10:36.093Z",
+    "publishedAt": "2026-12-15",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Longitudinal behavioral tracking can help separate stable individual differences from trial-to-trial noise, a useful complement to neural recordings. A profile that is reproducible within an individual does not necessarily generalize to other colonies, housing conditions or neuropsychiatric states. The roundup reports the proposed utility for animal models; it does not establish a diagnostic or treatment measure.",
+        "date": "2026-12-31T06:10:36.093Z"
+      }
+    ]
   }
 ]
