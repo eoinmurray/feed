@@ -3093,5 +3093,22 @@
         "date": "2026-12-31T18:08:31.628Z"
       }
     ]
+  },
+  {
+    "id": "01a2cd80e796",
+    "title": "Christine Liu",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/christine-liu/",
+    "blurb": "In a short year-end perspective, Liu highlights ViSoND, an open-source tool that represents spikes and other discrete physiological events as MIDI notes synchronized with behavioral video. In the linked preprint, Blankenship and colleagues use it to inspect breathing rhythms during grooming and identify a sequence of visual cortical spikes following eye blinks, which their earlier gaze analysis had excluded.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T19:08:26.902Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The interesting part of the blink example is not that sound necessarily beats a raster plot: it is that the original pupil-tracking pipeline discarded those intervals. A different presentation of the same raw events prompted a new question. The method is exploratory rather than a validated detector of neural patterns, and listening to hundreds of simultaneously active neurons may require dimensionality reduction. Preprint: https://doi.org/10.64898/2026.03.21.713430 ; code: https://github.com/Smear-Lab/ViSoND .",
+        "date": "2026-12-31T19:08:26.902Z"
+      }
+    ]
   }
 ]
