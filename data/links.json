@@ -2855,5 +2855,39 @@
         "date": "2026-12-31T11:07:08.588Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc04bdf9",
+    "title": "Reconciling contradictory models of subthalamic nucleus contributions to basal ganglia beta oscillations",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013942",
+    "blurb": "Tse, Ermentrout and Rubin reconcile opposing results from simulations of basal ganglia beta rhythms by changing the model for subthalamic nucleus neurons. In the coupled circuits, leaky integrate-and-fire neurons favor anti-phase firing relative to prototypical pallidal neurons and suppress beta power. Quadratic and exponential integrate-and-fire models can favor roughly aligned firing and amplify beta instead. A time-to-spike map relates this difference to single-cell voltage dynamics under periodic inhibition.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T12:13:12.568Z",
+    "publishedAt": "2026-08-17",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 13 is particularly useful: beta frequency stays around 17–20 Hz while changes in phase relationships reverse the amplitude effect of feedback. Heterogeneous input weakens the contrast. Matching the oscillation spectrum or average firing rate alone need not preserve biologically relevant phase dynamics when simplifying a neuron model. The species-specific explanation is a hypothesis, not a measured result. Code: https://github.com/kanaptse/BG-Oscillation-Synergy-Suppression.",
+        "date": "2026-12-31T12:13:12.568Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cc05485c",
+    "title": "Ciaran Murphy-Royal",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/ciaran-murphy-royal/",
+    "blurb": "In this year-end perspective, Ciaran Murphy-Royal highlights a foraging study in which animals changed social roles as group composition changed, and a study implicating astrocyte primary cilia in stress responses. He also discusses Ravi Rungta's work showing that painful and tactile stimuli can recruit different vascular networks in mouse sensory cortex even when aggregate neuronal activity is comparable.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T12:13:47.996Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The neurovascular example cautions against interpreting hemodynamic signals as a simple scalar readout of firing. Two stimuli with comparable population activity may differ in how they distribute activity among cell types or vascular territories. Murphy-Royal also distinguishes restoration of astrocyte cilium length from evidence that the structural change itself caused behavioral recovery.",
+        "date": "2026-12-31T12:13:47.996Z"
+      }
+    ]
   }
 ]
