@@ -2889,5 +2889,39 @@
         "date": "2026-12-31T12:13:47.996Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc38b76c",
+    "title": "Neuroscience needs engineers—for more reasons than you think",
+    "url": "https://www.thetransmitter.org/systems-neuroscience/neuroscience-needs-engineers-for-more-reasons-than-you-think/",
+    "blurb": "Timothy O’Leary argues that neuroscience can learn from engineering's insistence on defining what a system must accomplish under real constraints. Rather than accumulating measurements or constructing increasingly detailed models without a clear endpoint, he proposes asking what prediction accuracy or recording resolution is sufficient for a specific decoding or closed-loop control objective. This is a perspective on research priorities, not a demonstration that engineering approaches always outperform discovery science.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T13:09:58.764Z",
+    "publishedAt": "2025-11-03",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The interesting distinction is between reproducing recorded trajectories and predicting the consequences of a previously unseen intervention. A model can fit neural activity well while failing when a feedback controller changes its input distribution. Defining that out-of-distribution test in advance gives a practical criterion for comparing rival mechanisms, independent of how much biological detail each includes.",
+        "date": "2026-12-31T13:09:58.764Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cc394b9f",
+    "title": "Awake alpha bursting emerges as the dynamic working state in a lateral geniculate thalamocortical cell model",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014654",
+    "blurb": "McGahan, McCarthy and Kopell add a muscarinic potassium current and a high-threshold L-type calcium current to a conductance-based LGN neuron model. It reproduces five observed firing regimes as excitation and background conductances vary. The relaxed-wake regimes preferentially relay short-interval retinal spikes, whereas the strongly excited tonic regime transmits more faithfully. Their interpretation is that alpha bursting indicates a biophysical filtering state rather than directly performing the filtering.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T13:10:36.703Z",
+    "publishedAt": "2026-10-08",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 7 provides a useful mechanism for interval-dependent transmission: short retinal intervals benefit from residual calcium-current activation, whereas recovery from the M-current's suppressive effect favors sufficiently long intervals. The model was calibrated to cellular firing and compared with retinal transmission measurements, but one modeled cell does not establish how multiple competing streams are routed by a recurrent thalamocortical circuit. MATLAB code: https://github.com/keesmcgahan/Thalamocortical-Highthreshold-Bursting-Cell-Model.",
+        "date": "2026-12-31T13:10:36.703Z"
+      }
+    ]
   }
 ]
