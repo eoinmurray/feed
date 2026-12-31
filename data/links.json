@@ -3076,5 +3076,22 @@
         "date": "2026-12-31T18:07:53.051Z"
       }
     ]
+  },
+  {
+    "id": "01a2cd4a0b8c",
+    "title": "Undiversified entrepreneurs and the hidden cost of playing it safe",
+    "url": "https://cepr.org/voxeu/columns/undiversified-entrepreneurs-and-hidden-cost-playing-it-safe",
+    "blurb": "Andersen, Argan, Guiso and Schivardi study Danish private firms using divorce in a minority shareholder's household as a source of ownership change. In roughly 1,000 affected firms, controlling owners increase their stakes and exposure to business risk. Event-study estimates show subsequent reductions in return variability, defaults and growth, with return on equity falling by around 15 percentage points after four to five years. The authors interpret this as risk avoidance by concentrated owners.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T18:08:31.628Z",
+    "publishedAt": "2026-12-04",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The paper distinguishes the incentive from an owner's share of the upside from the risk imposed by tying their wealth to one business. Its design compares firms before and after the minority shareholder's divorce with not-yet-affected firms, and robustness checks address the loss of managerial expertise. Other effects of the ownership change could still matter. These are established private companies, not evidence about the maximum reward needed to induce high-growth startup formation.",
+        "date": "2026-12-31T18:08:31.628Z"
+      }
+    ]
   }
 ]
