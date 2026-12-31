@@ -2855,5 +2855,22 @@
         "date": "2026-12-31T11:07:08.588Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc04bdf9",
+    "title": "Reconciling contradictory models of subthalamic nucleus contributions to basal ganglia beta oscillations",
+    "url": "https://doi.org/10.1371/journal.pcbi.1013942",
+    "blurb": "Tse, Ermentrout and Rubin reconcile opposing results from simulations of basal ganglia beta rhythms by changing the model for subthalamic nucleus neurons. In the coupled circuits, leaky integrate-and-fire neurons favor anti-phase firing relative to prototypical pallidal neurons and suppress beta power. Quadratic and exponential integrate-and-fire models can favor roughly aligned firing and amplify beta instead. A time-to-spike map relates this difference to single-cell voltage dynamics under periodic inhibition.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T12:13:12.568Z",
+    "publishedAt": "2026-08-17",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 13 is particularly useful: beta frequency stays around 17–20 Hz while changes in phase relationships reverse the amplitude effect of feedback. Heterogeneous input weakens the contrast. Matching the oscillation spectrum or average firing rate alone need not preserve biologically relevant phase dynamics when simplifying a neuron model. The species-specific explanation is a hypothesis, not a measured result. Code: https://github.com/kanaptse/BG-Oscillation-Synergy-Suppression.",
+        "date": "2026-12-31T12:13:12.568Z"
+      }
+    ]
   }
 ]
