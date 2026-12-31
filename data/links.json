@@ -2957,5 +2957,22 @@
         "date": "2026-12-31T14:13:47.959Z"
       }
     ]
+  },
+  {
+    "id": "01a2cca452a6",
+    "title": "How brains prevent ‘catastrophic forgetting’",
+    "url": "https://www.thetransmitter.org/systems-neuroscience/how-brains-prevent-catastrophic-forgetting/",
+    "blurb": "Natalia Mesa reports on a Neuron modeling study in which disinhibiting selected dendritic branches enables NMDA-dependent plasticity in those branches while preserving weights elsewhere. Recurrent networks can acquire overlapping assemblies whose recall depends on context. Feedforward projections then allow separate sensory assemblies to generate a joint representation downstream, distinguishing visually similar stimuli with auditory information.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T15:07:30.854Z",
+    "publishedAt": "2026-10-28",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The model separates access to a memory from the plasticity that modifies it. Selective branch-level inhibition could protect an existing representation even when its neurons participate in a new assembly. The assumed context-specific inhibitory connectivity is simplified, however, and the source of the context signals remains an open empirical question. The reported mechanism is a simulation result, not an established explanation of human memory.",
+        "date": "2026-12-31T15:07:30.854Z"
+      }
+    ]
   }
 ]
