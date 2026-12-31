@@ -3093,5 +3093,39 @@
         "date": "2026-12-31T18:08:31.628Z"
       }
     ]
+  },
+  {
+    "id": "01a2cd80e796",
+    "title": "Christine Liu",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/christine-liu/",
+    "blurb": "In a short year-end perspective, Liu highlights ViSoND, an open-source tool that represents spikes and other discrete physiological events as MIDI notes synchronized with behavioral video. In the linked preprint, Blankenship and colleagues use it to inspect breathing rhythms during grooming and identify a sequence of visual cortical spikes following eye blinks, which their earlier gaze analysis had excluded.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T19:08:26.902Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The interesting part of the blink example is not that sound necessarily beats a raster plot: it is that the original pupil-tracking pipeline discarded those intervals. A different presentation of the same raw events prompted a new question. The method is exploratory rather than a validated detector of neural patterns, and listening to hundreds of simultaneously active neurons may require dimensionality reduction. Preprint: https://doi.org/10.64898/2026.03.21.713430 ; code: https://github.com/Smear-Lab/ViSoND .",
+        "date": "2026-12-31T19:08:26.902Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cd818484",
+    "title": "Labour market origins of experimentation and growth: Why Europe is falling behind",
+    "url": "https://cepr.org/voxeu/columns/labour-market-origins-experimentation-and-growth-why-europe-falling-behind",
+    "blurb": "Faccini, Kim and Miranda examine the cost of recruiting workers into risky young companies. Danish employment records from 2008–2022 show smaller relative wage premiums for young firms where workers find jobs faster. In a randomized survey of 2,556 employed people, doubling the assumed duration of unemployment increases the pay premium required to accept a hypothetical job at a riskier firm by 2.3 percentage points. The authors' calibrated model suggests that easier reemployment encourages riskier business experiments.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T19:09:07.076Z",
+    "publishedAt": "2026-11-06",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The worker's outside option is an important counterpart to the founder's incentives: the cost of failure is also borne by employees. The experiment identifies a change in stated wage requirements, not observed startup formation, and the commuting-zone analysis is observational. The model's roughly 1% improvement in steady-state productivity is a conditional level effect, not an estimated permanent acceleration in growth. It leaves open how different labor-market institutions would deliver faster reemployment.",
+        "date": "2026-12-31T19:09:07.076Z"
+      }
+    ]
   }
 ]
