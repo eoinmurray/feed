@@ -2804,5 +2804,22 @@
         "date": "2026-12-31T10:09:05.976Z"
       }
     ]
+  },
+  {
+    "id": "01a2cb93c628",
+    "title": "This is your mitochondria on psychedelics",
+    "url": "https://www.thetransmitter.org/psychedelics/this-is-your-mitochondria-on-psychedelics/",
+    "blurb": "Rachel Nuwer reports a mouse study exploring whether structural plasticity has a transient metabolic signature. Relative to controls, activity of three mitochondrial respiratory-chain enzymes in medial prefrontal cortex increased by 30–37 percent one day after psilocybin exposure, despite a reduction in mitochondrial DNA abundance. The corresponding changes were not apparent in the earlier or later cohorts. A separate gene-expression analysis identified changes particularly in two excitatory neuronal populations.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T10:09:49.096Z",
+    "publishedAt": "2026-12-07",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Respiratory capacity measured in tissue is distinct from actual energy consumption during neural activity. The study motivates a connection between circuit plasticity and metabolic capacity, but it does not establish whether increased capacity enables rewiring or responds to its energetic demands. Neither direction nor generalization to human brains is established.",
+        "date": "2026-12-31T10:09:49.096Z"
+      }
+    ]
   }
 ]
