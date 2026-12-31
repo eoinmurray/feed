@@ -2464,5 +2464,22 @@
         "date": "2026-12-31T00:06:40.620Z"
       }
     ]
+  },
+  {
+    "id": "fa0fca9b9e27",
+    "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks",
+    "url": "https://www.nature.com/articles/s41592-026-03292-7",
+    "blurb": "Zeng and colleagues introduce DELSSOME, a learned surrogate for fitting stochastic biophysical mean-field models, including one derived from an excitatory–inhibitory spiking network. Rather than recreating each simulated trajectory, it predicts how a proposed parameter set will score on empirical connectivity measures. Across three models, surrogate-assisted evolutionary searches accelerated parameter estimation by roughly 50–100 times, enabling individual-level fitting across 12,005 participants.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T00:07:16.403Z",
+    "publishedAt": "2026-12-07",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The transferable idea for costly spiking-network parameter searches is to learn the evaluation metric instead of the full simulation. Training the surrogate has an upfront simulation cost, so the advantage depends on reuse. Agreement on resting-state fMRI connectivity statistics does not imply identification of microscopic synaptic dynamics or spike timing. Code and pretrained models are released under MIT: https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/fMRI_dynamics/Zeng2026_DELSSOME.",
+        "date": "2026-12-31T00:07:16.403Z"
+      }
+    ]
   }
 ]
