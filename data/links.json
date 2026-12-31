@@ -3212,5 +3212,22 @@
         "date": "2026-12-31T22:12:53.823Z"
       }
     ]
+  },
+  {
+    "id": "01a2ce2a4beb",
+    "title": "Device Stochasticity Directly Implements Bayesian Sampling in Spiking Neurons",
+    "url": "https://doi.org/10.1002/advs.78508",
+    "blurb": "Zheng, Liu and Yang treat the random switching of magnetic tunnel junctions as a computational resource. Their Bayesian SNN learns distributions over neuronal firing thresholds, and samples those thresholds for inference. A probability-based approximation avoids simulating explicit spike sequences during training. In a hardware-in-the-loop experiment, software and physical-device sampling both correctly classified 87 out of 100 MNIST test images.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T22:13:28.171Z",
+    "publishedAt": "2026-11-03",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The distinction between stochastic spiking as an inference primitive and a complete neuromorphic implementation matters. One physical junction was reused sequentially for the neurons; the weights and arithmetic remained in software. The voltage mapping matches the midpoint of each firing-probability curve but not necessarily its width, so confidence calibration can differ even when the predicted class agrees. This is a useful component-level demonstration, not an end-to-end hardware speed or energy measurement.",
+        "date": "2026-12-31T22:13:28.171Z"
+      }
+    ]
   }
 ]
