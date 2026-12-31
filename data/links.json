@@ -2617,5 +2617,22 @@
         "date": "2026-12-31T04:08:58.375Z"
       }
     ]
+  },
+  {
+    "id": "01a2ca7fa57e",
+    "title": "Hierarchical feature binding in a spiking neural network model of the primate ventral visual pathway",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014752",
+    "blurb": "Gardner and colleagues train a four-layer visual spiking model on synthetic shapes using unsupervised spike-timing-dependent plasticity and randomized axonal delays. Repeated, precisely ordered firing sequences develop even under stochastic Poisson input. Certain three-neuron motifs express relationships between smaller contour features and larger feature representations. The model extends earlier demonstrations of feature binding by polychronization to richer stimulus ensembles.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T05:08:12.798Z",
+    "publishedAt": "2026-09-16",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Timing-dependent learning can strengthen pathways with delays that bring spikes together at a receiver, even when individual input events vary. To establish a specifically temporal binding advantage, compare motif-dependent decoding with a rate-matched control in which coordinated timing is disrupted. The model did not produce late-stage neurons selective to entire objects; its strongest biological comparison is with intermediate contour representations. Code and data: https://github.com/BCGardner/feature_binding.",
+        "date": "2026-12-31T05:08:12.798Z"
+      }
+    ]
   }
 ]
