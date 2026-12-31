@@ -2498,5 +2498,22 @@
         "date": "2026-12-31T01:12:32.801Z"
       }
     ]
+  },
+  {
+    "id": "fa0fda4b900c",
+    "title": "‘A Brain for Europe,’ an excerpt",
+    "url": "https://www.thetransmitter.org/community/a-brain-for-europe-an-excerpt-mahfoud/",
+    "blurb": "Sociologist Tara Mahfoud examines the European Human Brain Project through a close account of the publication of Blue Brain's 2015 cortical microcircuit reconstruction. Drawing on laboratory fieldwork and governance meetings, she traces how disagreements over biological detail, computational expense and the scientific value of large simulations became entangled with the project's ambitions for consensus and its need for institutional legitimacy.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T01:13:41.497Z",
+    "publishedAt": "2026-12-08",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The account makes the distinction between constructing a detailed model and convincing other neuroscientists that its extra detail yields explanatory value particularly tangible. A useful evaluation is not just whether a reconstruction behaves realistically, but what predictions require that scale of detail rather than a simpler model. This is Mahfoud's ethnographic interpretation of one project, not a technical adjudication of all its simulation results.",
+        "date": "2026-12-31T01:13:41.497Z"
+      }
+    ]
   }
 ]
