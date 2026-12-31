@@ -3059,5 +3059,22 @@
         "date": "2026-12-31T17:08:24.082Z"
       }
     ]
+  },
+  {
+    "id": "01a2cd4974db",
+    "title": "Input encoding determines accuracy–energy trade-offs when deploying spiking neural networks to SpiNNaker: a case study on in-car aggression detection",
+    "url": "https://doi.org/10.3389/fncom.2026.2001615",
+    "blurb": "Rodrigues and Cardoso transfer a trained spiking classifier between snnTorch, Nengo, NEST and SpiNNaker. Changing from rate to latency encoding without retraining substantially degrades performance; training with the temporal code restores accuracy, provided the target's neuronal dynamics agree with those used for training. The authors estimate lower arithmetic costs for the sparse temporal code, but this depends on activity and excludes other system-level energy costs.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T18:07:53.051Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful warning for cross-platform SNN benchmarks: the exchange representation did not capture every membrane-potential and reset convention, and similar aggregate accuracy did not imply identical decisions. The underlying application is only a deployment test: a simple motion threshold outperformed the classifier on the recorded dataset, so the results do not validate aggression recognition. The estimated arithmetic saving is not measured end-to-end power consumption.",
+        "date": "2026-12-31T18:07:53.051Z"
+      }
+    ]
   }
 ]
