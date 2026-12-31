@@ -2923,5 +2923,22 @@
         "date": "2026-12-31T13:10:36.703Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc72954b",
+    "title": "Remembering Brian Smith, skydiving neuroethologist who revealed individuality in honeybees",
+    "url": "https://www.thetransmitter.org/behavioral-neuroscience/remembering-brian-smith-skydiving-neuroethologist-who-revealed-individuality-in-honeybees/",
+    "blurb": "This retrospective by Siddhant Pusdekar traces Brian Smith’s work on honeybee olfactory learning. Blocking octopamine receptors with RNA interference in the antennal lobe impaired learning of rewarded odors. Later work using fast electrochemical measurements implicated opposing octopamine and tyramine signals in differences between individual learners. His research connected learning about complex mixtures to the diversity of foraging strategies within a colony.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T14:13:11.115Z",
+    "publishedAt": "2026-12-16",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The useful modeling question is whether variation in learning rates can be explained by changing a single reward signal, or requires different sensory and neuromodulatory dynamics. Individual differences that would disappear in an averaged learning curve may matter for the division between exploring and exploiting food sources. This is a retrospective of several studies, not new evidence that the suggested colony-level mechanism is sufficient.",
+        "date": "2026-12-31T14:13:11.115Z"
+      }
+    ]
   }
 ]
