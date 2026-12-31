@@ -3195,5 +3195,22 @@
         "date": "2026-12-31T21:13:27.766Z"
       }
     ]
+  },
+  {
+    "id": "01a2ce29c5bf",
+    "title": "National and local wage setting in monopsonistic labour markets",
+    "url": "https://cepr.org/voxeu/columns/national-and-local-wage-setting-monopsonistic-labour-markets",
+    "blurb": "Ciani, Dalmazzo and de Blasio revisit Italy’s nationwide wage bargaining in light of employer power. Province-level estimates indicate larger wage markdowns in less productive southern regions. Their spatial model, calibrated to Italy, suggests that decentralising pay could narrow employment differences between regions while making workers worse off if local employers have enough wage-setting power.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T22:12:53.823Z",
+    "publishedAt": "2026-12-02",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The interesting extension of monopsony research is geographic: workers’ costs of moving can matter as much as the productivity gap. A reduction in unemployment does not necessarily mean a reduction in inequality or an increase in welfare. The comparison is a calibrated model result, not a causal estimate from Italy changing its bargaining regime; existing national contracts also complicate measurement of the wage markdown.",
+        "date": "2026-12-31T22:12:53.823Z"
+      }
+    ]
   }
 ]
