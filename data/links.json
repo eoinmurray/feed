@@ -2685,5 +2685,39 @@
         "date": "2026-12-31T06:10:36.093Z"
       }
     ]
+  },
+  {
+    "id": "01a2caeb3c9b",
+    "title": "Neural oscillation in low-rank SNNs: bridging network dynamics and cognitive function",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2025.1598138/full",
+    "blurb": "Li and colleagues combine voltage-dependent theta neurons with rank-one recurrent structure in the excitatory population and Dale-constrained connectivity. A reduced population model predicts transitions between steady firing and synchronous rhythms. In an ING-like gamma regime, brief inputs aligned with the structured connectivity elicit a phase-dependent readout response across 50 independently generated networks, whereas orthogonal inputs remain weak. Preferred-input responses persist across several cycles.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T07:05:43.835Z",
+    "publishedAt": "2025-06-04",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The useful distinction is between phase-dependent gain within one network and comparisons across oscillatory regimes with different operating parameters. Here the Go/Nogo distinction is built into input and readout alignment; output energy is a squared projection of synaptic current, not a behavioral accuracy measure. The phase experiment shows modulation of a structured response, rather than demonstrating that synchrony alone selects between equally driven competing inputs.",
+        "date": "2026-12-31T07:05:43.835Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2caebac82",
+    "title": "Sketching the new dysto-utopian world with massive presence of artificial intelligence",
+    "url": "https://branko2f7.substack.com/p/sketching-the-new-dysto-utopian-world",
+    "blurb": "Branko Milanović explores a possible class structure following widespread AI-driven automation: people excluded from paid work, precarious service workers, a group combining high salaries and investment income, and exceptionally wealthy capital owners. He distinguishes growth in output per worker from growth in total output, and a rising mass of profits from a rising rate of return on capital. His concern is that increased productivity could coexist with concentrated ownership and declining economic security.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T07:06:12.482Z",
+    "publishedAt": "2026-07-20",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A central variable in this scenario is the ownership of productive assets. An increase in capital's share of income would have different distributional consequences if new assets were widely owned rather than concentrated among existing high-income households. Milanović explicitly treats the scale of technological adoption and labor displacement as uncertain; the proposed four-class structure is a scenario, not an estimated forecast.",
+        "date": "2026-12-31T07:06:12.482Z"
+      }
+    ]
   }
 ]
