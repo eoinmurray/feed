@@ -2600,5 +2600,22 @@
         "date": "2026-12-31T04:08:14.206Z"
       }
     ]
+  },
+  {
+    "id": "01a2ca496907",
+    "title": "Mixed-timestep spiking neural networks: a temporal alignment framework for high-efficiency neuromorphic computing",
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1783326/full",
+    "blurb": "Guo and colleagues use different numbers of integration steps at different layers of a spiking classifier, based on the activation precision needed by the corresponding nonspiking network. They optimize quantization and spike thresholds before conversion, then integrate incoming spikes with appropriately rescaled currents to connect layers with different temporal resolutions. Their converted ResNet-34 achieves 73.63% top-1 ImageNet accuracy using a mean of 4.88 steps per layer.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T04:08:58.375Z",
+    "publishedAt": "2026-11-02",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "This exploits differences in layer sensitivity to the precision of rate representation, rather than a biological mechanism for temporal coding. The average number of steps is not a measured wall-clock latency. Energy comparisons count arithmetic operations and exclude memory traffic, synchronization, and static power; the extra offline quantization training also needs to be amortized over inference requests.",
+        "date": "2026-12-31T04:08:58.375Z"
+      }
+    ]
   }
 ]
