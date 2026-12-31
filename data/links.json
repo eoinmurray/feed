@@ -2736,5 +2736,22 @@
         "date": "2026-12-31T08:10:40.661Z"
       }
     ]
+  },
+  {
+    "id": "01a2cb27380a",
+    "title": "The Transmitter’s favorite essays of 2026",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-favorite-essays-of-2026/",
+    "blurb": "A collection of six scientist-written perspectives on methodological and institutional challenges. Bence Ölveczky questions how to explain complex behavior when conventional mechanistic accounts fall short; Matthew Perich cautions against making dimensionality a universal measure of neural computation; Nanthia Suthana calls for more systematic comparisons across species. Other selections consider reproducibility, peer review training and unequal access to publishing and conferences.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T08:11:14.826Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The first two essays make a particularly useful pairing: estimating a low-dimensional representation of neural activity is not in itself an explanation of how a circuit generates behavior. The collection links to the original arguments rather than presenting a new experimental result; the reproducibility essay by Chapuis and Chini has already received separate coverage here.",
+        "date": "2026-12-31T08:11:14.826Z"
+      }
+    ]
   }
 ]
