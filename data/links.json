@@ -3127,5 +3127,22 @@
         "date": "2026-12-31T19:09:07.076Z"
       }
     ]
+  },
+  {
+    "id": "01a2cdb9f3c8",
+    "title": "This paper changed my life: A first glimpse into the ‘middle’ of brain processing",
+    "url": "https://www.thetransmitter.org/this-paper-changed-my-life/this-paper-changed-my-life-a-first-glimpse-into-the-middle-of-brain-processing/",
+    "blurb": "Earl Miller revisits Moran and Desimone's 1985 study of selective attention. Monkeys maintained their gaze while shifting attention between locations. Neurons in extrastriate visual cortex responded quite differently to the same pair of stimuli depending on which location was attended, with reduced responses to ignored stimuli. Miller describes how the experiment helped establish cognition as something that could be investigated independently of overt movement.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T20:10:45.576Z",
+    "publishedAt": "2026-10-14",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The important control is to keep the visual display and fixation the same while switching the attentional cue. A change in the recorded response need not then be explained by changes in retinal stimulation. The classic paper establishes attention-dependent modulation of visual responses, but does not identify gamma phase, synaptic inhibition or any other unique circuit mechanism responsible for it. Original paper: https://doi.org/10.1126/science.4023713 .",
+        "date": "2026-12-31T20:10:45.576Z"
+      }
+    ]
   }
 ]
