@@ -2634,5 +2634,22 @@
         "date": "2026-12-31T05:08:12.798Z"
       }
     ]
+  },
+  {
+    "id": "01a2ca802298",
+    "title": "Monopsony in online labour markets",
+    "url": "https://cepr.org/voxeu/columns/monopsony-online-labour-markets",
+    "blurb": "Siddharth Suri, Jeff Jacobs, Suresh Naidu and Arindrajit Dube examine employer wage-setting power on Amazon Mechanical Turk. They compare estimates from task listings, adjusting for task characteristics with machine learning, with five prior experiments that randomly varied pay. Both approaches suggest exceptionally inelastic labor supply to individual task requesters: the experimental average elasticity is 0.13. Even online markets with many employers and apparently easy switching can exhibit substantial employer power.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T05:08:44.824Z",
+    "publishedAt": "2018-05-21",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The experiments are important because differences in task difficulty can confound observational comparisons of pay and take-up. A low short-run elasticity for individual microtasks need not imply the same elasticity for long-term jobs or every platform. The authors' inference about the share of value captured by requesters also depends on assumptions about how fully they exploit that power.",
+        "date": "2026-12-31T05:08:44.824Z"
+      }
+    ]
   }
 ]
