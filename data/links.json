@@ -2906,5 +2906,22 @@
         "date": "2026-12-31T13:09:58.764Z"
       }
     ]
+  },
+  {
+    "id": "01a2cc394b9f",
+    "title": "Awake alpha bursting emerges as the dynamic working state in a lateral geniculate thalamocortical cell model",
+    "url": "https://doi.org/10.1371/journal.pcbi.1014654",
+    "blurb": "McGahan, McCarthy and Kopell add a muscarinic potassium current and a high-threshold L-type calcium current to a conductance-based LGN neuron model. It reproduces five observed firing regimes as excitation and background conductances vary. The relaxed-wake regimes preferentially relay short-interval retinal spikes, whereas the strongly excited tonic regime transmits more faithfully. Their interpretation is that alpha bursting indicates a biophysical filtering state rather than directly performing the filtering.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T13:10:36.703Z",
+    "publishedAt": "2026-10-08",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 7 provides a useful mechanism for interval-dependent transmission: short retinal intervals benefit from residual calcium-current activation, whereas recovery from the M-current's suppressive effect favors sufficiently long intervals. The model was calibrated to cellular firing and compared with retinal transmission measurements, but one modeled cell does not establish how multiple competing streams are routed by a recurrent thalamocortical circuit. MATLAB code: https://github.com/keesmcgahan/Thalamocortical-Highthreshold-Bursting-Cell-Model.",
+        "date": "2026-12-31T13:10:36.703Z"
+      }
+    ]
   }
 ]
