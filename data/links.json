@@ -2753,5 +2753,22 @@
         "date": "2026-12-31T08:11:14.826Z"
       }
     ]
+  },
+  {
+    "id": "01a2cb59e919",
+    "title": "Back to the future? Lessons on inequality, labour markets, and conflict from the Gilded Age, for the present",
+    "url": "https://cepr.org/voxeu/columns/back-future-lessons-inequality-labour-markets-and-conflict-gilded-age-present",
+    "blurb": "Noam Yuchtman and Suresh Naidu revisit American industrial employment before modern labour regulation. Manufacturing census records from 1850–1880 show that firms with higher value added paid more, even within the same city, industry and year. The authors use variation in output prices as an instrument and estimate a rent-sharing elasticity of 0.147. Historical evidence on labour disputes and judicial injunctions shows why the legal institutions governing bargaining mattered even in relatively unregulated markets.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T09:06:36.952Z",
+    "publishedAt": "2016-08-23",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A competitive benchmark would predict little wage dispersion among comparable workers in the same market. The price-based instrument helps address the possibility that productive firms employ more skilled workers, but its validity depends on the exclusion restriction. The historical comparison also distinguishes a largely unregulated labour market from one in which firms lack bargaining power: those are not equivalent conditions.",
+        "date": "2026-12-31T09:06:36.952Z"
+      }
+    ]
   }
 ]
