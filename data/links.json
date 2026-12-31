@@ -3178,5 +3178,22 @@
         "date": "2026-12-31T21:12:42.260Z"
       }
     ]
+  },
+  {
+    "id": "01a2cdf35bd6",
+    "title": "Pangenome study uncovers new variants in genes linked to autism",
+    "url": "https://www.thetransmitter.org/spectrum/pangenome-study-uncovers-new-variants-in-genes-linked-to-autism/",
+    "blurb": "Giorgia Guglielmi reports on a preprint that uses long-read sequencing of 211 participants with neurodevelopmental conditions and 107 unaffected relatives, combining their sequences with additional genomes to construct a more diverse reference. The pangenome analysis identified roughly 3.9 million previously uncatalogued small variants, versus 1.6 million with a conventional reference, as well as many structural variants. The findings demonstrate the importance of which populations are represented in a genomic reference.",
+    "date": "2026-12-31",
+    "postedAt": "2026-12-31T21:13:27.766Z",
+    "publishedAt": "2026-12-10",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "More variant discoveries do not establish more diagnoses. The possible explanations found for 82 participants came from the initial conventional long-read analysis, not from using the pangenome. The additional variants still require independent confirmation, functional tests and suitably matched comparison populations. That distinction between improved measurement and demonstrated explanatory power is useful well beyond genomics.",
+        "date": "2026-12-31T21:13:27.766Z"
+      }
+    ]
   }
 ]
