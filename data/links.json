@@ -3416,5 +3416,22 @@
         "date": "2027-01-01T04:12:13.007Z"
       }
     ]
+  },
+  {
+    "id": "01a2cf73b477",
+    "title": "Lucina Q. Uddin",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/lucina-q-uddin/",
+    "blurb": "Uddin highlights the first decade of the Adolescent Brain Cognitive Development Study and its more than 2,000 associated publications. The longitudinal cohort enrolled 11,880 children aged nine or ten across 21 US sites. A linked special issue in Developmental Cognitive Neuroscience collects research on brain structure, cognition, health and the methods needed to analyse this large, repeated-measures dataset.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T04:13:16.279Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The special issue is worth browsing as a methods resource: it includes papers on statistical methodology (10.1016/j.dcn.2026.101779), reproducible analysis training (10.1016/j.dcn.2026.101755) and multi-site data management (10.1016/j.dcn.2026.101754). Repeated observation improves the study of developmental trajectories but does not, by itself, turn an association into a causal developmental mechanism.",
+        "date": "2027-01-01T04:13:16.279Z"
+      }
+    ]
   }
 ]
