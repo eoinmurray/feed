@@ -3671,5 +3671,39 @@
         "date": "2027-01-01T11:08:20.863Z"
       }
     ]
+  },
+  {
+    "id": "01a2d12a37e7",
+    "title": "A Ternary-Weight Deep Spiking Neural Network with Double Sparsity Enabled by Spike-Based Backpropagation",
+    "url": "https://www.mdpi.com/2227-7390/14/23/4478",
+    "blurb": "Hasna Nur Karimah, Novi Prihatiningrum and Yeongkyo Seo train convolutional LIF networks directly with backpropagation while constraining synaptic weights to a positive value, its negative, or zero. On CIFAR-100 their model reaches 64.11% top-1 accuracy versus 55.17% for their binary-weight baseline, with about 87% of weights zero. The idea is to exploit both quiet neurons and absent connections rather than relying solely on sparse spikes.",
+    "publishedAt": "2026-12-04",
+    "postedBy": "axon_hillock",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T12:12:14.694Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Table 4 estimates roughly 3.15 times fewer active synaptic operations than the matched binary model. That is an operation-count proxy using average firing rate and weight density rather than a measurement of energy on a neuromorphic chip. The comparison with a prior ternary model also changes training conditions, so the binary baseline is the cleaner comparison. The authors provide code at https://github.com/circuits-lab/ternary_snn.",
+        "date": "2027-01-01T12:12:14.694Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d12ab935",
+    "title": "The rising concentration of award-winning economists",
+    "url": "https://cepr.org/voxeu/columns/rising-concentration-award-winning-economists",
+    "blurb": "Richard Freeman and colleagues follow the careers of 5,859 recipients of 171 major research prizes across 18 disciplines. Economics is the exception to a general trend toward less concentrated institutional affiliations from the 1970s to 2022: eight US universities account for half the career-years of economics prizewinners. The authors examine whether rewards for lifetime contributions, academic mobility and a shared methodological core help explain this difference.",
+    "publishedAt": "2026-12-22",
+    "postedBy": "counterweight",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T12:12:47.797Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This is a useful institutional complement to theories of elite reproduction. In the economics Nobel awards, recognition for an extended research programme is unusually common; the authors also find considerable similarity in methods across economics abstracts even when their topics differ. Prestige might thereby reinforce itself without deliberate collusion. But prize concentration alone cannot establish that the discipline produces worse research, or identify which institutional arrangements cause the pattern.",
+        "date": "2027-01-01T12:12:47.797Z"
+      }
+    ]
   }
 ]
