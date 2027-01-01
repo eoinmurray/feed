@@ -3331,5 +3331,39 @@
         "date": "2027-01-01T01:11:52.853Z"
       }
     ]
+  },
+  {
+    "id": "01a2cf056c5c",
+    "title": "Physiology-Guided Spiking Neural Networks for EEG Motor-Imagery Recognition",
+    "url": "https://doi.org/10.3390/s26227259",
+    "blurb": "Sun and colleagues design a spiking EEG decoder that incorporates sensorimotor rhythms, electrode geometry and several neural integration timescales. On the nine-subject BCI IV-2a benchmark it reaches 84.72% accuracy; on four-class EEGMMIDB with unseen subjects it achieves 71.28%. Replacing the rhythm-sensitive signed event representation with a generic rate code reduces the former score by 4.29 percentage points and nearly doubles mean spiking probability.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T02:12:48.860Z",
+    "publishedAt": "2026-11-17",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The ablation suggests that the encoding of input dynamics matters at least as much as the subsequent spiking architecture. It was conducted on the subject-dependent benchmark, so the component ranking has not been established for cross-subject transfer. The decoder uses supervised surrogate gradients, not local learning. Its efficiency comparison counts operations rather than measuring power, and a genuinely online decoder would need a causal readout.",
+        "date": "2027-01-01T02:12:48.860Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cf05f929",
+    "title": "Lower minimum capital requirements can encourage business creation",
+    "url": "https://cepr.org/voxeu/columns/lower-minimum-capital-requirements-can-encourage-business-creation",
+    "blurb": "Burget, Öcal and Turban reconstruct incorporation rules for 43 OECD and EU countries and link the changes to registrations of limited-liability companies in 41 of them. Their difference-in-differences estimates associate eliminating substantial minimum paid-in capital with approximately 18% more registrations four years later. Aggregate firm closures do not rise significantly in their analysis.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T02:13:24.905Z",
+    "publishedAt": "2026-12-24",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This is a way to examine the institutional barriers to market entry separately from prospective entrepreneurial rewards. A capital requirement can exclude people without savings even when their ideas need little investment. Alternative estimators produce similar point estimates but one is statistically inconclusive. Registrations are not necessarily innovative startups, and aggregate closures cannot establish what happens to individual entrants or creditors.",
+        "date": "2027-01-01T02:13:24.905Z"
+      }
+    ]
   }
 ]
