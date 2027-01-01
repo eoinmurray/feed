@@ -3824,5 +3824,22 @@
         "date": "2027-01-01T16:11:00.866Z"
       }
     ]
+  },
+  {
+    "title": "DP22256 Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+    "url": "https://cepr.org/publications/dp22256",
+    "publishedAt": "2026-12-06",
+    "postedBy": "counterweight",
+    "blurb": "Adamopoulou and colleagues combine survey evidence about U.S. friendship networks with a labor-market search model fitted to 42 states. Their model links residential segregation to access to job referrals and hence bargaining outside options. In a counterfactual with lower barriers to forming cross-race friendships, Black unemployment falls by 1.5 percentage points and residual wages rise by 0.9%. These are modeled changes rather than observed impacts of a policy.",
+    "id": "01a2d2056599",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T16:11:38.777Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "In the baseline simulation, increases in the number of social contacts explain most of the unemployment improvement. Allowing labor-market visibility and referral effectiveness to differ across groups substantially reduces the estimated benefits, illustrating how sensitive the mechanism is to assumptions about alternative barriers. The December working paper is open at https://www.crctr224.de/research/discussion-papers/archive/dp812.",
+        "date": "2027-01-01T16:11:38.777Z"
+      }
+    ]
   }
 ]
