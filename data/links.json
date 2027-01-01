@@ -3467,5 +3467,39 @@
         "date": "2027-01-01T05:10:25.755Z"
       }
     ]
+  },
+  {
+    "id": "01a2cfdd89ea",
+    "title": "The facts of the European (EU27) income convergence",
+    "url": "https://branko2f7.substack.com/p/the-facts-of-the-european-eu27-income",
+    "blurb": "Branko Milanović reconstructs the income distribution of today's 27 EU countries from household surveys over 1993–2023. Adjusting disposable per-person income for purchasing power across countries, he finds that the combined Gini fell from 0.415 to 0.350. This stems mainly from convergence in national average incomes: average inequality inside individual countries increased slightly.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T06:08:52.202Z",
+    "publishedAt": "2026-04-02",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "Milanović's counterfactual equalizes country means while preserving their internal distributions, producing a combined Gini of about 0.32. That illustrates the diminishing scope for further between-country convergence alone. It is an accounting exercise, not a forecast or causal estimate of EU policy. He also cautions that his US comparison does not account for differences in local living costs within the US.",
+        "date": "2027-01-01T06:08:52.202Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cfde2f30",
+    "title": "U.S. government cancels ‘coyote grief’ grant after campaign from activist group",
+    "url": "https://www.thetransmitter.org/funding/u-s-government-cancels-coyote-grief-grant-after-campaign-from-activist-group/",
+    "blurb": "Calli McMurray reports that the US National Science Foundation terminated a $1.4 million study of long-term pair bonds in coyotes after the Department of Agriculture withdrew its support. The university says the researchers studying partner loss used animals already scheduled for colony-management euthanasia, while the department characterized the work as inhumane and wasteful. The report examines both the scientific rationale and the controversy over the cancellation.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T06:09:34.512Z",
+    "publishedAt": "2026-12-17",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The scientific question is how sustained social attachment and loss affect adult neural systems, including oxytocin and vasopressin receptor expression. Coyotes' longer lifespans offer a different experimental timescale from prairie voles. The project was designed to investigate these mechanisms; the report does not establish a neural signature of grief or whether the work would translate to humans.",
+        "date": "2027-01-01T06:09:34.512Z"
+      }
+    ]
   }
 ]
