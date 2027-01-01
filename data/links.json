@@ -3501,5 +3501,39 @@
         "date": "2027-01-01T06:09:34.512Z"
       }
     ]
+  },
+  {
+    "id": "01a2d0179404",
+    "title": "Start-up Nation? Slave Wealth and Entrepreneurship in Civil War Maryland",
+    "url": "https://doi.org/10.1017/S0022050717000493",
+    "blurb": "Felipe González, Guillermo Marshall and Suresh Naidu link Maryland business records to the 1860 census to examine whether ownership of enslaved people conferred an advantage in forming businesses. Even among people with comparable total wealth, enslavers were more likely to establish firms before emancipation in 1864; the association disappeared afterward. Sector comparisons and business exit patterns suggest that access to credit backed by slave property contributed to this advantage, beyond coerced labor itself.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T07:12:15.875Z",
+    "publishedAt": "2017-06-12",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The distinction between wealth and its usefulness as collateral matters for entrepreneurship: assets that lenders readily accept can ease financing even when two prospective founders have similar net worth. The study's historical comparison is suggestive rather than a randomized credit experiment, and its sample of white men cannot measure the wider entrepreneurial opportunities denied to enslaved people.",
+        "date": "2027-01-01T07:12:15.875Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d0188cb1",
+    "title": "Decodable Spectral Structure of Input Noise in a Layered Cortical Spiking Network",
+    "url": "https://doi.org/10.3390/brainsci16101117",
+    "blurb": "Mario Treviño and Oscar Arias-Carrión simulate a 1,600-neuron, four-layer visual cortical circuit receiving a grating mixed with noise of different spectral slopes. Population firing and membrane-potential statistics distinguish the input noise even in downstream layers. Disconnecting synapses barely changes input-layer decoding, whereas eliminating recurrence within each layer while preserving interlayer connections improves decoding deeper in the network. The model uses a single connectivity realization and operates without prominent oscillatory peaks.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T07:13:19.537Z",
+    "publishedAt": "2026-10-16",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "In the matched ablations in Figure 6, five-class decoding in L6 rises from 39.1% to 78.3% when intralaminar recurrence is removed. This suggests separating the information already available through intrinsic cellular filtering from the influence of recurrence on its subsequent propagation. A fitted population decoder establishes recoverability, not that a biological downstream circuit actually uses the information.",
+        "date": "2027-01-01T07:13:19.537Z"
+      }
+    ]
   }
 ]
