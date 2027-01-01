@@ -3314,5 +3314,22 @@
         "date": "2027-01-01T01:11:12.228Z"
       }
     ]
+  },
+  {
+    "id": "01a2cecda315",
+    "title": "Wealth inequality: Opportunity for some but not for others",
+    "url": "https://cepr.org/voxeu/columns/wealth-inequality-opportunity-some-not-others",
+    "blurb": "Haliassos, Jansson and Karabulut use Sweden's refugee-placement policy of 1987–91 to study how initial exposure to unequal municipalities affects subsequent wealth accumulation. Following about 5,100 households, they estimate that an 8.4 percentage-point increase in the local top-decile wealth share raises later national cohort wealth rank by 7.2 percentiles for refugees with some college education, with no significant baseline effect for the less educated. The effect concentrates in municipalities with substantial turnover among the wealthy.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T01:11:52.853Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful qualification to arguments that inequality creates incentives: the authors find greater participation in business ownership, equities and housing without corresponding gains in labour income. They use placement variation and stock-market-driven changes in top wealth shares, but do not observe beliefs or peer interactions directly. The study distinguishes visible mobility from entrenched wealth, rather than establishing that greater inequality generally improves opportunity.",
+        "date": "2027-01-01T01:11:52.853Z"
+      }
+    ]
   }
 ]
