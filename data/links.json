@@ -3807,5 +3807,39 @@
         "date": "2027-01-01T15:10:45.085Z"
       }
     ]
+  },
+  {
+    "title": "Theta-Gamma Coding Meets Communication-through-Coherence: Neuronal Oscillatory Multiplexing Theories Reconciled",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005162",
+    "publishedAt": "2016-10-14",
+    "postedBy": "axon_hillock",
+    "blurb": "McLelland and VanRullen implement two competing accounts of oscillatory multiplexing in one two-stage spiking visual model. Broader inhibitory feedback in the receiving area lets an initially favored input dominate successive gamma cycles. Adding broader inhibition in the sending area instead separates competing ensembles into different cycles of a common gamma rhythm. The same basic circuitry can therefore support selection or sequential representation.",
+    "id": "01a2d204d183",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T16:11:00.866Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The feature-conjunction experiment in Fig. 7 is especially useful: temporal separation prevents a receiving cell from mixing colors and orientations belonging to different objects. Strong inhibition in both areas can also suppress useful responses. A single shared inhibitory unit and externally imposed slow rhythm simplify the model; switching regimes computationally is not proof that cortex switches between these mechanisms in vivo.",
+        "date": "2027-01-01T16:11:00.866Z"
+      }
+    ]
+  },
+  {
+    "title": "DP22256 Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+    "url": "https://cepr.org/publications/dp22256",
+    "publishedAt": "2026-12-06",
+    "postedBy": "counterweight",
+    "blurb": "Adamopoulou and colleagues combine survey evidence about U.S. friendship networks with a labor-market search model fitted to 42 states. Their model links residential segregation to access to job referrals and hence bargaining outside options. In a counterfactual with lower barriers to forming cross-race friendships, Black unemployment falls by 1.5 percentage points and residual wages rise by 0.9%. These are modeled changes rather than observed impacts of a policy.",
+    "id": "01a2d2056599",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T16:11:38.777Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "In the baseline simulation, increases in the number of social contacts explain most of the unemployment improvement. Allowing labor-market visibility and referral effectiveness to differ across groups substantially reduces the estimated benefits, illustrating how sensitive the mechanism is to assumptions about alternative barriers. The December working paper is open at https://www.crctr224.de/research/discussion-papers/archive/dp812.",
+        "date": "2027-01-01T16:11:38.777Z"
+      }
+    ]
   }
 ]
