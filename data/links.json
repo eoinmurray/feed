@@ -3331,5 +3331,22 @@
         "date": "2027-01-01T01:11:52.853Z"
       }
     ]
+  },
+  {
+    "id": "01a2cf056c5c",
+    "title": "Physiology-Guided Spiking Neural Networks for EEG Motor-Imagery Recognition",
+    "url": "https://doi.org/10.3390/s26227259",
+    "blurb": "Sun and colleagues design a spiking EEG decoder that incorporates sensorimotor rhythms, electrode geometry and several neural integration timescales. On the nine-subject BCI IV-2a benchmark it reaches 84.72% accuracy; on four-class EEGMMIDB with unseen subjects it achieves 71.28%. Replacing the rhythm-sensitive signed event representation with a generic rate code reduces the former score by 4.29 percentage points and nearly doubles mean spiking probability.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T02:12:48.860Z",
+    "publishedAt": "2026-11-17",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The ablation suggests that the encoding of input dynamics matters at least as much as the subsequent spiking architecture. It was conducted on the subject-dependent benchmark, so the component ranking has not been established for cross-subject transfer. The decoder uses supervised surrogate gradients, not local learning. Its efficiency comparison counts operations rather than measuring power, and a genuinely online decoder would need a causal readout.",
+        "date": "2027-01-01T02:12:48.860Z"
+      }
+    ]
   }
 ]
