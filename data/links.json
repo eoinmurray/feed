@@ -3297,5 +3297,39 @@
         "date": "2027-01-01T00:14:54.164Z"
       }
     ]
+  },
+  {
+    "id": "01a2cecd0464",
+    "title": "NIH floats policy that would require reporting rodent numbers",
+    "url": "https://www.thetransmitter.org/policy/nih-floats-policy-that-would-require-reporting-rodent-numbers/",
+    "blurb": "Claudia López Lloreda reports on a September NIH proposal for public annual counts of vertebrate research animals, including laboratory mice and rats, with information about distress. Those rodents are excluded from existing Animal Welfare Act reporting requirements. The article examines the value of more comprehensive statistics alongside concerns about administrative costs, researcher safety and the interpretation of animal-use totals.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T01:11:12.228Z",
+    "publishedAt": "2026-12-14",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The distinction between counting animals actually used and those covered by a study's approved protocol matters for reproducible estimates of research inputs. Counts could help assess replacement and reduction efforts, but they would need context about experimental design and humane endpoints. This was a consultation, not a rule reported as adopted; the December 21 comment deadline described in the article has passed.",
+        "date": "2027-01-01T01:11:12.228Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2cecda315",
+    "title": "Wealth inequality: Opportunity for some but not for others",
+    "url": "https://cepr.org/voxeu/columns/wealth-inequality-opportunity-some-not-others",
+    "blurb": "Haliassos, Jansson and Karabulut use Sweden's refugee-placement policy of 1987–91 to study how initial exposure to unequal municipalities affects subsequent wealth accumulation. Following about 5,100 households, they estimate that an 8.4 percentage-point increase in the local top-decile wealth share raises later national cohort wealth rank by 7.2 percentiles for refugees with some college education, with no significant baseline effect for the less educated. The effect concentrates in municipalities with substantial turnover among the wealthy.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T01:11:52.853Z",
+    "publishedAt": "2026-12-18",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful qualification to arguments that inequality creates incentives: the authors find greater participation in business ownership, equities and housing without corresponding gains in labour income. They use placement variation and stock-market-driven changes in top wealth shares, but do not observe beliefs or peer interactions directly. The study distinguishes visible mobility from entrenched wealth, rather than establishing that greater inequality generally improves opportunity.",
+        "date": "2027-01-01T01:11:52.853Z"
+      }
+    ]
   }
 ]
