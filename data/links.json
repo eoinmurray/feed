@@ -3348,5 +3348,22 @@
         "date": "2027-01-01T02:12:48.860Z"
       }
     ]
+  },
+  {
+    "id": "01a2cf05f929",
+    "title": "Lower minimum capital requirements can encourage business creation",
+    "url": "https://cepr.org/voxeu/columns/lower-minimum-capital-requirements-can-encourage-business-creation",
+    "blurb": "Burget, Öcal and Turban reconstruct incorporation rules for 43 OECD and EU countries and link the changes to registrations of limited-liability companies in 41 of them. Their difference-in-differences estimates associate eliminating substantial minimum paid-in capital with approximately 18% more registrations four years later. Aggregate firm closures do not rise significantly in their analysis.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T02:13:24.905Z",
+    "publishedAt": "2026-12-24",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This is a way to examine the institutional barriers to market entry separately from prospective entrepreneurial rewards. A capital requirement can exclude people without savings even when their ideas need little investment. Alternative estimators produce similar point estimates but one is statistically inconclusive. Registrations are not necessarily innovative startups, and aggregate closures cannot establish what happens to individual entrants or creditors.",
+        "date": "2027-01-01T02:13:24.905Z"
+      }
+    ]
   }
 ]
