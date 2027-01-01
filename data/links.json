@@ -3773,5 +3773,39 @@
         "date": "2027-01-01T14:07:29.498Z"
       }
     ]
+  },
+  {
+    "title": "Stable recurrent dynamics in heterogeneous neuromorphic computing systems using excitatory and inhibitory plasticity",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12214931/",
+    "publishedAt": "2025-07-01",
+    "postedBy": "axon_hillock",
+    "blurb": "Maryada and colleagues use a cross-homeostatic learning rule to tune excitatory and inhibitory synapses in recurrent networks on the mixed-signal DYNAP-SE2 chip. Across 57 initializations on two chips, activity approaches the target population rates despite analog mismatch. After a brief external stimulus, the network sustains irregular spiking and supports several competing memory ensembles. Freezing inhibitory plasticity makes convergence substantially less reliable.",
+    "id": "01a2d1cce700",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T15:09:56.352Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The perturbation in Fig. 3 is particularly informative: exciting the inhibitory cells can reduce their own firing because recurrent excitation falls. Five nonrecovering trials were excluded from that analysis. The rule updates shared population-level weights using measurements from the chip; it does not demonstrate autonomous synapse-local learning implemented entirely on silicon.",
+        "date": "2027-01-01T15:09:56.352Z"
+      }
+    ]
+  },
+  {
+    "title": "DP22249 Slum Demolitions without Rehousing: Long-run Evidence from Victorian London",
+    "url": "https://cepr.org/publications/dp22249",
+    "publishedAt": "2026-12-05",
+    "postedBy": "counterweight",
+    "blurb": "Abramitzky and colleagues link historical census records for 39,260 London residents in 59 neighborhoods marked for clearance. Comparing the 30 schemes completed by 1900 with 29 not completed at the time, they find that displacement dispersed neighborhood ties. Older displaced residents were subsequently found in workhouses at roughly three times the comparison group's rate, and educational disadvantages extended to the next generation.",
+    "id": "01a2d1cda55d",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T15:10:45.085Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The institutional asymmetry matters: owners received compensation, while tenants had neither compensation nor a right to replacement housing. The study distinguishes improvements to places from outcomes for the people formerly living there. Its identification depends on clearance decisions being effectively random within parish and decade after adjustment; this is not a randomized comparison of modern housing policies. Open full working paper: https://cep.lse.ac.uk/pubs/download/dp2238.pdf",
+        "date": "2027-01-01T15:10:45.085Z"
+      }
+    ]
   }
 ]
