@@ -3535,5 +3535,39 @@
         "date": "2027-01-01T07:13:19.537Z"
       }
     ]
+  },
+  {
+    "id": "01a2d04ec637",
+    "title": "Implementation of Supervised Spatio-Temporal Pattern Learning in Memristive Spiking Neural Circuits",
+    "url": "https://doi.org/10.3390/electronics15235549",
+    "blurb": "Afrin and colleagues simulate memristive synapses coupled to leaky integrate-and-fire circuits, testing whether a simple teaching pulse can train a neuron to detect a repeated spike pattern at a specified time. On synthetic patterns embedded in similarly paced background spikes, supervised learning reaches its stopping criterion after roughly 90–102 presentations, versus 356 presentations in the unsupervised comparison. The simulated circuits detect clean patterns reliably but still produce false alarms in noisy streams.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T08:12:33.207Z",
+    "publishedAt": "2026-11-27",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The digit tests are temporal conversions of particular MNIST images, not a demonstration of generalizing to arbitrary handwriting. Figure 14 separately tests jitter, deletion and extra spikes in those patterns after freezing the conductances. The distinction between recognition of a learned temporal template and class-level generalization is important when comparing neuromorphic learning rules. This is circuit simulation, not measured fabricated-chip energy or accuracy.",
+        "date": "2027-01-01T08:12:33.207Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d04f69b6",
+    "title": "Democratic Deepening or Elite Persistence? How Local Elites Adapt to Electoral Reform in Rural India",
+    "url": "https://doi.org/10.1017/S0003055425101068",
+    "blurb": "Alyssa R. Heinze studies a temporary switch from council-selected to directly elected village presidents in Maharashtra, drawing on staggered election cycles, fieldwork and surveys of 604 councils. Directly elected presidents exercised more authority in practice, but the study found little evidence that local elite dominance had diminished. The evidence suggests a shift from outside interference to greater representation of established elites in the executive office.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T08:13:15.062Z",
+    "publishedAt": "2025-10-30",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This gives empirical substance to Bagg's distinction between democratic procedures and dispersed power. A stronger official executive need not mean ordinary citizens possess greater power. The supplementary randomized vignette experiment measures expected authority, not actual governance, and tests only one part of the hypothesized causal pathway. Results from this institutional setting do not settle the merits of direct elections elsewhere.",
+        "date": "2027-01-01T08:13:15.062Z"
+      }
+    ]
   }
 ]
