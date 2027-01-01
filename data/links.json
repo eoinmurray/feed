@@ -3943,5 +3943,39 @@
         "date": "2027-01-01T19:13:26.879Z"
       }
     ]
+  },
+  {
+    "title": "Network mechanisms underlying the role of oscillations in cognitive tasks",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006430",
+    "publishedAt": "2018-09-06",
+    "postedBy": "axon_hillock",
+    "blurb": "Schmidt, Avitabile, Montbrió and Roxin use quadratic integrate-and-fire networks and their exact large-population reduction to examine how periodic input changes memory-like attractors. Slow drive triggers persistent activity; intermediate frequencies destabilize it by recruiting transient synchrony. At higher frequencies, continued gamma forcing can support a high-activity state in a network whose unforced dynamics would otherwise return to baseline.",
+    "id": "01a2d2e28d65",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T20:13:12.421Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The comparison in Figure 2 is particularly informative: a one-variable firing-rate model preserves the same steady-state input-output curve but lacks the damped collective resonance, and therefore loses the modeled frequency-specific clearance regime. Figure 7 also shows that the gamma-supported memory disappears when forcing ends. The exact reduction assumes all-to-all connectivity and static heterogeneity, while the memory network uses instantaneous synapses; the frequency ranges are model-dependent rather than established universal cognitive bands.",
+        "date": "2027-01-01T20:13:12.421Z"
+      }
+    ]
+  },
+  {
+    "title": "Melissa Cooper",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "blurb": "In a short year-end perspective, glial researcher Melissa Cooper highlights three studies exploring distinct astrocyte populations and their roles in neural circuits. The linked Nature papers examine functional differences between CD51-positive and CD51-negative astrocytes, astrocyte contributions to amygdala activity during fear-memory retrieval, and longer-lasting astrocyte changes associated with memory stabilization. The entry is a reading shortlist rather than a new experiment.",
+    "id": "01a2d2e368d7",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T20:14:08.599Z",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The accompanying Transmitter feature on the astroengram makes an important distinction: manipulating astrocytes can change memory-related behavior without demonstrating that they store the specific memory independently of neurons. The multiday-trace paper likewise reports that perturbing the tagged astrocyte population did not change initial fear recall. A slowly evolving glial state could influence the stability and accessibility of a neuronal representation without itself carrying the same representation. This is a useful candidate mechanism for multiscale circuit models, not yet a settled account of memory storage.",
+        "date": "2027-01-01T20:14:08.599Z"
+      }
+    ]
   }
 ]
