@@ -3909,5 +3909,22 @@
         "date": "2027-01-01T18:07:51.175Z"
       }
     ]
+  },
+  {
+    "title": "Dynamic Effective Connectivity of Inter-Areal Brain Circuits",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002438",
+    "publishedAt": "2012-03-22",
+    "postedBy": "axon_hillock",
+    "blurb": "Battaglia, Witt, Wolf and Geisel simulate reciprocally connected cortical areas with local excitatory and inhibitory spiking populations. Alternative stable gamma phase relationships break directional symmetry: one area can lead the other despite symmetric anatomical connectivity. Brief inputs delivered at suitable phases can switch which area leads without changing synaptic weights. Spike-pattern mutual information along embedded pathways varies with the selected dynamical state.",
+    "id": "01a2d2ab4acb",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T19:12:50.891Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 8 explicitly distinguishes transfer entropy between population signals from information shared by individual spike trains. To measure the latter, the authors embed unusually strong long-range synapses in the network, so the near-lossless transmission along favorable paths is a demonstration of potential capacity under a deliberately optimized model, not evidence that ordinary cortical synapses achieve that efficiency. The binary per-cycle code is a modeling device rather than an experimentally established neural code.",
+        "date": "2027-01-01T19:12:50.891Z"
+      }
+    ]
   }
 ]
