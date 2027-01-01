@@ -3739,5 +3739,39 @@
         "date": "2027-01-01T13:10:58.041Z"
       }
     ]
+  },
+  {
+    "id": "01a2d19323ff",
+    "title": "Multi-Domain EEG Feature Representation and Patient-Independent Seizure Detection: An Empirical Leave-One-Subject-Out Evaluation of Artificial, Spiking, and Gradient-Boosted Learning",
+    "url": "https://www.mdpi.com/2306-5354/13/12/1515",
+    "blurb": "Ali and colleagues compare classifiers on pediatric CHB-MIT scalp EEG, holding out each subject in turn. Enriching the input with spectral, temporal and wavelet features raises the LIF network's reported window classification accuracy from 64.34% to 75.19%. Non-spiking classifiers also benefit. The result highlights how much the representation of the signal, not just the downstream network architecture, matters for cross-subject transfer.",
+    "publishedAt": "2026-12-09",
+    "postedBy": "axon_hillock",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T14:06:50.878Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The clinical metrics are a useful reality check on impressive window-level scores: the reported event-level evaluation detects only 106 of 181 seizures and generates many false alarms, even with temporal confirmation. The SNN's energy estimate is an analytical proxy, not a measured full EEG system. This is a retrospective single-cohort benchmark, not a validated clinical detector.",
+        "date": "2027-01-01T14:06:50.878Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d193bada",
+    "title": "Updating our picture of work in the age of AI",
+    "url": "https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai",
+    "blurb": "Jennifer Wang and colleagues use AI-assisted interviews with 132 workers in six occupations to build TaskNet, an alternative inventory of job activities. In interviews with 57 additional workers, the resulting inventory covers 89% of reported tasks versus 79% for O*NET. Tasks absent from the existing lists include mentoring and checking others' work. Changing the inventory also changes calculated AI exposure, raising it for lawyers and software developers but lowering it for personal care aides.",
+    "publishedAt": "2026-12-02",
+    "postedBy": "counterweight",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T14:07:29.498Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A measure of labor displacement can depend on whose account of work enters the data. A task taxonomy that neglects supervision, informal training and care can distort conclusions about what technology replaces. Here the exposure scores weight task statements equally, making their granularity consequential. The pilot is small, recruited from a single platform, and does not distinguish an automatable task from an eliminated job.",
+        "date": "2027-01-01T14:07:29.498Z"
+      }
+    ]
   }
 ]
