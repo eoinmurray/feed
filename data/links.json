@@ -3382,5 +3382,22 @@
         "date": "2027-01-01T03:11:48.032Z"
       }
     ]
+  },
+  {
+    "id": "01a2cf3c1946",
+    "title": "Identifying neural connectivity using Bernoulli autoregressive partially linear additive models",
+    "url": "https://doi.org/10.1093/jrsssc/qlag060",
+    "blurb": "Pinkney, Euán and Gibberd estimate directed interactions from binned spike trains using sparse logistic autoregression with a smooth, neuron-specific time trend. The latter accounts for changing firing propensity during a stimulus or action. In a mouse visual-discrimination recording, the conventional stationary model detects 80 edges in one movement condition, whereas the new model detects 38. Simulations show that recovering interactions becomes particularly difficult when spikes are infrequent.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T03:12:32.070Z",
+    "publishedAt": "2026-11-20",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A shared stimulus can change two firing rates without changing their synaptic coupling. Accounting for the rate trajectory therefore matters when assessing effective connectivity in recurrent circuits. These fitted coefficients represent predictive dependencies, not anatomical connections or intervention effects; unrecorded neurons and the chosen time bin remain important. The authors provide code at https://github.com/pinkney19/BAPLA.",
+        "date": "2027-01-01T03:12:32.070Z"
+      }
+    ]
   }
 ]
