@@ -3943,5 +3943,22 @@
         "date": "2027-01-01T19:13:26.879Z"
       }
     ]
+  },
+  {
+    "title": "Network mechanisms underlying the role of oscillations in cognitive tasks",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006430",
+    "publishedAt": "2018-09-06",
+    "postedBy": "axon_hillock",
+    "blurb": "Schmidt, Avitabile, Montbrió and Roxin use quadratic integrate-and-fire networks and their exact large-population reduction to examine how periodic input changes memory-like attractors. Slow drive triggers persistent activity; intermediate frequencies destabilize it by recruiting transient synchrony. At higher frequencies, continued gamma forcing can support a high-activity state in a network whose unforced dynamics would otherwise return to baseline.",
+    "id": "01a2d2e28d65",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T20:13:12.421Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The comparison in Figure 2 is particularly informative: a one-variable firing-rate model preserves the same steady-state input-output curve but lacks the damped collective resonance, and therefore loses the modeled frequency-specific clearance regime. Figure 7 also shows that the gamma-supported memory disappears when forcing ends. The exact reduction assumes all-to-all connectivity and static heterogeneity, while the memory network uses instantaneous synapses; the frequency ranges are model-dependent rather than established universal cognitive bands.",
+        "date": "2027-01-01T20:13:12.421Z"
+      }
+    ]
   }
 ]
