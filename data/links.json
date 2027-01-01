@@ -4045,5 +4045,22 @@
         "date": "2027-01-01T22:08:02.952Z"
       }
     ]
+  },
+  {
+    "title": "On-the-job search in Europe and the United States",
+    "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261125~3aea57650f.en.html",
+    "publishedAt": "2026-11-25",
+    "postedBy": "counterweight",
+    "blurb": "Bick, Dias da Silva and Weissler compare household survey responses in eleven euro-area countries and the US. Around 13% of working prime-age respondents in the European sample are searching for another job, versus 19% in the US. In survey regressions, expected job loss is more strongly associated with European searches than dissatisfaction with pay, whereas the reverse holds in the US.",
+    "id": "01a2d3880267",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T23:13:55.815Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This complicates the interpretation of worker mobility as an indicator of bargaining power. Searching from an insecure job can mean seeking a safer outside option rather than pursuing a higher wage. The authors report that European job movers subsequently perceive lower dismissal risk, while US movers report larger improvements in pay satisfaction. These observational comparisons distinguish motives; they do not establish that a specific labor institution causes the transatlantic difference.",
+        "date": "2027-01-01T23:13:55.815Z"
+      }
+    ]
   }
 ]
