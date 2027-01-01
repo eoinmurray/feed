@@ -3603,5 +3603,39 @@
         "date": "2027-01-01T09:11:43.989Z"
       }
     ]
+  },
+  {
+    "id": "01a2d0bc4849",
+    "title": "Federated Spiking GANs with Rényi Differential Privacy for privacy-preserving synthetic EEG generation in brain–computer interfaces",
+    "url": "https://doi.org/10.3389/fnhum.2026.1909432",
+    "blurb": "Shouvik Paul and Garima Bajwa investigate synthetic EEG generation with a spiking generator, conventional discriminator and distributed training. They use three sensorimotor channels from nine participants in BCI Competition IV-2a, training on the first recording session and evaluating on the second. Comparisons with other private generative models and ablations suggest that the spiking generator helps preserve useful temporal structure and classification performance under privacy constraints, although nonprivate variants can achieve higher accuracy.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T10:12:09.929Z",
+    "publishedAt": "2026-10-14",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The paper distinguishes noise in the spiking generator, intended to help model time-dependent variability, from the formal privacy mechanism applied to gradients. Rényi accounting of per-example updates does not automatically provide the same guarantee for withholding an entire participant's collection of trials. Synthetic EEG fidelity on this small public motor-imagery benchmark also does not establish clinical validity or universal anonymity.",
+        "date": "2027-01-01T10:12:09.929Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d0bcdbd2",
+    "title": "Intra-Party Democracy: A Functionalist Account",
+    "url": "https://doi.org/10.1111/jopp.12270",
+    "blurb": "Udit Bhatia and Samuel Bagg examine a dilemma in democratic theory: stronger internal participation may constrain party leaders, while strong parties can make electoral competition more effective. Their functionalist account asks what internal participation does for the political system as a whole. It identifies a problem that competition between parties may fail to resolve, namely the exclusion of issues from the political agenda when concentrated interests influence all electorally viable parties. The authors distinguish this concern from a demand that every party decision reflect members’ preferences.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T10:12:47.698Z",
+    "publishedAt": "2021-10-27",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The distinction between competition among parties and competition over which questions reach the agenda is analytically useful. The authors argue that institutional flexibility changes the significance of internal constraints, and contrast individual participation with the organizational capacity of groups. This is a normative argument, not an estimated effect of changing party rules. Author's pre-publication manuscript: https://philpapers.org/archive/BAGIDA.pdf",
+        "date": "2027-01-01T10:12:47.698Z"
+      }
+    ]
   }
 ]
