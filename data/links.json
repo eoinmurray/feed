@@ -3569,5 +3569,22 @@
         "date": "2027-01-01T08:13:15.062Z"
       }
     ]
+  },
+  {
+    "id": "01a2d0846439",
+    "title": "Ashley Juavinett",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/ashley-juavinett/",
+    "blurb": "In this short year-end perspective, UC San Diego neurobiology educator Ashley Juavinett highlights a July 2026 Allen Institute workshop that helped undergraduate instructors introduce programming through openly available neuroscience datasets. The workshop combined Python fundamentals, data analysis lessons, teaching practice and discussion of guardrails for generative AI. It is an educational initiative, not an evaluation of student learning outcomes.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T09:11:07.065Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The Allen Institute's related public materials are useful even outside the workshop: https://github.com/AllenInstitute/EducationAndEngagement includes beginner notebooks and Saskia de Vries's three visual-coding notebooks using Allen Brain Observatory calcium imaging. These provide a concrete path from simulations to inspecting real neuronal population responses; the linked resources include materials from earlier workshops rather than a verified complete 2026 course archive.",
+        "date": "2027-01-01T09:11:07.065Z"
+      }
+    ]
   }
 ]
