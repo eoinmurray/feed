@@ -3926,5 +3926,22 @@
         "date": "2027-01-01T19:12:50.891Z"
       }
     ]
+  },
+  {
+    "title": "Why surveys can hide rising inequality (and how to correct for it)",
+    "url": "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12722",
+    "publishedAt": "2026-11-26",
+    "postedBy": "counterweight",
+    "blurb": "Charlie Harrison and Alberto Prati's working paper asks whether changing interpretations of survey response scales conceal shifts in subjective wellbeing. Using repeat interviews with over 150,000 respondents, they estimate how the scale changes by tracking within-person variation. The adjusted dispersion of reported life satisfaction in Germany rises about 17% between 1984 and 2019, reversing the decline suggested by unadjusted ratings. Comparable corrections do not reveal rising wellbeing inequality in Australia or Switzerland.",
+    "id": "01a2d2abd75f",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T19:13:26.879Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "An especially useful validity check uses income: the authors discretize observed household incomes into categories whose thresholds shift with the distribution, then test whether their correction recovers the known underlying dispersion. For wellbeing there is no equivalent ground truth. The method assumes stability of conditional short-run variation in the underlying quantity, along with a common, approximately linear response scale. Sensitivity checks help, but changing true volatility could be mistaken for changing use of the scale. This is a measurement study, not evidence that income inequality causes a particular wellbeing trend.",
+        "date": "2027-01-01T19:13:26.879Z"
+      }
+    ]
   }
 ]
