@@ -3586,5 +3586,22 @@
         "date": "2027-01-01T09:11:07.065Z"
       }
     ]
+  },
+  {
+    "id": "01a2d084f475",
+    "title": "New Capitalism II: Compositional vs income inequality",
+    "url": "https://branko2f7.substack.com/p/new-capitalism-ii-compositional-vs",
+    "blurb": "Branko Milanović discusses Marco Ranaldi’s measure of inequality in the mix of labor and capital income. Two households can earn radically different amounts yet receive the same proportions from wages and assets. Using Luxembourg Income Study microdata around 2020, Milanović describes an interesting contrast: Nordic countries and Latin American countries can both exhibit strongly unequal income composition while differing greatly in their overall Gini coefficients. In the Nordic examples, pensions account for much of the difference.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T09:11:43.989Z",
+    "publishedAt": "2025-07-26",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The pension example shows why lifecycle patterns and institutional ownership arrangements matter when interpreting a capital-versus-labor classification. If everyone's income mix were identical, a proportional rise in capital income alone would leave relative incomes unchanged, but that is an accounting thought experiment, not a prediction about automation or a causal estimate from the cross-country plot.",
+        "date": "2027-01-01T09:11:43.989Z"
+      }
+    ]
   }
 ]
