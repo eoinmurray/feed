@@ -3722,5 +3722,22 @@
         "date": "2027-01-01T13:10:19.388Z"
       }
     ]
+  },
+  {
+    "id": "01a2d15ffaf9",
+    "title": "DP22233 Oligopsony and Minimum Wage in Frictional Labor Markets",
+    "url": "https://cepr.org/publications/dp22233",
+    "blurb": "Cahuc, Signorelli, Bergeaud and Malgouyres estimate a model of firms recruiting and workers searching across 64,270 French occupational and regional labor markets, using matched administrative records from 2017–19. Their model separates employer concentration from the division of gains when a worker and firm match. Removing employer market power shifts income from profits toward wages, but changes modeled net output by no more than 1.5% for any occupational group. Low estimated worker bargaining shares explain why recruitment distortions persist.",
+    "publishedAt": "2026-11-30",
+    "postedBy": "counterweight",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T13:10:58.041Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The interesting distinction is between distribution and efficiency. Extra vacancies compete for the same job seekers; large employers partly account for that congestion, while weak worker bargaining can encourage excessive vacancy creation. The two effects can offset one another. These are structural counterfactuals under a particular search-and-bargaining model, not an observed intervention or an estimate that collective bargaining is ineffective. The authors' full open working paper is at https://cep.lse.ac.uk/pubs/download/dp2239.pdf.",
+        "date": "2027-01-01T13:10:58.041Z"
+      }
+    ]
   }
 ]
