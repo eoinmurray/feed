@@ -4028,5 +4028,22 @@
         "date": "2027-01-01T22:07:30.736Z"
       }
     ]
+  },
+  {
+    "title": "Amy Kuceyeski",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/amy-kuceyeski/",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "blurb": "Kuceyeski's year-end research pick highlights Alexander and colleagues' study of how menopause-related changes in circulating proteins relate to brain aging. She emphasizes the unusual strength of its independent-cohort validation. The linked Nature Medicine paper distinguishes hormone-associated molecular changes from those associated with chronological age and connects a composite protein score with later cognitive outcomes.",
+    "id": "01a2d34bb188",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T22:08:02.952Z",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The linked primary paper (doi:10.1038/s41591-026-04648-4) starts with 80 carefully staged midlife participants, validates the molecular patterns in 2,814 age-matched women and evaluates associations with cognitive aging in four independent cohorts totaling 11,925 older women. This is a useful design for testing whether a biological signature transfers across populations and measurement platforms. The discovery measurements are cross-sectional, and circulating proteins need not originate in the brain; the associations are neither a causal mechanism nor an established clinical screening test.",
+        "date": "2027-01-01T22:08:02.952Z"
+      }
+    ]
   }
 ]
