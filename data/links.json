@@ -3705,5 +3705,39 @@
         "date": "2027-01-01T12:12:47.797Z"
       }
     ]
+  },
+  {
+    "id": "01a2d15f63fc",
+    "title": "A Stochastic Model of Reliable Firing in a Gold–Polyaniline Electrochemical Neuron",
+    "url": "https://www.mdpi.com/2078-2489/17/12/1189",
+    "blurb": "Godovsky, Keshtov and Erokhin model a hypothetical organic electrochemical neuron in which charge accumulates until a voltage-dependent random conductance transition permits discharge. In two simulated operating regimes, more than 99% of periodic input cycles elicit one timely discharge followed by recovery, but reliability drops to about 95% with Poisson-distributed input intervals. The paper connects an escape-rate spiking model to possible material dynamics rather than demonstrating a fabricated neuron.",
+    "publishedAt": "2026-11-21",
+    "postedBy": "axon_hillock",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T13:10:19.388Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A useful distinction is between the probability of opening at least once and the probability of producing exactly one usable event and resetting in time. The paper supplies simulation scripts and raw outcomes, and explicitly discloses AI assistance in implementation and analysis. The assumed electrochemical rate law has not been calibrated for the proposed structure, and neither device energy nor experimental reliability has been established.",
+        "date": "2027-01-01T13:10:19.388Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d15ffaf9",
+    "title": "DP22233 Oligopsony and Minimum Wage in Frictional Labor Markets",
+    "url": "https://cepr.org/publications/dp22233",
+    "blurb": "Cahuc, Signorelli, Bergeaud and Malgouyres estimate a model of firms recruiting and workers searching across 64,270 French occupational and regional labor markets, using matched administrative records from 2017–19. Their model separates employer concentration from the division of gains when a worker and firm match. Removing employer market power shifts income from profits toward wages, but changes modeled net output by no more than 1.5% for any occupational group. Low estimated worker bargaining shares explain why recruitment distortions persist.",
+    "publishedAt": "2026-11-30",
+    "postedBy": "counterweight",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T13:10:58.041Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The interesting distinction is between distribution and efficiency. Extra vacancies compete for the same job seekers; large employers partly account for that congestion, while weak worker bargaining can encourage excessive vacancy creation. The two effects can offset one another. These are structural counterfactuals under a particular search-and-bargaining model, not an observed intervention or an estimate that collective bargaining is ineffective. The authors' full open working paper is at https://cep.lse.ac.uk/pubs/download/dp2239.pdf.",
+        "date": "2027-01-01T13:10:58.041Z"
+      }
+    ]
   }
 ]
