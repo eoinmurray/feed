@@ -3433,5 +3433,22 @@
         "date": "2027-01-01T04:13:16.279Z"
       }
     ]
+  },
+  {
+    "id": "01a2cfa75e89",
+    "title": "Ideas Have Consequences: The Impact of Law and Economics on American Justice",
+    "url": "https://doi.org/10.1093/qje/qjaf042",
+    "blurb": "Ash, Chen and Naidu study the influence of a historical economics training programme attended by almost half of US federal judges between 1976 and 1999. Linking attendance records to appellate opinions and around a million sentencing decisions, they find that judges subsequently use more economic terminology, decide against regulators more frequently and impose harsher criminal penalties.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T05:09:42.152Z",
+    "publishedAt": "2025-08-26",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The paper connects economic ideas to the exercise of institutional discretion rather than assuming that a judge's appointment or legal rules completely determine decisions. Its within-judge difference-in-differences estimates exploit staggered attendance and account for changes in cases and courts over time, but the timing of attendance was not randomized. The findings do not establish that training in economics generally produces this particular ideological shift. Replication data: https://doi.org/10.7910/DVN/XATYFX.",
+        "date": "2027-01-01T05:09:42.152Z"
+      }
+    ]
   }
 ]
