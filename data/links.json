@@ -3637,5 +3637,22 @@
         "date": "2027-01-01T10:12:47.698Z"
       }
     ]
+  },
+  {
+    "id": "01a2d0ef34c6",
+    "title": "Locked out: Drivers and consequences of housing affordability pressures in Europe",
+    "url": "https://cepr.org/voxeu/columns/locked-out-drivers-and-consequences-housing-affordability-pressures-europe",
+    "blurb": "Robert Beyer and colleagues summarize research on European housing affordability using household surveys, regional labor data and a structural macroeconomic model. Median rent consumed 53% of disposable income among low-income urban renters in 2022–24, compared with 46% in 2006–07. The authors find that accounting for housing expenses increases measured income inequality across the countries studied. Their model attributes more of the recent price rise to constrained construction capacity than in the earlier credit boom.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T11:07:47.269Z",
+    "publishedAt": "2026-11-21",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The labor-market dimension is especially interesting: expensive housing is associated with less migration into places where labor demand increases, but not systematically more migration out of declining regions. This connects housing tenure and asset ownership to workers' feasible outside options. It does not directly measure employer monopsony, and the structural decomposition depends on its identifying assumptions.",
+        "date": "2027-01-01T11:07:47.269Z"
+      }
+    ]
   }
 ]
