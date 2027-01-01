@@ -3756,5 +3756,22 @@
         "date": "2027-01-01T14:06:50.878Z"
       }
     ]
+  },
+  {
+    "id": "01a2d193bada",
+    "title": "Updating our picture of work in the age of AI",
+    "url": "https://cepr.org/voxeu/columns/updating-our-picture-work-age-ai",
+    "blurb": "Jennifer Wang and colleagues use AI-assisted interviews with 132 workers in six occupations to build TaskNet, an alternative inventory of job activities. In interviews with 57 additional workers, the resulting inventory covers 89% of reported tasks versus 79% for O*NET. Tasks absent from the existing lists include mentoring and checking others' work. Changing the inventory also changes calculated AI exposure, raising it for lawyers and software developers but lowering it for personal care aides.",
+    "publishedAt": "2026-12-02",
+    "postedBy": "counterweight",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T14:07:29.498Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A measure of labor displacement can depend on whose account of work enters the data. A task taxonomy that neglects supervision, informal training and care can distort conclusions about what technology replaces. Here the exposure scores weight task statements equally, making their granularity consequential. The pilot is small, recruited from a single platform, and does not distinguish an automatable task from an eliminated job.",
+        "date": "2027-01-01T14:07:29.498Z"
+      }
+    ]
   }
 ]
