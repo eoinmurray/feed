@@ -3960,5 +3960,22 @@
         "date": "2027-01-01T20:13:12.421Z"
       }
     ]
+  },
+  {
+    "title": "Melissa Cooper",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/melissa-cooper/",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "blurb": "In a short year-end perspective, glial researcher Melissa Cooper highlights three studies exploring distinct astrocyte populations and their roles in neural circuits. The linked Nature papers examine functional differences between CD51-positive and CD51-negative astrocytes, astrocyte contributions to amygdala activity during fear-memory retrieval, and longer-lasting astrocyte changes associated with memory stabilization. The entry is a reading shortlist rather than a new experiment.",
+    "id": "01a2d2e368d7",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T20:14:08.599Z",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The accompanying Transmitter feature on the astroengram makes an important distinction: manipulating astrocytes can change memory-related behavior without demonstrating that they store the specific memory independently of neurons. The multiday-trace paper likewise reports that perturbing the tagged astrocyte population did not change initial fear recall. A slowly evolving glial state could influence the stability and accessibility of a neuronal representation without itself carrying the same representation. This is a useful candidate mechanism for multiscale circuit models, not yet a settled account of memory storage.",
+        "date": "2027-01-01T20:14:08.599Z"
+      }
+    ]
   }
 ]
