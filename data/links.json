@@ -3450,5 +3450,22 @@
         "date": "2027-01-01T05:09:42.152Z"
       }
     ]
+  },
+  {
+    "id": "01a2cfa808db",
+    "title": "The best of ‘This paper changed my life’ in 2026",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-best-of-this-paper-changed-my-life-in-2026/",
+    "blurb": "The Transmitter collects five researchers' accounts of papers that shaped their subsequent work. The selection ranges from birdsong-related gene expression and cell fate reprogramming to Hopfield networks, sensory neurons involved in pleasant touch, and projection-specific dopamine plasticity. The individual essays are retrospective accounts of conceptual turning points, rather than reports of new experiments.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T05:10:25.755Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Two especially useful reading paths here are Maria Geffen's account of Hopfield's 1982 model, where asynchronous binary updates retrieve stored patterns from incomplete cues, and Talia Lerner's discussion of Lammel's 2011 projection-specific plasticity experiments. Together they illustrate when a deliberately simplified model is informative and when treating a neuronal population as homogeneous hides important mechanisms.",
+        "date": "2027-01-01T05:10:25.755Z"
+      }
+    ]
   }
 ]
