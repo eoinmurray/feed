@@ -3841,5 +3841,39 @@
         "date": "2027-01-01T16:11:38.777Z"
       }
     ]
+  },
+  {
+    "title": "Distinct sources of decision-related signals in visual cortex are represented in different local field potential bands",
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003873",
+    "publishedAt": "2026-06-22",
+    "postedBy": "axon_hillock",
+    "blurb": "Hou and colleagues reanalyze visual discrimination recordings from four macaques, comparing choice-related field-potential power before and after reversible local spike suppression in MT or V4. The relationship between choices and 70–150 Hz power largely disappears after inactivation; the 30–70 Hz relationship survives. Activity below 30 Hz also carries information about previous trial rewards. Choice-predictive power in different bands need not represent the same computation.",
+    "id": "01a2d23c3bd4",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T17:11:32.564Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The timing of choice probability alone did not reliably distinguish the bands. The inactivation is a stronger test of local spiking contributions, but does not selectively manipulate oscillatory phase or establish the anatomical source of surviving low-gamma activity. Feedback and shared inputs are both consistent with that result. Analysis data and code: https://doi.org/10.5281/zenodo.20583873.",
+        "date": "2027-01-01T17:11:32.564Z"
+      }
+    ]
+  },
+  {
+    "title": "The Transmitter’s top news of 2026",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-top-news-of-2026/",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "blurb": "The Transmitter collects its major reporting on neuroscience in 2026, including a dispute over the specificity of lesion-network maps, a multisensory learning paper withdrawn following unsuccessful replications, and disagreements over AI in scientific publishing and brain modeling. The collection also covers changes to research infrastructure and the recognition of optogenetics.",
+    "id": "01a2d23d3729",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T17:12:36.905Z",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The linked lesion-network mapping stories raise a useful validation question: how much does a disease-specific map differ from one expected simply from the underlying reference connectome? The roundup describes both the methodological challenge and the subsequent debate, rather than a settled verdict on the method. It is a reading guide to the year's reporting, not itself a new study.",
+        "date": "2027-01-01T17:12:36.905Z"
+      }
+    ]
   }
 ]
