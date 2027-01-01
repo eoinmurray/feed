@@ -3875,5 +3875,22 @@
         "date": "2027-01-01T17:12:36.905Z"
       }
     ]
+  },
+  {
+    "title": "Interplay of Intrinsic and Synaptic Conductances in the Generation of High-Frequency Oscillations in Interneuronal Networks with Irregular Spiking",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003574",
+    "publishedAt": "2014-05-01",
+    "postedBy": "axon_hillock",
+    "blurb": "Baroni, Burkitt and Grayden compare inhibitory spiking networks built from passive integrate-and-fire cells or generalized integrate-and-fire cells with damped subthreshold resonance. Under noisy conductance input, resonance strengthens collective rhythms when inhibition hyperpolarizes, because release from inhibition produces a coordinated rebound. With shunting inhibition instead, the resonant cells can synchronize less strongly than passive cells.",
+    "id": "01a2d26f0a49",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T18:07:02.216Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The authors vary background drive and spike threshold to separate changes in firing rate from the effect of intrinsic membrane dynamics on inhibitory postsynaptic responses. This makes the paper a valuable reminder that an intrinsic resonant frequency alone is insufficient to predict network gamma. The idealized all-inhibitory circuits address ING-like rhythm generation, not evidence for a particular excitatory-inhibitory routing mechanism.",
+        "date": "2027-01-01T18:07:02.216Z"
+      }
+    ]
   }
 ]
