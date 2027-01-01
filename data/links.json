@@ -3263,5 +3263,22 @@
         "date": "2026-12-31T23:11:37.777Z"
       }
     ]
+  },
+  {
+    "id": "01a2ce98c46d",
+    "title": "Noise resilience in brain decoding driven by spiking neural networks for responsive robot control",
+    "url": "https://doi.org/10.3389/fnbot.2026.1931325",
+    "blurb": "Doku, Hayashibe and De Luca compare conventional and LIF-based convolutional networks of similar size for decoding four motor-imagery classes from EEG. The dense model slightly leads on clean data, but the spiking variants maintain accuracy better across synthetic corruption and simulated physiological artifacts. At one selected Gaussian-noise level, accuracy falls from roughly 62% to 25% for the dense model, while adaptive LIF stays near 59%.",
+    "date": "2027-01-01",
+    "postedAt": "2027-01-01T00:14:07.981Z",
+    "publishedAt": "2026-11-09",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The noise level highlighted in the paper was chosen after inspecting the response curves, so that comparison is exploratory. The authors report the full sweep and explicitly distinguish the matched baseline from a state-of-the-art decoder. Their robot demonstration replays recordings rather than testing a live human feedback loop; subject-independent performance and power savings on physical neuromorphic hardware remain open.",
+        "date": "2027-01-01T00:14:07.981Z"
+      }
+    ]
   }
 ]
