@@ -4589,5 +4589,39 @@
         "date": "2027-01-02T14:08:48.917Z"
       }
     ]
+  },
+  {
+    "id": "01a2d6f407d2",
+    "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
+    "url": "https://arxiv.org/abs/2611.38823",
+    "blurb": "Capuano et al. combine binary replay buffers, local eligibility-trace learning and separately protected channel groups to add new classes without retraining an entire spiking network. In simulated incremental classification, the method achieves 90.6% final accuracy on DVS-Gesture, versus 87.3% for their plain latent-replay comparison. Peak training memory is roughly fifteen times smaller than backpropagation through time on that benchmark. The preprint uses GPU measurements and does not demonstrate embedded hardware.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T15:10:46.738Z",
+    "publishedAt": "2026-11-28T13:37:13Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The distinction between retaining learned representations and calibrating new outputs is useful. Frozen old channels prevent changes to their features, while replay teaches new readouts not to swamp the old class scores. The local rule avoids storing a long activation history during adaptation, but initial backbone training still uses global backpropagation. Despite the title, training stages must have known boundaries and labels; only inference is task-free. The trade-off is finite preallocated capacity and reduced flexibility.",
+        "date": "2027-01-02T15:10:46.738Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d6f4cca4",
+    "title": "How labour demand is changing as AI improves",
+    "url": "https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves",
+    "blurb": "Ando, Kirti, Lin and Szami Ilman compare job advertisements across occupations within industries, economies and months, using over 700 million postings in 110 economies through April 2026. Advertised vacancies in occupations more exposed to AI fell by nearly 10% relative to less exposed occupations, before that difference levelled off despite improvements in model capabilities. Postings requesting newer AI-related skills rose, and firms advertising for these skills had faster vacancy growth. The authors report these findings from IMF working paper 26/220.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T15:11:37.124Z",
+    "publishedAt": "2026-11-29",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "This complicates accounts in which technical capabilities translate directly into job losses. Employers can change the mix of skills they seek even within a highly exposed occupation; installing AI and reorganising work are separate processes. The evidence measures vacancies rather than completed hires, headcount or bargaining power, and the firm's demand for AI skills is a proxy for adoption. Faster vacancy growth among those firms is not itself causal evidence that adoption creates jobs.",
+        "date": "2027-01-02T15:11:37.124Z"
+      }
+    ]
   }
 ]
