@@ -4198,5 +4198,22 @@
         "date": "2027-01-02T03:10:42.924Z"
       }
     ]
+  },
+  {
+    "id": "01a2d46171d4",
+    "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877114/",
+    "blurb": "De Grazia and colleagues calibrate extended generalized LIF neurons and receptor-specific conductances against detailed cerebellar cell models, then fit network weights to reference population rates. The reduced network reproduces stimulus-evoked slice responses, including Purkinje-cell bursts followed by pauses. Virtual receptor perturbations implicate NMDA currents in the later granular-layer response and GABAergic inhibition in limiting its magnitude.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T03:11:25.652Z",
+    "publishedAt": "2026-12-09",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "An interesting validation target is the N2B/N2A ratio of the granular-layer field potential: in the model it increases with NMDA strength and decreases with GABA strength. The field-potential proxy sums nearby receptor currents rather than solving extracellular conduction. The model also collapses dendrites and uses fixed chemical delays, so agreement under slice stimulation does not establish accuracy during sustained in vivo activity. Code and data: https://github.com/dbbs-lab/cerebellar-models/tree/feature/AMPA_NMDA_GABA_eglif",
+        "date": "2027-01-02T03:11:25.652Z"
+      }
+    ]
   }
 ]
