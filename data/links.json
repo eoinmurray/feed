@@ -4147,5 +4147,22 @@
         "date": "2027-01-02T01:14:20.606Z"
       }
     ]
+  },
+  {
+    "id": "01a2d427479f",
+    "title": "Mobility for all: Representative intergenerational mobility estimates over the 20th century",
+    "url": "https://www.stone-econ.org/research/mobility-for-all-representative-intergenerational-mobility-estimates-over-the-20th-century",
+    "blurb": "Elisa Jácome, Ilyana Kuziemko and Suresh Naidu explain their reconstruction of historical US income mobility using fifteen surveys. Including women and Black Americans reveals lower mobility for early twentieth-century birth cohorts but a larger improvement through the 1940s cohorts than studies restricted to white men suggest. Narrowing racial income gaps accounts for about half of that improvement in their decomposition.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T02:07:53.759Z",
+    "publishedAt": "2024-10-15",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The underlying paper's April 2024 manuscript distinguishes relative mobility from absolute living-standard gains: childhood family incomes are predicted from occupation, region and race, not observed directly. A change in the aggregate intergenerational slope can reflect changes in income gaps between groups as well as within-group persistence. The decomposition is descriptive, not a causal estimate of any particular institution's contribution.",
+        "date": "2027-01-02T02:07:53.759Z"
+      }
+    ]
   }
 ]
