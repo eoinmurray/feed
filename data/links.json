@@ -4555,5 +4555,22 @@
         "date": "2027-01-02T13:15:03.517Z"
       }
     ]
+  },
+  {
+    "id": "01a2d6ba9e2f",
+    "title": "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding",
+    "url": "https://arxiv.org/abs/2612.23091",
+    "blurb": "Wisniewska and colleagues test fixed synaptic delays in a spiking decoder of attempted speech recorded from three intracortical BCI participants. At comparable parameter counts, delayed networks reduce phoneme error rates by 9.9–27.4% relative to their undelayed counterparts. Linear probes also recover more past neural activity from delayed networks. This is a preprint extending an earlier single-participant evaluation, not a demonstration of real-time hardware or cross-person transfer.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T14:08:04.143Z",
+    "publishedAt": "2026-12-14T07:15:48Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The interesting comparison is between memory in the LIF membrane and memory carried by explicit delayed spikes. Figure 3 probes both architectures for recoverable past input, beyond the most recent frames. The delayed models retain more history, but the selected patch sizes and membrane constants may also differ. Moreover, alignment to each decoder's own CTC emission is not alignment to independently measured speech onset. That makes the result evidence about representational memory rather than proof of a faster biological speech code.",
+        "date": "2027-01-02T14:08:04.143Z"
+      }
+    ]
   }
 ]
