@@ -4419,5 +4419,22 @@
         "date": "2027-01-02T09:14:00.727Z"
       }
     ]
+  },
+  {
+    "id": "01a2d5e0067d",
+    "title": "Spectrum 2026: Year in review",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/spectrum-2026-year-in-review/",
+    "blurb": "The Transmitter's autism research retrospective highlights new genetic data from Kenya and South Africa, challenges to reproducibility in structural MRI, and a private commitment of more than $450 million for research on profound autism. It also examines research-integrity concerns and changes in the institutions that support autism research. The NeuroDev results are preliminary, and a funding commitment is not itself a scientific result.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T10:09:18.461Z",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The linked MRI analysis by Cao and colleagues is particularly useful for thinking about generalization. A shared processing pipeline did not yield consistent regional anatomical differences across independent sites for most of the neuropsychiatric conditions studied. Larger simulated samples improved agreement for schizophrenia, but data for large samples were limited for several other conditions. A reproducible group difference and an individual diagnostic marker are separate standards.",
+        "date": "2027-01-02T10:09:18.461Z"
+      }
+    ]
   }
 ]
