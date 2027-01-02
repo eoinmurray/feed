@@ -4487,5 +4487,22 @@
         "date": "2027-01-02T11:08:14.755Z"
       }
     ]
+  },
+  {
+    "id": "01a2d64ea503",
+    "title": "What ‘Brain Flows’ gets right",
+    "url": "https://www.thetransmitter.org/reviews/what-brain-flows-gets-right/",
+    "blurb": "Daniel Graham reviews Michael W. Cole's book Brain Flows, welcoming its emphasis on how signals travel among neural populations rather than on local computations alone. He praises its treatment of flexible control networks but argues that it overlooks research tracking ordered spike patterns and theoretical models that simulate transmission across anatomical networks. The book makes a conceptual case for studying dynamic routing; the reviewer stresses that reliable measurement of that routing remains unresolved.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T12:10:08.003Z",
+    "publishedAt": "2026-11-10",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Graham's comparison with network-routing models is particularly interesting: traffic can concentrate in a region for reasons not apparent from its total incoming connection strength. The challenge is to distinguish a statistical association between regions from transmission of a particular signal. A model that matches patterns of functional connectivity still needs an independent test of signal propagation and of the mechanism selecting one pathway over another.",
+        "date": "2027-01-02T12:10:08.003Z"
+      }
+    ]
   }
 ]
