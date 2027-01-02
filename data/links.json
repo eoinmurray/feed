@@ -4266,5 +4266,22 @@
         "date": "2027-01-02T05:09:25.054Z"
       }
     ]
+  },
+  {
+    "id": "01a2d4ce2276",
+    "title": "Compensation of hyperexcitability with simulation-based inference",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722412/",
+    "blurb": "Müller-Komorowska and Fukai use neural posterior estimation to map many sets of parameters in a 32-parameter spiking microcircuit onto baseline and hyperexcitable activity. Conditioning on different modeled causes of excess firing reveals different candidate compensations: changing intrinsic spike initiation is particularly effective against depolarization, whereas inhibitory connectivity can compensate for interneuron loss. These are simulation-derived hypotheses, not established treatments.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T05:10:08.758Z",
+    "publishedAt": "2026-10-30",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A methodological lesson is that the initial amortized estimator trained on 2.62 million prior simulations failed calibration for some parameters, motivating sequential estimation. Posterior correlations alone do not prove causal compensation; the paper separately simulates parameter changes and discusses inference limitations in the accompanying reviews. Code and simulation data: https://github.com/danielmk/hyperexcitability_sbi and https://doi.org/10.5281/zenodo.20152410.",
+        "date": "2027-01-02T05:10:08.758Z"
+      }
+    ]
   }
 ]
