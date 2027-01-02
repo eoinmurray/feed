@@ -4623,5 +4623,39 @@
         "date": "2027-01-02T15:11:37.124Z"
       }
     ]
+  },
+  {
+    "id": "01a2d72ce0eb",
+    "title": "Gamma Oscillation by Synaptic Inhibition in a Hippocampal Interneuronal Network Model",
+    "url": "https://doi.org/10.1523/JNEUROSCI.16-20-06402.1996",
+    "blurb": "Wang and Buzsáki's foundational interneuron-network model shows how mutually inhibitory fast-spiking cells can synchronize without recurrent excitation. Using conductance-based neurons and GABA_A synapses, they identify a regime in which the repolarized membrane stays above the inhibitory reversal potential and the inhibition lasts a substantial portion of the oscillation period. Coherence also depends on heterogeneity and the number of inputs per cell, with synchrony concentrated in the gamma range. The model establishes a possible ING mechanism, not the necessity of ING in biological circuits.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T16:12:52.331Z",
+    "publishedAt": "1996-10-15",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 4 is an especially useful rate-versus-timing comparison: changing from inhibitory to fast excitatory coupling while adjusting the external input yields similar single-cell firing frequencies near 40 Hz, yet the relative spike phases become nearly uniform. Similar rhythmic rates therefore need not imply coherent population oscillations. This is a deliberately simplified model with identical cells in that comparison and no pyramidal-cell network; it is not evidence that coherence routes information.",
+        "date": "2027-01-02T16:12:52.331Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d72d77eb",
+    "title": "Long-run wealth inequality in South Korea, 1934–2024",
+    "url": "https://wid.world/news-article/long-run-wealth-inequality-in-south-korea/",
+    "blurb": "Hong, Mo and Yang reconstruct Korean wealth concentration using historical estate-tax tables and a simplified adjustment for mortality. Their estimates put the richest 0.1% of adults at 3–5% of private wealth during 1970–90 and around 10% from 1999 onward. This is a striking comparison with Western economies: greater concentration coincides with Korea's period of financial liberalization, while separate land-tax records suggest the increase was in other forms of wealth. The linked working paper stresses gaps in the estate records and changes in valuation.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T16:13:30.987Z",
+    "publishedAt": "2026-12-16",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The distinction between an actual rise in concentration and improved measurement of wealth is crucial. Estate records for 1991–98 are unusable, and changes in assessed property values straddle that gap. The paper calculates that pre-1991 real estate valuations would need to be roughly one-quarter of the later valuation basis to explain the entire observed jump; the authors do not rule that out. This is a valuable new comparative series, not a clean causal estimate of what liberalization did to Korean inequality.",
+        "date": "2027-01-02T16:13:30.987Z"
+      }
+    ]
   }
 ]
