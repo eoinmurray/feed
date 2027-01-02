@@ -4164,5 +4164,22 @@
         "date": "2027-01-02T02:07:53.759Z"
       }
     ]
+  },
+  {
+    "id": "01a2d427e625",
+    "title": "Recording warning: Common brain signal may be misunderstood",
+    "url": "https://www.thetransmitter.org/electrophysiology/recording-warning-common-brain-signal-may-be-misunderstood/",
+    "blurb": "Claudia López Lloreda reports a macaque brain-computer interface experiment in which animals learned to control broadband high-gamma power and nearby neuronal firing independently. High-gamma increases at the controlling electrode instead tracked coordinated firing across the array, supporting a contribution from postsynaptic currents. The spatial reach and additional cellular sources remain unresolved.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T02:08:34.341Z",
+    "publishedAt": "2026-06-30",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "The active dissociation is more informative than a correlation between firing rate and power: coordinated activity elsewhere preceded the high-gamma peak by roughly 10–12 ms. Broadband 70–300 Hz power should not be equated with rhythmic PING gamma or an electrode's local spike count. Modeling the recording itself matters when comparing simulated spiking networks with field potentials.",
+        "date": "2027-01-02T02:08:34.341Z"
+      }
+    ]
   }
 ]
