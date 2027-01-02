@@ -4521,5 +4521,39 @@
         "date": "2027-01-02T12:11:10.428Z"
       }
     ]
+  },
+  {
+    "id": "01a2d68947ea",
+    "title": "The rise of Christianity: Greek language and Roman Roads",
+    "url": "https://branko2f7.substack.com/p/the-rise-of-christianity-greek-language",
+    "blurb": "Branko Milanović reviews Tim Whitmarsh's Rome’s Age of Revolution through the lens of institutions and ideology. He emphasizes Whitmarsh's account of the role of common language, imperial transport infrastructure and a growing readership in the spread of early Christianity. Milanović then considers how movements outlast their founders and draws an analogy with neoliberalism. These are historical interpretations and comparative reflections, not an empirical demonstration that the same forces explain the two cases.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T13:14:10.794Z",
+    "publishedAt": "2026-11-29",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The account raises a useful distinction between the infrastructure that makes ideas mobile and the institutions that give them enduring authority. Milanović also questions one of the book's conjectures about ancient textual alterations rather than accepting its conclusions wholesale. His invocation of Weber's problem of converting charismatic authority into durable institutions opens a comparative question, but the analogy between an ancient religion and modern economic doctrine cannot establish a common causal mechanism.",
+        "date": "2027-01-02T13:14:10.794Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d68a15dd",
+    "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
+    "url": "https://arxiv.org/abs/2612.27665",
+    "blurb": "Qixuan Li and Lei Zhang propose a feedforward single-spike network in which a neuron fires as its membrane response decays through threshold after its valid inputs arrive. Transforming spike times into exponential coordinates makes the local response a weighted sum, simplifying differentiation. On MNIST, the standard temporal encoding gives 98.15% accuracy with similar activation rates to a matched ANN; inverse binary timing reduces mean active hidden units from 263.44 to 157.78 while accuracy falls from the ANN's 98.29% to 97.84%. The study is a preprint on small classification benchmarks.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T13:15:03.517Z",
+    "publishedAt": "2026-12-16T23:57:51Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The key tradeoff is that the firing decision waits for the complete valid input set, and hidden-layer normalization also uses the earliest valid output across neurons. That differs from an independently firing, continuously streaming LIF circuit. Table V counts operations in local mathematical expressions, not the cost of constructing input sets, synchronization and normalization, so the simpler derivatives do not yet demonstrate lower wall-clock training time or hardware energy.",
+        "date": "2027-01-02T13:15:03.517Z"
+      }
+    ]
   }
 ]
