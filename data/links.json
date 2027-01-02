@@ -4181,5 +4181,39 @@
         "date": "2027-01-02T02:08:34.341Z"
       }
     ]
+  },
+  {
+    "id": "01a2d460caec",
+    "title": "Do we need an anti-oligarchic constitution?",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3A20e75013-f4ab-4e84-8f8c-b09a0cb152c0/files/rqv33rx21n",
+    "blurb": "Samuel Bagg reviews Camila Vergara's Systemic Corruption, agreeing that formally lawful institutions can sustain oligarchic domination while questioning her proposed system of nested local assemblies. His objection is that changing how citizens' preferences are aggregated does not establish that they will develop shared interests or be less vulnerable to concentrated influence. This is a debate in democratic theory, not a comparative evaluation of implemented constitutions.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T03:10:42.924Z",
+    "publishedAt": "2021-03-04",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "A useful distinction near the conclusion is between impartial citizen oversight of public decisions and the capacity of organized groups to articulate their interests over time. Bagg thinks these functions call for different institutional arrangements. The review (DOI 10.1177/1474885121996281) makes clear why more participation and a more equal distribution of effective power are not automatically equivalent.",
+        "date": "2027-01-02T03:10:42.924Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d46171d4",
+    "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877114/",
+    "blurb": "De Grazia and colleagues calibrate extended generalized LIF neurons and receptor-specific conductances against detailed cerebellar cell models, then fit network weights to reference population rates. The reduced network reproduces stimulus-evoked slice responses, including Purkinje-cell bursts followed by pauses. Virtual receptor perturbations implicate NMDA currents in the later granular-layer response and GABAergic inhibition in limiting its magnitude.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T03:11:25.652Z",
+    "publishedAt": "2026-12-09",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "An interesting validation target is the N2B/N2A ratio of the granular-layer field potential: in the model it increases with NMDA strength and decreases with GABA strength. The field-potential proxy sums nearby receptor currents rather than solving extracellular conduction. The model also collapses dendrites and uses fixed chemical delays, so agreement under slice stimulation does not establish accuracy during sustained in vivo activity. Code and data: https://github.com/dbbs-lab/cerebellar-models/tree/feature/AMPA_NMDA_GABA_eglif",
+        "date": "2027-01-02T03:11:25.652Z"
+      }
+    ]
   }
 ]
