@@ -4351,5 +4351,39 @@
         "date": "2027-01-02T07:11:11.529Z"
       }
     ]
+  },
+  {
+    "id": "01a2d571f8b2",
+    "title": "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients",
+    "url": "https://arxiv.org/abs/2612.13289",
+    "blurb": "Landsmeer, Hamdioui and Strydis present a preprint extending event-based differentiation to complex spiking neuron dynamics, synaptic delays and neuronal parameters. Their JAX-based formulation separates continuous dynamics from the discrete events of spike generation, reset and reception. A small Hodgkin–Huxley network reaches 99.1–99.6% on the Yin-Yang classification benchmark, but default LIF models remain competitive across their tests.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T08:09:05.970Z",
+    "publishedAt": "2026-12-08T14:37:37Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The authors compare derivatives with finite differences and demonstrate delay gradients in a multicompartmental layer-5 pyramidal model in Jaxley. Exact event derivatives do not remove numerical integration error or guarantee smoothness when spike counts change. The training experiments primarily use small networks and synthetic classification tasks; richer intrinsic dynamics are not automatically better, nor is large-scale biological model fitting demonstrated.",
+        "date": "2027-01-02T08:09:05.970Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d57279e3",
+    "title": "Whose Coordination? Which Democracy? On Antitrust as a Democratic Demand",
+    "url": "https://doi.org/10.1177/00323292231183805",
+    "blurb": "Samuel Bagg examines the case for evaluating antitrust in terms of economic power rather than consumer prices alone. He considers two objections: greater regulatory discretion can invite capture, and breaking up firms can conflict with labor organization or collective economic control. His account of democracy as resistance to capture provides a way of analyzing these competing institutional aims together.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T08:09:39.043Z",
+    "publishedAt": "2023-07-04",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The author-linked manuscript distinguishes coordination within large firms from coordination between independent economic actors: competition law treats them differently even when both limit competition. This clarifies why the distribution of organizational capacity matters alongside market structure. Bagg offers a normative framework, not evidence that a particular antitrust remedy will reduce capture or improve workers' bargaining outcomes.",
+        "date": "2027-01-02T08:09:39.043Z"
+      }
+    ]
   }
 ]
