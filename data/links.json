@@ -4487,5 +4487,39 @@
         "date": "2027-01-02T11:08:14.755Z"
       }
     ]
+  },
+  {
+    "id": "01a2d64ea503",
+    "title": "What ‘Brain Flows’ gets right",
+    "url": "https://www.thetransmitter.org/reviews/what-brain-flows-gets-right/",
+    "blurb": "Daniel Graham reviews Michael W. Cole's book Brain Flows, welcoming its emphasis on how signals travel among neural populations rather than on local computations alone. He praises its treatment of flexible control networks but argues that it overlooks research tracking ordered spike patterns and theoretical models that simulate transmission across anatomical networks. The book makes a conceptual case for studying dynamic routing; the reviewer stresses that reliable measurement of that routing remains unresolved.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T12:10:08.003Z",
+    "publishedAt": "2026-11-10",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Graham's comparison with network-routing models is particularly interesting: traffic can concentrate in a region for reasons not apparent from its total incoming connection strength. The challenge is to distinguish a statistical association between regions from transmission of a particular signal. A model that matches patterns of functional connectivity still needs an independent test of signal propagation and of the mechanism selecting one pathway over another.",
+        "date": "2027-01-02T12:10:08.003Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d64f98dc",
+    "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+    "url": "https://arxiv.org/abs/2612.15178",
+    "blurb": "Revalor and colleagues' preprint implements recurrent SNNs with learnable dendrite-like temporal filters on a data-center FPGA. On three speech benchmarks, adding branch states improves accuracy by an average of 15.1 percentage points relative to their point-neuron models; the accelerator reproduces the ordered FP32 reference on the test sets. The largest reported advantage over a compiled GPU at batch size one is 19-fold throughput and 45-fold lower board energy per sample. These are measurements on one device and task family.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T12:11:10.428Z",
+    "publishedAt": "2026-12-09T15:45:40Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Section 8 distinguishes savings from sparse arithmetic and savings from shorter elapsed time: over 90% of the single-unit FPGA card's power is static. The energy comparison excludes the host, and on the short SSC sequences at batch 64 the compiled GPUs actually have greater throughput. Also, the model's learned branch filters and somatic time constants change together, so the accuracy gain is not an isolated test of biological dendrites. Preprint by Riccardo Revalor, Adam H. Ross, Jalees Rehman and Debjit Pal (arXiv:2612.15178, CC BY 4.0); summary in original wording rather than a reproduced abstract.",
+        "date": "2027-01-02T12:11:10.428Z"
+      }
+    ]
   }
 ]
