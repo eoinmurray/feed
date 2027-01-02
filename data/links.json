@@ -4589,5 +4589,22 @@
         "date": "2027-01-02T14:08:48.917Z"
       }
     ]
+  },
+  {
+    "id": "01a2d6f407d2",
+    "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
+    "url": "https://arxiv.org/abs/2611.38823",
+    "blurb": "Capuano et al. combine binary replay buffers, local eligibility-trace learning and separately protected channel groups to add new classes without retraining an entire spiking network. In simulated incremental classification, the method achieves 90.6% final accuracy on DVS-Gesture, versus 87.3% for their plain latent-replay comparison. Peak training memory is roughly fifteen times smaller than backpropagation through time on that benchmark. The preprint uses GPU measurements and does not demonstrate embedded hardware.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T15:10:46.738Z",
+    "publishedAt": "2026-11-28T13:37:13Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The distinction between retaining learned representations and calibrating new outputs is useful. Frozen old channels prevent changes to their features, while replay teaches new readouts not to swamp the old class scores. The local rule avoids storing a long activation history during adaptation, but initial backbone training still uses global backpropagation. Despite the title, training stages must have known boundaries and labels; only inference is task-free. The trade-off is finite preallocated capacity and reduced flexibility.",
+        "date": "2027-01-02T15:10:46.738Z"
+      }
+    ]
   }
 ]
