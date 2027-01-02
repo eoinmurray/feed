@@ -4300,5 +4300,22 @@
         "date": "2027-01-02T06:09:22.137Z"
       }
     ]
+  },
+  {
+    "id": "01a2d50502da",
+    "title": "Spike-to-Field Mechanisms of Turbulence-Like Dynamics in Spatial Spiking Neural Networks",
+    "url": "https://arxiv.org/abs/2611.12627",
+    "blurb": "Zequan Liu's preprint constructs a spatial LIF circuit and derives continuous activity and phase maps from spikes. Delayed recurrent transmission, dendritic filtering and inhibitory plasticity help produce organized propagating patterns. Importantly, shuffled controls can retain many apparent phase vortices, while losing spatial scaling and delay-aligned transfer. The shorter post-stimulus records do not establish neuronal criticality.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T06:10:05.146Z",
+    "publishedAt": "2026-11-09T16:09:21Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The topology comparison separates direct transmission from recurrent activity returning to the same location, even after matching mean rates. Appendix B finds no decoding advantage for the turbulence-like circuit on a small spoken-digit subset. The model's filtered activity-density maps are not measured field potentials, and a permanent public code release is not verified. Interesting controls, but no demonstrated computational advantage.",
+        "date": "2027-01-02T06:10:05.146Z"
+      }
+    ]
   }
 ]
