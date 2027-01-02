@@ -4538,5 +4538,22 @@
         "date": "2027-01-02T13:14:10.794Z"
       }
     ]
+  },
+  {
+    "id": "01a2d68a15dd",
+    "title": "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity",
+    "url": "https://arxiv.org/abs/2612.27665",
+    "blurb": "Qixuan Li and Lei Zhang propose a feedforward single-spike network in which a neuron fires as its membrane response decays through threshold after its valid inputs arrive. Transforming spike times into exponential coordinates makes the local response a weighted sum, simplifying differentiation. On MNIST, the standard temporal encoding gives 98.15% accuracy with similar activation rates to a matched ANN; inverse binary timing reduces mean active hidden units from 263.44 to 157.78 while accuracy falls from the ANN's 98.29% to 97.84%. The study is a preprint on small classification benchmarks.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T13:15:03.517Z",
+    "publishedAt": "2026-12-16T23:57:51Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The key tradeoff is that the firing decision waits for the complete valid input set, and hidden-layer normalization also uses the earliest valid output across neurons. That differs from an independently firing, continuously streaming LIF circuit. Table V counts operations in local mathematical expressions, not the cost of constructing input sets, synchronization and normalization, so the simpler derivatives do not yet demonstrate lower wall-clock training time or hardware energy.",
+        "date": "2027-01-02T13:15:03.517Z"
+      }
+    ]
   }
 ]
