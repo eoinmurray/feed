@@ -4334,5 +4334,22 @@
         "date": "2027-01-02T07:10:37.489Z"
       }
     ]
+  },
+  {
+    "id": "01a2d53cf4a9",
+    "title": "Bridging Spiking and Continuous Dynamics in Spiking Neural Networks: A Muscle-Inspired Model",
+    "url": "https://arxiv.org/abs/2611.09295",
+    "blurb": "Soltani and Garner's preprint uses an adaptive spiking layer followed by a threshold-free second-order filter to reconstruct speech features from spikes. Expanding the number of neurons from 80 to 400 restores objective speech quality more effectively than increasing sampling resolution eightfold. Most learned readout dynamics are overdamped, producing smooth rather than oscillatory responses.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T07:11:11.529Z",
+    "publishedAt": "2026-11-06T10:47:55Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The experiment inserts the trainable pathway between a frozen FastSpeech2 decoder and vocoder; it is not an end-to-end spiking speech synthesizer. At matched initial capacity the convolutional readout scores better than the proposed filter, and it was not evaluated at the enlarged configurations. This is a useful distinction between the capacity of the spike representation and the contribution of the readout dynamics; no listening study or hardware power measurement is reported.",
+        "date": "2027-01-02T07:11:11.529Z"
+      }
+    ]
   }
 ]
