@@ -4215,5 +4215,22 @@
         "date": "2027-01-02T03:11:25.652Z"
       }
     ]
+  },
+  {
+    "id": "01a2d49722c8",
+    "title": "Connectivity from activity in spiking neural networks",
+    "url": "https://arxiv.org/abs/2611.21592",
+    "blurb": "Preprint: Wakhloo and Mizera derive a large-network relation between spike-train covariance, single-neuron response properties and effective coupling. Expanding the covariance by the number of intervening synapses separates progressively slower contributions; at sufficiently high frequencies the direct connections dominate under their assumptions. They recover simulated pairwise coupling filters from partial recordings of an asynchronous LIF network.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T04:10:04.359Z",
+    "publishedAt": "2026-11-16T18:56:17Z",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Figure 2 uses 5.6 hours of simulated activity from 200 out of 1,000 neurons. The quantity recovered combines synaptic filtering and postsynaptic responsiveness, not anatomical weights alone. Stationarity, asynchronous dynamics and the high-frequency assumptions matter: recovery during strong collective oscillations or from real extracellular recordings remains to be demonstrated.",
+        "date": "2027-01-02T04:10:04.359Z"
+      }
+    ]
   }
 ]
