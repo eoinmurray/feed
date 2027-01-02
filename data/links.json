@@ -4385,5 +4385,39 @@
         "date": "2027-01-02T08:09:39.043Z"
       }
     ]
+  },
+  {
+    "id": "01a2d5ac7913",
+    "title": "Product market monopolies and labour market monopsonies",
+    "url": "https://cepr.org/voxeu/columns/product-market-monopolies-and-labour-market-monopsonies",
+    "blurb": "Massimiliano Calì and Giorgio Presidente investigate how restrictions on manufacturing investment in Indonesia affect employers' market power. Using changes in entry regulations across 346 product markets, they estimate that introducing a restriction reduced firm entry by 40%. The estimated gap between wages and the marginal product of labor increased by about 4.3% in their sample, consistent with reduced outside employment options.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T09:12:59.923Z",
+    "publishedAt": "2023-04-18",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The authors separate wage markdowns from product-price markups using plant-level production data. This is an empirical mechanism connecting product market competition to Naidu's work on employer power. Their event-study and instrumental-variable results rely on the regulatory changes being sufficiently independent of other labor-market trends. The study does not imply that every entry restriction or concentrated market has the same wage effect.",
+        "date": "2027-01-02T09:12:59.923Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d5ad6697",
+    "title": "Spike-Driven Neighborhood Attention for Vision Transformers",
+    "url": "https://doi.org/10.3390/e28101130",
+    "blurb": "Hassanshahi Varposhti, Shahsavari and van Gerven compare two variants of local attention in hierarchical spiking transformers. Their local operators build larger receptive fields across successive layers without a global attention stage. On CIFAR-10, pairwise gating achieves 97.24% accuracy; on the event-based N-Caltech101 benchmark, pooled gating reaches 89.65%. Global attention remains competitive or better on larger datasets.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T09:14:00.727Z",
+    "publishedAt": "2026-10-15",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "The pooled and pairwise operators are not mathematically equivalent because spike generation is nonlinear. The paper explicitly distinguishes savings in gate evaluations and memory from measured speed: ordinary GPUs do not realize the expected runtime advantage, and ImageNet comparisons favor QKFormer in accuracy and estimated arithmetic energy. Training code is supplied with the article; some small-dataset differences overlap across seeds.",
+        "date": "2027-01-02T09:14:00.727Z"
+      }
+    ]
   }
 ]
