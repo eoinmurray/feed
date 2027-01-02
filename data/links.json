@@ -4249,5 +4249,22 @@
         "date": "2027-01-02T04:10:41.060Z"
       }
     ]
+  },
+  {
+    "id": "01a2d4cd77be",
+    "title": "Private capital markets and inequality",
+    "url": "https://cepr.org/voxeu/columns/private-capital-markets-and-inequality",
+    "blurb": "Ararat Gocmen, Clara Martinez-Toledano and Vrinda Mittal combine private-deal records with US distributional data. They estimate that reforms to the qualified small business stock tax exclusion increased eligible startups' probability of obtaining wealthy individual investors by 2.7 percentage points. Their counterfactual replacing early-stage investment returns with Nasdaq-100 returns accounts for about 26% of the rise in the wealth share of the top 0.5% during 2010–22.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T05:09:25.054Z",
+    "publishedAt": "2026-06-19",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The timing of capital ownership matters: when firms remain private longer, greater appreciation can accrue before general public-market access. But the valuation-based return estimates depend on modeling the selective availability of private valuations, include unrealized gains, and mask substantial losses among investors. The counterfactual is not a forecast of safer or higher returns for ordinary households.",
+        "date": "2027-01-02T05:09:25.054Z"
+      }
+    ]
   }
 ]
