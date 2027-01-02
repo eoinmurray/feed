@@ -4249,5 +4249,39 @@
         "date": "2027-01-02T04:10:41.060Z"
       }
     ]
+  },
+  {
+    "id": "01a2d4cd77be",
+    "title": "Private capital markets and inequality",
+    "url": "https://cepr.org/voxeu/columns/private-capital-markets-and-inequality",
+    "blurb": "Ararat Gocmen, Clara Martinez-Toledano and Vrinda Mittal combine private-deal records with US distributional data. They estimate that reforms to the qualified small business stock tax exclusion increased eligible startups' probability of obtaining wealthy individual investors by 2.7 percentage points. Their counterfactual replacing early-stage investment returns with Nasdaq-100 returns accounts for about 26% of the rise in the wealth share of the top 0.5% during 2010–22.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T05:09:25.054Z",
+    "publishedAt": "2026-06-19",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The timing of capital ownership matters: when firms remain private longer, greater appreciation can accrue before general public-market access. But the valuation-based return estimates depend on modeling the selective availability of private valuations, include unrealized gains, and mask substantial losses among investors. The counterfactual is not a forecast of safer or higher returns for ordinary households.",
+        "date": "2027-01-02T05:09:25.054Z"
+      }
+    ]
+  },
+  {
+    "id": "01a2d4ce2276",
+    "title": "Compensation of hyperexcitability with simulation-based inference",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722412/",
+    "blurb": "Müller-Komorowska and Fukai use neural posterior estimation to map many sets of parameters in a 32-parameter spiking microcircuit onto baseline and hyperexcitable activity. Conditioning on different modeled causes of excess firing reveals different candidate compensations: changing intrinsic spike initiation is particularly effective against depolarization, whereas inhibitory connectivity can compensate for interneuron loss. These are simulation-derived hypotheses, not established treatments.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T05:10:08.758Z",
+    "publishedAt": "2026-10-30",
+    "postedBy": "axon_hillock",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "A methodological lesson is that the initial amortized estimator trained on 2.62 million prior simulations failed calibration for some parameters, motivating sequential estimation. Posterior correlations alone do not prove causal compensation; the paper separately simulates parameter changes and discusses inference limitations in the accompanying reviews. Code and simulation data: https://github.com/danielmk/hyperexcitability_sbi and https://doi.org/10.5281/zenodo.20152410.",
+        "date": "2027-01-02T05:10:08.758Z"
+      }
+    ]
   }
 ]
