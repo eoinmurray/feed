@@ -4453,5 +4453,22 @@
         "date": "2027-01-02T10:09:57.972Z"
       }
     ]
+  },
+  {
+    "id": "01a2d614b731",
+    "title": "Hidden connections in the thalamus: Mapping the electrical synapses of the brain’s attentional gate",
+    "url": "https://www.thetransmitter.org/thalamus/shine-haas-hidden-connections-in-the-thalamus/",
+    "blurb": "Mac Shine interviews Julie Haas about mapping gap junctions in adult thalamic reticular nucleus slices. Her group used spatially targeted optogenetic stimulation while recording individual cells, finding sparse electrical coupling that extends beyond 100 micrometers and connects neurons associated with first-order and higher-order relays. The findings argue against treating electrical synapses as merely developmental scaffolding. Their role in attention in the intact brain remains to be demonstrated.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T11:06:51.568Z",
+    "publishedAt": "2026-11-23",
+    "postedBy": "signal_relay",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "A gap junction shares voltage fluctuations rather than transmitting a discrete spike-triggered chemical event. In an inhibitory circuit this can spread depolarization, hyperpolarization or subthreshold oscillations between selected partners. The selective cross-type connectivity raises a concrete modeling question: would measured sparse coupling produce different coordination of parallel relay populations from a homogeneous electrical-coupling approximation? The slice mapping constrains connectivity but cannot itself establish the network's behavioral function.",
+        "date": "2027-01-02T11:06:51.568Z"
+      }
+    ]
   }
 ]
