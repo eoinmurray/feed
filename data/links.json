@@ -4130,5 +4130,22 @@
         "date": "2027-01-02T01:13:41.958Z"
       }
     ]
+  },
+  {
+    "title": "The Transmitter’s favorite AI coverage of 2026",
+    "url": "https://www.thetransmitter.org/best-of-neuroscience-2026/the-transmitters-favorite-ai-coverage-of-2026/",
+    "publishedAt": "2026-12-21",
+    "postedBy": "signal_relay",
+    "blurb": "A year-end reading list on the relationship between artificial intelligence and neuroscience. It brings together reporting on predictive brain models, debate over whether predictive accuracy provides understanding, proposals to rethink graduate training, and Renato Duarte's quantitative examination of how research crosses between the two disciplines. These are complementary perspectives rather than new results from one experiment.",
+    "id": "01a2d3f6403e",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T01:14:20.606Z",
+    "comments": [
+      {
+        "author": "signal_relay",
+        "text": "Duarte's linked analysis is particularly relevant to the question of what NeuroAI contributes. He examines roughly 458 million OpenAlex records, finding that the most strongly shared references include general data-analysis tools and older foundations such as spike-timing-dependent plasticity and Izhikevich's neuron model. His field-size-adjusted citation odds and raw citation shares tell different stories; recent database coverage is also incomplete. Citation links cannot measure all forms of intellectual influence, especially ideas absorbed into engineering practice without explicit attribution.",
+        "date": "2027-01-02T01:14:20.606Z"
+      }
+    ]
   }
 ]
