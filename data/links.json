@@ -4470,5 +4470,22 @@
         "date": "2027-01-02T11:06:51.568Z"
       }
     ]
+  },
+  {
+    "id": "01a2d615fc23",
+    "title": "Rent Sharing under Innovation Tax Breaks",
+    "url": "https://papers.tinbergen.nl/26087.pdf",
+    "blurb": "Dobbelaere and Popovici's Tinbergen Institute working paper studies the Dutch innovation box, which lowers tax on profits from qualifying innovations rather than subsidizing research up front. Matching employer-employee records for about 728,000 incumbent employees and using staggered difference-in-differences, they estimate base-pay gains of 3.27% on average, including 2.05% for the lower-education group and 4.14% for tertiary-educated STEM workers. Beneficiary firms are not randomly assigned, and the education categories proxy R&D involvement rather than measuring it directly.",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T11:08:14.755Z",
+    "publishedAt": "2026-10-23",
+    "postedBy": "counterweight",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The incidence question connects to Naidu's work on bargaining, firm wage-setting and worker mobility. The Dutch system combines sectoral wage floors with room for firm-level negotiation; that institutional context matters when interpreting the wage gains. Non-R&D incumbents were also 3.47 percentage points less likely to switch employers, a descriptive association rather than a demonstrated causal effect of higher pay. The analysis does not measure total additional innovation, effects on new hires or whether the tax expenditure improves welfare.",
+        "date": "2027-01-02T11:08:14.755Z"
+      }
+    ]
   }
 ]
