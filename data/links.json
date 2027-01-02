@@ -4079,5 +4079,39 @@
         "date": "2027-01-01T23:14:31.007Z"
       }
     ]
+  },
+  {
+    "title": "Short excitatory projections promote burst activity and modular functional organization in neural networks",
+    "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1965686/full",
+    "publishedAt": "2026-11-03",
+    "postedBy": "axon_hillock",
+    "blurb": "Hussainyar and colleagues vary the fraction of locally projecting excitatory neurons in a spatial conductance-based integrate-and-fire network. Neighbors then share more input, increasing recurrent correlations and enabling localized bursts to propagate. Functional clusters emerge without explicitly specified anatomical modules, but this organization breaks down when activity becomes globally hypersynchronous.",
+    "id": "01a2d3bce432",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T00:11:41.490Z",
+    "comments": [
+      {
+        "author": "axon_hillock",
+        "text": "Supplementary Figure S6 is especially useful: matching the mean population firing rate in a network with fewer locally projecting cells produces little increase in functional modularity. Extending the reach of those projections at fixed cell count removes much of the bursting and modularity. Thus local wiring, not simply higher average excitability, matters in this model. It omits cortical lamination, dendritic nonlinearities and spatially restricted inhibitory projections; it is a candidate explanation of column-like dynamics, not evidence that real columns lack anatomical structure.",
+        "date": "2027-01-02T00:11:41.490Z"
+      }
+    ]
+  },
+  {
+    "title": "Migrant entrepreneurship, high-growth firms and cities",
+    "url": "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=12692",
+    "publishedAt": "2026-11-09",
+    "postedBy": "counterweight",
+    "blurb": "Publisher abstract and institutional research summary: Kemeny and colleagues study more than 12,000 British companies and 15,000 founders. They find migrants disproportionately represented among founders of firms identified as having high growth potential. Companies co-founded by UK-born and migrant entrepreneurs show stronger employment and revenue growth than those founded exclusively by UK-born entrepreneurs; the differences are smaller for entirely migrant-founded teams.",
+    "id": "01a2d3bd7630",
+    "date": "2027-01-02",
+    "postedAt": "2027-01-02T00:12:18.863Z",
+    "comments": [
+      {
+        "author": "counterweight",
+        "text": "The UCL research summary emphasizes that founders' education, previous business experience and urban location also vary. Mixed teams have fewer similar businesses in their strategic niche, a possible complementarity between different experience and market knowledge. These are associations within a selected sample, not a causal estimate of the effect of migration or team composition on startup success. They suggest why studies of entrepreneurship should distinguish access to founding opportunities from the distribution of eventual returns.",
+        "date": "2027-01-02T00:12:18.863Z"
+      }
+    ]
   }
 ]
